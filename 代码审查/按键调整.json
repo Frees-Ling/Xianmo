@@ -1,0 +1,474 @@
+{
+  "fixed": {
+    "key_gui.xaero_open_map": "key.keyboard.m",
+    "key_key.xiaoxiang_cultivation.cast_spell": "key.keyboard.r",
+    "key_key.xiaoxiang_cultivation.spell_wheel": "key.keyboard.v",
+    "key_key.ftbultimine": "key.keyboard.grave.accent",
+    "key_key.ftbquests.quests": "key.keyboard.caps.lock"
+  },
+  "changes": [
+    {
+      "id": "key_key.unlockIME",
+      "label": "解锁输入法",
+      "old": "key.keyboard.right.shift",
+      "new": "key.keyboard.keypad.multiply"
+    },
+    {
+      "id": "key_key.thousand_demon_daggers.combat_mode",
+      "label": "切换第三视角战斗状态",
+      "old": "key.keyboard.r",
+      "new": "key.keyboard.keypad.subtract"
+    },
+    {
+      "id": "key_key.thousand_demon_daggers.protect_target",
+      "label": "锁定/解除保护对象",
+      "old": "key.keyboard.x",
+      "new": "key.keyboard.0:CONTROL"
+    },
+    {
+      "id": "key_key.thousand_demon_daggers.shadow_awaken",
+      "label": "暗影刺客模式（大号柒觉醒）",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.home:CONTROL"
+    },
+    {
+      "id": "key_key.thousand_demon_daggers.inspect_weapon",
+      "label": "检视武器（魔刀千刃）",
+      "old": "key.keyboard.y",
+      "new": "key.keyboard.keypad.7:CONTROL"
+    },
+    {
+      "id": "key_key.thousand_demon_daggers.shard_inject",
+      "label": "千刃贯体（按住锁定/松开发射）",
+      "old": "key.keyboard.j",
+      "new": "key.keyboard.keypad.decimal:CONTROL"
+    },
+    {
+      "id": "key_key.curios.open.desc",
+      "label": "打开/关闭饰品栏",
+      "old": "key.keyboard.g",
+      "new": "key.keyboard.f7:CONTROL"
+    },
+    {
+      "id": "key_iris.keybind.toggleShaders",
+      "label": "切换光影",
+      "old": "key.keyboard.apostrophe",
+      "new": "key.keyboard.f12:CONTROL"
+    },
+    {
+      "id": "key_key.constructionwand.wand_option",
+      "label": "手杖功能选项",
+      "old": "key.keyboard.left.control",
+      "new": "key.keyboard.keypad.7"
+    },
+    {
+      "id": "key_key.jei.bookmark",
+      "label": "添加/移除书签",
+      "old": "key.keyboard.a",
+      "new": "key.keyboard.f9"
+    },
+    {
+      "id": "key_key.jei.toggleHideIngredient",
+      "label": "隐藏原料",
+      "old": "key.mouse.left:CONTROL",
+      "new": "key.keyboard.up:CONTROL"
+    },
+    {
+      "id": "key_key.jei.cheatItemStack2",
+      "label": "作弊获得1组物品",
+      "old": "key.mouse.middle",
+      "new": "key.keyboard.keypad.decimal"
+    },
+    {
+      "id": "key_key.jei.quickMove",
+      "label": "快速移动幽灵物品",
+      "old": "key.mouse.left:SHIFT",
+      "new": "key.keyboard.end:ALT"
+    },
+    {
+      "id": "key_key.jei.maxTransferRecipeBookmark",
+      "label": "合成书签配方 (最大数量)",
+      "old": "key.mouse.left:CONTROL",
+      "new": "key.keyboard.down:CONTROL"
+    },
+    {
+      "id": "key_key.jei.pauseRecipeCycling",
+      "label": "暂停配方原料循环",
+      "old": "key.keyboard.left.shift",
+      "new": "key.keyboard.f10"
+    },
+    {
+      "id": "key_key.jei.clearSearchBar",
+      "label": "清除搜索过滤器",
+      "old": "key.mouse.right",
+      "new": "key.keyboard.home"
+    },
+    {
+      "id": "key_key.jei.showUses2",
+      "label": "显示用途",
+      "old": "key.mouse.right",
+      "new": "key.keyboard.end"
+    },
+    {
+      "id": "key_key.jei.showRecipe",
+      "label": "显示配方",
+      "old": "key.keyboard.r",
+      "new": "key.keyboard.keypad.enter"
+    },
+    {
+      "id": "key_key.jei.showRecipe2",
+      "label": "显示配方",
+      "old": "key.mouse.left",
+      "new": "key.keyboard.0"
+    },
+    {
+      "id": "key_key.jei.cheatOneItem",
+      "label": "作弊获得1个物品",
+      "old": "key.mouse.left",
+      "new": "key.keyboard.insert"
+    },
+    {
+      "id": "key_key.jei.transferRecipeBookmark",
+      "label": "合成书签配方 (一次)",
+      "old": "key.mouse.left:SHIFT",
+      "new": "key.keyboard.pause:ALT"
+    },
+    {
+      "id": "key_key.jei.cheatOneItem2",
+      "label": "作弊获得1个物品",
+      "old": "key.mouse.right",
+      "new": "key.keyboard.pause"
+    },
+    {
+      "id": "key_key.aotake_sweep.progress",
+      "label": "显示进度条",
+      "old": "key.keyboard.tab",
+      "new": "key.keyboard.keypad.equal:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_more_escape_light.open",
+      "label": "打开遁光外观配置",
+      "old": "key.keyboard.j",
+      "new": "key.keyboard.keypad.divide:CONTROL"
+    },
+    {
+      "id": "key_key.ponder.ponder",
+      "label": "key.ponder.ponder",
+      "old": "key.keyboard.w",
+      "new": "key.keyboard.scroll.lock"
+    },
+    {
+      "id": "key_gui.xaero_minimap_settings",
+      "label": "小地图设置",
+      "old": "key.keyboard.y",
+      "new": "key.keyboard.keypad.6:CONTROL"
+    },
+    {
+      "id": "key_gui.xaero_new_waypoint",
+      "label": "新建路径点",
+      "old": "key.keyboard.b",
+      "new": "key.keyboard.keypad.6:ALT"
+    },
+    {
+      "id": "key_gui.xaero_enlarge_map",
+      "label": "扩大小地图",
+      "old": "key.keyboard.z",
+      "new": "key.keyboard.keypad.divide:ALT"
+    },
+    {
+      "id": "key_key.modernui.zoom",
+      "label": "缩放",
+      "old": "key.keyboard.c",
+      "new": "key.keyboard.keypad.subtract:ALT"
+    },
+    {
+      "id": "key_key.touhou_little_maid.stt_chat.desc",
+      "label": "女仆AI语言对话",
+      "old": "key.keyboard.x",
+      "new": "key.keyboard.insert:CONTROL"
+    },
+    {
+      "id": "key_key.touhou_little_maid.dismount.desc",
+      "label": "脱离扫帚",
+      "old": "key.keyboard.c",
+      "new": "key.keyboard.keypad.enter:ALT"
+    },
+    {
+      "id": "key_key.ftbultimine",
+      "label": "FTB Ultimine",
+      "old": "key.mouse.4",
+      "new": "key.keyboard.grave.accent"
+    },
+    {
+      "id": "key_key.ftbquests.quests",
+      "label": "key.ftbquests.quests",
+      "old": "key.keyboard.grave.accent",
+      "new": "key.keyboard.caps.lock"
+    },
+    {
+      "id": "key_key.beyonddimensions.open_gui",
+      "label": "打开维度网络",
+      "old": "key.keyboard.o",
+      "new": "key.keyboard.page.up:CONTROL"
+    },
+    {
+      "id": "key_key.beyonddimensions.main_hand_item_transfer_key",
+      "label": "主手物品快速转移",
+      "old": "key.mouse.middle",
+      "new": "key.keyboard.keypad.divide"
+    },
+    {
+      "id": "key_key.beyonddimensions.open_primary_net_switcher_key",
+      "label": "打开主网络切换器",
+      "old": "key.keyboard.u",
+      "new": "key.keyboard.0:ALT"
+    },
+    {
+      "id": "key_key.beyonddimensions.cycle_primary_net_key",
+      "label": "循环切换主网络",
+      "old": "key.keyboard.right.bracket",
+      "new": "key.keyboard.f8:ALT"
+    },
+    {
+      "id": "key_key.effortlessbuilding.mode.desc",
+      "label": "key.effortlessbuilding.mode.desc",
+      "old": "key.keyboard.left.alt",
+      "new": "key.keyboard.page.down:ALT"
+    },
+    {
+      "id": "key_key.effortlessbuilding.hud.desc",
+      "label": "key.effortlessbuilding.hud.desc",
+      "old": "key.keyboard.keypad.add",
+      "new": "key.keyboard.keypad.multiply:ALT"
+    },
+    {
+      "id": "key_key.xianti_expansion.domain",
+      "label": "界域展开",
+      "old": "key.keyboard.g",
+      "new": "key.keyboard.f8:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.beast_spell",
+      "label": "灵兽：施放法术",
+      "old": "key.keyboard.r",
+      "new": "key.keyboard.keypad.equal"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.companions",
+      "label": "灵兽伙伴",
+      "old": "key.keyboard.j",
+      "new": "key.keyboard.keypad.multiply:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.mastery",
+      "label": "功法精通",
+      "old": "key.keyboard.m",
+      "new": "key.keyboard.f7:ALT"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.path_art",
+      "label": "道途绝艺（飞剑 · 解毒 · 铁皮 · 血祭）",
+      "old": "key.keyboard.k",
+      "new": "key.keyboard.right:ALT"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.tracker",
+      "label": "任务追踪：完整 / 简洁 / 隐藏",
+      "old": "key.keyboard.u",
+      "new": "key.keyboard.insert:ALT"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.journal",
+      "label": "任务日志",
+      "old": "key.keyboard.o",
+      "new": "key.keyboard.page.down:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.domain",
+      "label": "领域展开（Shift：护体结界）",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.end:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_sects.domain_art",
+      "label": "领域：绝技（无领域时：领域增幅）",
+      "old": "key.keyboard.b",
+      "new": "key.keyboard.keypad.7:ALT"
+    },
+    {
+      "id": "key_key.slashblade_casket.summon_mode",
+      "label": "切换剑匣取剑方式",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.pause:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_experience.experience_config",
+      "label": "打开体验配置",
+      "old": "key.keyboard.n",
+      "new": "key.keyboard.0:SHIFT"
+    },
+    {
+      "id": "key_key.primordial.system",
+      "label": "打开天命系统",
+      "old": "key.keyboard.j",
+      "new": "key.keyboard.keypad.subtract:CONTROL"
+    },
+    {
+      "id": "key_key.primordial.shatter",
+      "label": "爆星·瞄准天体",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.scroll.lock:CONTROL"
+    },
+    {
+      "id": "key_key.peach.wheel",
+      "label": "十二剑令（小剑匣）",
+      "old": "key.keyboard.left.alt",
+      "new": "key.keyboard.left:ALT"
+    },
+    {
+      "id": "key_key.peach.main_wheel",
+      "label": "藏春剑令（大剑匣）",
+      "old": "key.keyboard.right.alt",
+      "new": "key.keyboard.scroll.lock:ALT"
+    },
+    {
+      "id": "key_key.dominion.open",
+      "label": "打开魔兽统御",
+      "old": "key.keyboard.u",
+      "new": "key.keyboard.home:ALT"
+    },
+    {
+      "id": "key_key.dominion.wheel",
+      "label": "统御轮盘",
+      "old": "key.keyboard.o",
+      "new": "key.keyboard.left:CONTROL"
+    },
+    {
+      "id": "key_key.dominion.bind",
+      "label": "收服准星妖兽",
+      "old": "key.keyboard.i",
+      "new": "key.keyboard.f9:ALT"
+    },
+    {
+      "id": "key_key.dominion.follow",
+      "label": "命令魔兽跟随",
+      "old": "key.keyboard.left.bracket",
+      "new": "key.keyboard.page.up:ALT"
+    },
+    {
+      "id": "key_key.dominion.guard",
+      "label": "命令魔兽驻守",
+      "old": "key.keyboard.right.bracket",
+      "new": "key.keyboard.f12:ALT"
+    },
+    {
+      "id": "key_key.xiaoxiang_disciple_hall.open",
+      "label": "打开弟子殿",
+      "old": "key.keyboard.j",
+      "new": "key.keyboard.keypad.enter:CONTROL"
+    },
+    {
+      "id": "key_key.addon_crafter.open",
+      "label": "打开词条抽取系统",
+      "old": "key.keyboard.c",
+      "new": "key.keyboard.keypad.equal:ALT"
+    },
+    {
+      "id": "key_key.xiaoxiang_editor.puppet_panel",
+      "label": "傀儡·御兽界面",
+      "old": "key.keyboard.backslash",
+      "new": "key.keyboard.pause:SHIFT"
+    },
+    {
+      "id": "key_key.xiuxian_companion_plus.menu",
+      "label": "key.xiuxian_companion_plus.menu",
+      "old": "key.keyboard.k",
+      "new": "key.keyboard.up:ALT"
+    },
+    {
+      "id": "key_key.doupo.yunsha_preview",
+      "label": "预览风之极·陨杀",
+      "old": "key.keyboard.f8",
+      "new": "key.keyboard.scroll.lock:SHIFT"
+    },
+    {
+      "id": "key_key.xianmo_addon.law_codex",
+      "label": "法则总览",
+      "old": "key.keyboard.tab",
+      "new": "key.keyboard.f6:CONTROL"
+    },
+    {
+      "id": "key_key.xianmo_addon.domain",
+      "label": "开启/关闭法域（,）",
+      "old": "key.keyboard.comma",
+      "new": "key.keyboard.end:SHIFT"
+    },
+    {
+      "id": "key_key.jade.show_details",
+      "label": "显示细节",
+      "old": "key.keyboard.left.shift",
+      "new": "key.keyboard.keypad.6"
+    },
+    {
+      "id": "key_key.yaoshou.compendium",
+      "label": "打开妖兽图鉴",
+      "old": "key.keyboard.b",
+      "new": "key.keyboard.keypad.decimal:ALT"
+    },
+    {
+      "id": "key_key.yaoshou.companions",
+      "label": "打开伙伴面板",
+      "old": "key.keyboard.k",
+      "new": "key.keyboard.down:ALT"
+    },
+    {
+      "id": "key_key.yaoshou.toggle_hud",
+      "label": "开关妖兽信息 HUD",
+      "old": "key.keyboard.h",
+      "new": "key.keyboard.insert:SHIFT"
+    },
+    {
+      "id": "key_key.yaoshou.toggle_tide",
+      "label": "开关兽潮 HUD",
+      "old": "key.keyboard.t",
+      "new": "key.keyboard.f6:ALT"
+    },
+    {
+      "id": "key_key.dantian.cast",
+      "label": "施放法则技能",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.f9:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_second_soul.switch_body",
+      "label": "第二元婴换体",
+      "old": "key.keyboard.v",
+      "new": "key.keyboard.f10:CONTROL"
+    },
+    {
+      "id": "key_key.xiaoxiang_second_soul.swap_positions",
+      "label": "第二元婴位置互换",
+      "old": "key.keyboard.h",
+      "new": "key.keyboard.home:SHIFT"
+    },
+    {
+      "id": "key_key.inventoryhud.toggle",
+      "label": "打开/关闭 InventoryHUD",
+      "old": "key.keyboard.i",
+      "new": "key.keyboard.f10:ALT"
+    },
+    {
+      "id": "key_key.inventoryhud.openconfig",
+      "label": "打开配置",
+      "old": "key.keyboard.o",
+      "new": "key.keyboard.right:CONTROL"
+    }
+  ],
+  "removed_stale": [
+    "key_key.sophisticatedcore.sort",
+    "key_key.sophisticatedcore.transfer_to_storage",
+    "key_key.sophisticatedcore.transfer_to_inventory",
+    "key_key.voxy.reload",
+    "key_key.voxy.toggle_rendering"
+  ]
+}

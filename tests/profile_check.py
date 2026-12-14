@@ -7,7 +7,7 @@ class ProfileCheck(unittest.TestCase):
   self.assertFalse({'ftbchunks','journeymap','voxy','sophisticatedcore'}&ids)
   s=(ROOT/'options.txt').read_text();self.assertNotIn('key_key.ftbchunks.',s)
   self.assertIn('key_gui.xaero_open_map:key.keyboard.m',s)
-  self.assertIn('key_key.ftbultimine:key.mouse.4',s)
+  self.assertIn('key_key.ftbultimine:key.keyboard.grave.accent',s)
  def test_launcher_not_pretouching_max_heap(self):
   s=(ROOT/'PCL/Setup.ini').read_text();self.assertIn('-Xms1G',s);self.assertIn('-XX:-AlwaysPreTouch',s);self.assertNotIn('-XX:+AlwaysPreTouch',s);self.assertIn('LaunchRamCustom:25',s)
  def test_dependency_and_bridge_links(self):
