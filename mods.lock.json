@@ -1,0 +1,2655 @@
+{
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "mods": [
+    {
+      "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "size": 343925,
+      "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67",
+      "mod_ids": [
+        {
+          "id": "bookshelf",
+          "version": "20.2.15"
+        }
+      ]
+    },
+    {
+      "file": "Chunky-1.3.146.jar",
+      "size": 341451,
+      "sha256": "996a3c9b53e6c0e0850fb9e78d3546d2c37a1b789ddaf529b17e4fe62ab23141",
+      "mod_ids": [
+        {
+          "id": "chunky",
+          "version": "1.3.146"
+        }
+      ]
+    },
+    {
+      "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "size": 20299,
+      "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+      "mod_ids": [
+        {
+          "id": "clumps",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "Controlling-forge-1.20.1-12.0.2.jar",
+      "size": 115280,
+      "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944",
+      "mod_ids": [
+        {
+          "id": "controlling",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "Corgilib-Forge-1.20.1-4.0.3.6.jar",
+      "size": 318788,
+      "sha256": "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298",
+      "mod_ids": [
+        {
+          "id": "corgilib",
+          "version": "4.0.3.6"
+        }
+      ]
+    },
+    {
+      "file": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "size": 174387,
+      "sha256": "0d9a7705f39a9eac19c33e0fbe5422280048991a341dc0d9471bff32111c502c",
+      "mod_ids": [
+        {
+          "id": "explorerscompass",
+          "version": "1.20.1-1.4.0-forge"
+        }
+      ]
+    },
+    {
+      "file": "FastFurnace-1.20.1-8.0.2.jar",
+      "size": 6170,
+      "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8",
+      "mod_ids": [
+        {
+          "id": "fastfurnace",
+          "version": "8.0.2"
+        }
+      ]
+    },
+    {
+      "file": "FastWorkbench-1.20.1-8.0.4.jar",
+      "size": 28188,
+      "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620",
+      "mod_ids": [
+        {
+          "id": "fastbench",
+          "version": "8.0.4"
+        }
+      ]
+    },
+    {
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "size": 532063,
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "mod_ids": [
+        {
+          "id": "immediatelyfast",
+          "version": "1.5.5+1.20.4"
+        }
+      ]
+    },
+    {
+      "file": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "size": 91754,
+      "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c",
+      "mod_ids": [
+        {
+          "id": "jadeaddons",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "size": 276231,
+      "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e",
+      "mod_ids": [
+        {
+          "id": "jeresources",
+          "version": "1.4.0.247"
+        }
+      ]
+    },
+    {
+      "file": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.3.jar",
+      "size": 178409,
+      "sha256": "5817a5ff8439515b6413ab655cc7d64ecd3d24d4ac5a8605ae34fd73ec8be4cf",
+      "mod_ids": [
+        {
+          "id": "ohthetreesyoullgrow",
+          "version": "1.7.3"
+        }
+      ]
+    },
+    {
+      "file": "Placebo-1.20.1-8.6.3.jar",
+      "size": 282474,
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "mod_ids": [
+        {
+          "id": "placebo",
+          "version": "8.6.3"
+        }
+      ]
+    },
+    {
+      "file": "Prism-1.20.1-forge-1.0.5.jar",
+      "size": 52205,
+      "sha256": "b1a576f920faeb2175f693e3ee7ba9e5ff0bcf0e404da29f1824ea3c66efd240",
+      "mod_ids": [
+        {
+          "id": "prism",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "file": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "size": 1790007,
+      "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+      "mod_ids": [
+        {
+          "id": "puzzleslib",
+          "version": "8.1.36"
+        }
+      ]
+    },
+    {
+      "file": "Searchables-forge-1.20.1-1.0.3.jar",
+      "size": 77732,
+      "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576",
+      "mod_ids": [
+        {
+          "id": "searchables",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "TerraBlender-forge-1.20.1-3.0.1.11.jar",
+      "size": 107575,
+      "sha256": "63da472e55998162159ef3038ee9561bf5c23a4430e4155301cbecbf65d1e80a",
+      "mod_ids": [
+        {
+          "id": "terrablender",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[FTB 区块] ftb-chunks-forge-2001.3.8.jar",
+      "size": 1159043,
+      "sha256": "783f7aa42089b6f72500801284796f7cc8eb641ecddcf76f65bf586c017efb02",
+      "mod_ids": [
+        {
+          "id": "ftbchunks",
+          "version": "2001.3.8"
+        }
+      ]
+    },
+    {
+      "file": "[FTB任务]ftb-quests-forge-2001.4.22.jar",
+      "size": 1255469,
+      "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
+      "mod_ids": [
+        {
+          "id": "ftbquests",
+          "version": "2001.4.22"
+        }
+      ]
+    },
+    {
+      "file": "[FTB团队]ftb-teams-forge-2001.3.2.jar",
+      "size": 252579,
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+      "mod_ids": [
+        {
+          "id": "ftbteams",
+          "version": "2001.3.2"
+        }
+      ]
+    },
+    {
+      "file": "[JEI物品管理器] jei-1.20.1-forge-15.62.0.219.jar",
+      "size": 2232177,
+      "sha256": "e05b2427251d26fc6d15d7af65f918d0f00b4cc317ffa22e6d83c65d4ec8ead9",
+      "mod_ids": [
+        {
+          "id": "jei",
+          "version": "15.62.0.219"
+        }
+      ]
+    },
+    {
+      "file": "[Mo的商业附属]mos-commerce-1.24.3.jar",
+      "size": 283093,
+      "sha256": "4101113ce85ba4be443a86123c4588686398ac513d41b4c06af1da1abbb45a64",
+      "mod_ids": [
+        {
+          "id": "mos_commerce",
+          "version": "1.24.3"
+        }
+      ]
+    },
+    {
+      "file": "[NPC交战合理化]xiaoxiang_suppress-0.1.0.jar",
+      "size": 10800,
+      "sha256": "a588244e0d506dbeb520e874120b2beaf8f52549a13178958d1615e3908c62f5",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_suppress",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[NPC交战状态机制修改]xiaoxiang_truce-0.1.0.jar",
+      "size": 14377,
+      "sha256": "ccab76413de7112eabd42a4628f10162ecc8d626f101dd5903486ad479dcc74b",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_truce",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[npc行为优化]npc_enhance-1.0.3.jar",
+      "size": 169944,
+      "sha256": "8dd3e6b503e6cbb3383dbb2e500f1af728bb9c8bfbb051b66611242efcb2f160",
+      "mod_ids": [
+        {
+          "id": "npc_enhance",
+          "version": "1.0.3"
+        }
+      ]
+    },
+    {
+      "file": "[一键背包整理Next] InventoryProfilesNext-forge-1.20-1.10.20.jar",
+      "size": 1457354,
+      "sha256": "2f664f23ed031f6cfacce01b0461c450e2248435936cb6b7e2e0463c6ec56343",
+      "mod_ids": [
+        {
+          "id": "inventoryprofilesnext",
+          "version": "1.10.20"
+        }
+      ]
+    },
+    {
+      "file": "[万法修复]xiaoxiang_wanfa_fix-0.1.3.jar",
+      "size": 16342,
+      "sha256": "6bf2a066009ce22dff4a17eac6dcbc5f64888e82d8789baab05230f16d525b01",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_fix",
+          "version": "0.1.3"
+        }
+      ]
+    },
+    {
+      "file": "[万法共邀问道]xiaoxiang_wanfa_dual-0.1.2.jar",
+      "size": 26998,
+      "sha256": "07867563ec246e3a78f331b0ce6adb7f78b9ae6c17955427a08bc394f875c5b5",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_dual",
+          "version": "0.1.2"
+        }
+      ]
+    },
+    {
+      "file": "[万法宗门NPC任命]xiaoxiang_sectnpc-0.1.2.jar",
+      "size": 67777,
+      "sha256": "5856f28973b563075c0356a8900575de551ca3b3fb2599a3cd901f7933f3af0a",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_sectnpc",
+          "version": "0.1.2"
+        }
+      ]
+    },
+    {
+      "file": "[万法宗门]xiaoxiang_wanfa_sect-0.1.18.jar",
+      "size": 142175,
+      "sha256": "e79fc229237609f895e0f7b4c1850ea189b64d752de54bb436929bde390dbfb1",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_sect",
+          "version": "0.1.18"
+        }
+      ]
+    },
+    {
+      "file": "[万法小绿瓶]xiaoxiang_wanfa_vial-0.2.1.jar",
+      "size": 666862,
+      "sha256": "f1b24b5ba06f015c993633288add2ae71b1cded6ed6e90ef6febd30bbae7a2af",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_vial",
+          "version": "0.2.1"
+        }
+      ]
+    },
+    {
+      "file": "[万法性能与特效]xiaoxiang_wanfa_perf-0.1.0.jar",
+      "size": 53697,
+      "sha256": "db5a0e003cfef699d34f6ca89eabd197f1df22e506db4670b47f03b2e5a7d6fc",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_perf",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[万法灵石]xiaoxiang_wanfa_spirit-0.1.2.jar",
+      "size": 96986,
+      "sha256": "1a41aefc92ba7bccc44d77e67b02e2027f3a0432965ac6295888894fe2d1f1ac",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_spirit",
+          "version": "0.1.2"
+        }
+      ]
+    },
+    {
+      "file": "[万法炼器]xiaoxiang_wanfa_refining-0.1.13.jar",
+      "size": 182336,
+      "sha256": "b67b5543a7889eddc999f738b6fbfeb6c0d7ca9eac0179e16a5102fa17b0ca74",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_refining",
+          "version": "0.1.13"
+        }
+      ]
+    },
+    {
+      "file": "[万法炼器材料读取修复]wanfa_refine_fix-1.0.0.jar",
+      "size": 3428,
+      "sha256": "a611d1fa6bda480699edf625ce55465e2c18ae55a57b32f902fd00d6142bf0f0",
+      "mod_ids": [
+        {
+          "id": "wanfa_refine_fix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[万法秘境]xiaoxiang_secretrealm-0.1.2.jar",
+      "size": 43448,
+      "sha256": "9c913f265cde0cc8da1895775a87947f10d28852282402c2edabf7b6678bb7a3",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_secretrealm",
+          "version": "0.1.2"
+        }
+      ]
+    },
+    {
+      "file": "[万用皮肤补丁] CustomSkinLoader_Universal-15.1.jar",
+      "size": 222917,
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb"
+    },
+    {
+      "file": "[万魂幡专属栏位] wanhun_dock-2.0.0.jar",
+      "size": 18305,
+      "sha256": "0049a01d39c4fb2dc841a4fb8473bb76beaa777b112a53d470a6f3babf1b778f",
+      "mod_ids": [
+        {
+          "id": "wanhun_dock",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[世界地图]xaeroworldmap-forge-1.20.1-1.40.6.jar",
+      "size": 1380714,
+      "sha256": "e1c8b5b48e03cf5eb0c6dafacf123c3c01f81d8529928c45cfe7c18b4c965a24",
+      "mod_ids": [
+        {
+          "id": "xaeroworldmap",
+          "version": "1.40.6"
+        }
+      ]
+    },
+    {
+      "file": "[九劫经] jiujie-1.0.0.jar",
+      "size": 2276789,
+      "sha256": "b0aece25825dd3d5c32e7843628fb985fe67eafb229839b518644d7de7fd3f9c",
+      "mod_ids": [
+        {
+          "id": "jiujie",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[人皇转世3D]renhuang_addon-1.0.18.jar",
+      "size": 120628,
+      "sha256": "d9ac06158ade98bb085457c83ea3262f7f5d115a30a43d8fc34fb20d6a2803a6",
+      "mod_ids": [
+        {
+          "id": "renhuang_addon",
+          "version": "1.0.17"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]fuxianjianjingjiexiufu-0.1.0.jar",
+      "size": 4911,
+      "sha256": "e51e00ebea1ecb3089a5346e00ae0ad204e16f944b27e03a085e5f2e2433616c",
+      "mod_ids": [
+        {
+          "id": "xianmo_fuxian_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]mianbanfashangfengdingjiechu-0.1.0.jar",
+      "size": 3994,
+      "sha256": "e3a0745e51f9107cbc6d8ce1a91f8a31cee14b491e86a390aa05741c1dbedfad",
+      "mod_ids": [
+        {
+          "id": "xianmo_spelldmg_panel_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]qingyuanfashuchongfuxiufu-0.1.0.jar",
+      "size": 4204,
+      "sha256": "904bbcb9c046180300373315157b088125009f37b1a463986306aa60c5ff1fa6",
+      "mod_ids": [
+        {
+          "id": "xianmo_qingyuan_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]shuxingzhenduan-0.2.0.jar",
+      "size": 7914,
+      "sha256": "68cfbac57c69ad388a1885bc0e40021de7531ae3877f6ba1d318b9a4d799a37d",
+      "mod_ids": [
+        {
+          "id": "xianmo_diag",
+          "version": "0.2.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]tianzuzhijiefanzhuan-0.1.0.jar",
+      "size": 17020,
+      "sha256": "138a912352eb0fd84c19cdb2baacb472eaafdd7354c8eeaa62e8ee36d20bf68f",
+      "mod_ids": [
+        {
+          "id": "xianmo_tianzu_reverse",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]tizhishuxingyusuanxiufu-0.1.0.jar",
+      "size": 5381,
+      "sha256": "975355d0fa6fab8a9ff2fcb21cbf809109728edf7d15967271453d3472fa7bb3",
+      "mod_ids": [
+        {
+          "id": "xianmo_vitality_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]xuanzhongchifashushuxiufu-0.1.0.jar",
+      "size": 4734,
+      "sha256": "d9fa1e4f78ca20bbde9a4410a907cf898f1efb1e202608d2b20299ac5d2df6f8",
+      "mod_ids": [
+        {
+          "id": "xianmo_spellbook_sync",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔]xuwutuanyanshenfenbuquan-0.1.0.jar",
+      "size": 6539,
+      "sha256": "3ec179f6bea958056ce86804ee779572838ae3108ba100ee20040163553660a0",
+      "mod_ids": [
+        {
+          "id": "xianmo_xuwu_identity_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔·天劫]xianmo_tribulation-1.0.4.jar",
+      "size": 19013,
+      "sha256": "410280352fce197dda5606545cb90b3c1b8d2fca472f69f916cb7360a71692a6",
+      "mod_ids": [
+        {
+          "id": "xianmo_tribulation",
+          "version": "1.0.4"
+        }
+      ]
+    },
+    {
+      "file": "[仙魔·洞天]xianmo_dongtian-1.0.5.jar",
+      "size": 24596,
+      "sha256": "8adb16f7fcfbba1d783af5ab9989fa61654be6140e4dc5871be47a45a4a29252",
+      "mod_ids": [
+        {
+          "id": "xianmo_dongtian",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "file": "[优化;内存泄漏修复]alltheleaks-1.1.1+1.20.1-forge.jar",
+      "size": 1187126,
+      "sha256": "7b8e945da294b745e6aed9f88f28e232a767e032d7c2b8137a8ef36421d9fb33",
+      "mod_ids": [
+        {
+          "id": "alltheleaks",
+          "version": "1.1.1+1.20.1-forge"
+        }
+      ]
+    },
+    {
+      "file": "[优化;快速退出]Fastquit-3.0.1+1.20.1forge.jar",
+      "size": 316280,
+      "sha256": "bbb727d579b61dae348ceefc44ccbbd3af99831d2b9493dcac752de7adb5c365",
+      "mod_ids": [
+        {
+          "id": "fastquit",
+          "version": "3.0.1+1.20.1forge"
+        }
+      ]
+    },
+    {
+      "file": "[优化;星光]starlight-1.1.2+forge.1cda73c.jar",
+      "size": 110583,
+      "sha256": "e90763c86d362c7cb427dbb70e89985c11a882fdd69ae7d04ac2e23a106eb500",
+      "mod_ids": [
+        {
+          "id": "starlight",
+          "version": "1.1.2+forge.1cda73c"
+        }
+      ]
+    },
+    {
+      "file": "[优化;钠类似物]embeddium-0.3.31+mc1.20.1.jar",
+      "size": 1320675,
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "mod_ids": [
+        {
+          "id": "embeddium",
+          "version": "0.3.31+mc1.20.1"
+        },
+        {
+          "id": "rubidium",
+          "version": "0.7.1"
+        }
+      ]
+    },
+    {
+      "file": "[优化;铁氧体磁芯]ferritecore-6.0.1-forge.jar",
+      "size": 123034,
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "mod_ids": [
+        {
+          "id": "ferritecore",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[传送石碑／指路石] waystones-forge-1.20.1-14.1.20.jar",
+      "size": 533739,
+      "sha256": "f03014fabf2186a1dff69bbe2473b3373ab9d6c7d2ea8aa18e46b4f5c7dbacb2",
+      "mod_ids": [
+        {
+          "id": "waystones",
+          "version": "14.1.20"
+        }
+      ]
+    },
+    {
+      "file": "[修仙-万年练气筑基削弱沉淀也削]xiaoxiang_eternal_qi_nerf-1.0.0.jar",
+      "size": 4518,
+      "sha256": "44fe215c34f938f8eac0e2956bad07e24647c88e8248afa111e182248365989e",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_eternal_qi_nerf",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[修仙-修士卡顿优化]xiaoxiang_npc_spell_cache-1.0.0.jar",
+      "size": 3494,
+      "sha256": "6caf539b3fdf17f01e42cb39b52442abc58dda6cedddbc95a5e6c62a436564fd",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_npc_spell_cache",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[修仙-更符合天骄的雷劫]xiaoxiang_xiaohuleijie1.0.jar",
+      "size": 18828,
+      "sha256": "de0da50bf8b49b45febaf2ed51fa694afafbabb142f42142cb5fa9d5ceae7b66",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_xiaohuleijie",
+          "version": "1.0"
+        }
+      ]
+    },
+    {
+      "file": "[修仙-身份灵根体质拓展]xiaoxiang_more_spiritroots-1.13.6.jar",
+      "size": 133738,
+      "sha256": "4a7f35e3977f53599d67fbb2e1a94950848719ffff7bfdf5080a41433c59ad61",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_more_spiritroots",
+          "version": "1.13.6"
+        }
+      ]
+    },
+    {
+      "file": "[修复]仙魔法术集合补长2.0.0.jar",
+      "size": 14032,
+      "sha256": "18336288c2088da0a28b6ffe140317163bf88b71f0e87e6976471a8a3dc884ae",
+      "mod_ids": [
+        {
+          "id": "xm_enumset_fix",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[光子] photon-forge-1.20.1-1.1.17.jar",
+      "size": 5078005,
+      "sha256": "3bd09a759744e9e3b3e7315eaafa9dcd27945ef13331148e8b8169950560e5fb",
+      "mod_ids": [
+        {
+          "id": "photon",
+          "version": "1.1.17"
+        }
+      ]
+    },
+    {
+      "file": "[光影着色器]oculus-mc1.20.1-1.8.1.jar",
+      "size": 2857953,
+      "sha256": "974889154f6f8c6fcc9803858b7394e8c03461fa5f12d6dfdcf969f1c0959f8e",
+      "mod_ids": [
+        {
+          "id": "oculus",
+          "version": "1.8.1"
+        }
+      ]
+    },
+    {
+      "file": "[入定时流] xiaoxiang_meditation_timeflow-1.0.1.jar",
+      "size": 5913,
+      "sha256": "425178a07187c538e57761c82cecf7feb2a2712577e6d44fe654d4693a27add5",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_meditation_timeflow",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "file": "[兼容]xiuxian_ui_slots-1.0.0.jar",
+      "size": 1939,
+      "sha256": "5efe6c23f0d0c2a7a2a594ac37c200cdccea224eeb5e8852b1b1ef1832555229",
+      "mod_ids": [
+        {
+          "id": "xiuxian_ui_slots",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[农夫乐事] FarmersDelight-1.20.1-1.3.4.jar",
+      "size": 3311051,
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "mod_ids": [
+        {
+          "id": "farmersdelight",
+          "version": "1.20.1-1.3.4"
+        }
+      ]
+    },
+    {
+      "file": "[冰山] Iceberg-1.20.1-forge-1.1.25.jar",
+      "size": 134551,
+      "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3",
+      "mod_ids": [
+        {
+          "id": "iceberg",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[凡兽修仙传]beastify-0.2.25 (1).jar",
+      "size": 349017,
+      "sha256": "52d291802b890b4f45330f2def02e7c280b4cc97313965ce7dbfeef94a9b92ed",
+      "mod_ids": [
+        {
+          "id": "beastify",
+          "version": "0.2.25"
+        }
+      ]
+    },
+    {
+      "file": "[前置;帕秋莉手册]Patchouli-1.20.1-85-FORGE.jar",
+      "size": 642732,
+      "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5",
+      "mod_ids": [
+        {
+          "id": "patchouli",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[前置]architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "mod_ids": [
+        {
+          "id": "architectury",
+          "version": "9.2.14"
+        }
+      ]
+    },
+    {
+      "file": "[前置]cloth-config-11.1.136-forge.jar",
+      "size": 1181413,
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "mod_ids": [
+        {
+          "id": "cloth_config",
+          "version": "11.1.136"
+        }
+      ]
+    },
+    {
+      "file": "[前置]kotlinforforge-4.12.0-all.jar",
+      "size": 7442998,
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+    },
+    {
+      "file": "[前置]kubejs-forge-2001.6.5-build.26.jar",
+      "size": 1658792,
+      "sha256": "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb",
+      "mod_ids": [
+        {
+          "id": "kubejs",
+          "version": "2001.6.5-build.26"
+        }
+      ]
+    },
+    {
+      "file": "[前置]rhino-forge-2001.2.3-build.10.jar",
+      "size": 1798244,
+      "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+      "mod_ids": [
+        {
+          "id": "rhino",
+          "version": "2001.2.3-build.10"
+        }
+      ]
+    },
+    {
+      "file": "[剑匣专属栏位] jianxia_dock-1.0.0.jar",
+      "size": 55027,
+      "sha256": "c786b86da558f8383f8b221545ec5b9251511f963d0e3a53df25f497a93f38f7",
+      "mod_ids": [
+        {
+          "id": "jianxia_dock",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[剑道法术优化]qiqi_moyuan_tune-1.6.19.jar",
+      "size": 36264,
+      "sha256": "4b7b6d5334995e508a4255e1ed878d3f68205d2a000ba3c3835da75731f1ddb7",
+      "mod_ids": [
+        {
+          "id": "qiqi_moyuan_tune",
+          "version": "1.6.19"
+        }
+      ]
+    },
+    {
+      "file": "[功法法术遗忘]0.1.1(尝试修复问题).jar",
+      "size": 36638,
+      "sha256": "5a27dc83c1b16e3d4312984c6c7815068651296245079a610b699219929583c5",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_forget",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[加速火把] Torcherino-forge-1.20.1-20.0.0.jar",
+      "size": 120237,
+      "sha256": "20fa378f727a946a09750c2152379363e50a6985a8b84dc32a69d008d5d32ae6",
+      "mod_ids": [
+        {
+          "id": "torcherino",
+          "version": "20.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[动态 FPS] dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "size": 402345,
+      "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
+      "mod_ids": [
+        {
+          "id": "dynamic_fps",
+          "version": "3.11.4"
+        }
+      ]
+    },
+    {
+      "file": "[垃圾槽] trashslot-forge-1.20.1-15.1.5.jar",
+      "size": 117983,
+      "sha256": "7f038937dffeebc3885d347c47622d504a562da0bcce7873c50f2753db0a3746",
+      "mod_ids": [
+        {
+          "id": "trashslot",
+          "version": "15.1.5"
+        }
+      ]
+    },
+    {
+      "file": "[多态合成] polymorph-forge-0.49.11+1.20.1.jar",
+      "size": 301935,
+      "sha256": "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a",
+      "mod_ids": [
+        {
+          "id": "polymorph",
+          "version": "0.49.11+1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "[天妖传：妖兽强化]xiaoxiang_tianyao-1.0.7.jar",
+      "size": 108948,
+      "sha256": "508327d7ca35ad6bf120ab54fb341fa58b0f8ecbf100db6bed8ec91735ef3b45",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_tianyao",
+          "version": "1.0.7"
+        }
+      ]
+    },
+    {
+      "file": "[天诅之戒qeqe]_v1.jar",
+      "size": 28506,
+      "sha256": "36acfeadd0e6afee61b0abb7b6ae06a1f28c6bd71fdaeacd839ed254d293016a",
+      "mod_ids": [
+        {
+          "id": "tianzu",
+          "version": "0.2.2"
+        }
+      ]
+    },
+    {
+      "file": "[天道修仙系统]tiandao_system-1.0.0.jar",
+      "size": 204221,
+      "sha256": "e476e68c0012e46048ae8c384010f0395d16f49dfe04ca030e6312795de0db73",
+      "mod_ids": [
+        {
+          "id": "tiandao_system",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[天骄录：NPC强化]xiaoxiang_prodigy-0.5.0.jar",
+      "size": 2071885,
+      "sha256": "8450725ae1a2aea9a4bba200fd4bdc4973323dbcad6202f428c242ba5d0f256d",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_prodigy",
+          "version": "0.5.0"
+        }
+      ]
+    },
+    {
+      "file": "[太玄剑意提速]xiaoxiang_taixuanrate-1.1.0.jar",
+      "size": 4607,
+      "sha256": "b3440e93c1e62f4133ab1ab66fc64646dfebfe13a340aabbbb97453abb6de26d",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_taixuanrate",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[女仆换命盘]maid_fate_plate-1.0.0.jar",
+      "size": 30178,
+      "sha256": "358ef920ce33f5d33b96cb2fb3c33fe3febcab63b228d7a9a55be84923d3a9b0",
+      "mod_ids": [
+        {
+          "id": "maid_fate_physique",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[宗门令牌·阵纹·护宗大阵修复]sect_fix-1.2.8.jar",
+      "size": 10350,
+      "sha256": "ab3873f80f30a22d8b1dbaf3a4f892f582644cd2372d94d22cca19bbb9d8c2bd",
+      "mod_ids": [
+        {
+          "id": "sect_fix",
+          "version": "1.2.8"
+        }
+      ]
+    },
+    {
+      "file": "[宗门令牌绑定与改动]sect_bindfix-0.1.0.jar",
+      "size": 16141,
+      "sha256": "8f5379b17ef9d1a3e0ee6023c7854d287ffa6ee2f86501c035d3fe94fafacfc6",
+      "mod_ids": [
+        {
+          "id": "sect_bindfix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[宗门境界调整]xiaoxiang_sect_realm_fix-0.1.6.jar",
+      "size": 25757,
+      "sha256": "3d9d3e24b9b2596d7ec6fa03dbe9ff66d5155545c473fb5d64990f1f509a7bb0",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_sect_realm_fix",
+          "version": "0.1.6"
+        }
+      ]
+    },
+    {
+      "file": "[实体渲染机制优化] entityculling-forge-1.11.3-mc1.20.1.jar",
+      "size": 1515076,
+      "sha256": "86de2a9fc6538bc26e71e5393ae72018eb9bb349a5dbaa0645fd194da5654b66",
+      "mod_ids": [
+        {
+          "id": "entityculling",
+          "version": "1.11.3"
+        }
+      ]
+    },
+    {
+      "file": "[小地图]xaerominimap-forge-1.20.1-25.3.5.jar",
+      "size": 2128741,
+      "sha256": "ff04062fd1a89a0956383697fc47eba85d4cf3108dad95fe1ae76305dabaff27",
+      "mod_ids": [
+        {
+          "id": "xaerominimap",
+          "version": "25.3.5"
+        }
+      ]
+    },
+    {
+      "file": "[小夜更多丹药]xiaoye_more_pills-1.0.8.jar",
+      "size": 58483,
+      "sha256": "1288fbdc844ab6ec074b7e9e88009ae023b330d61f67e5034de33a3a3fba632d",
+      "mod_ids": [
+        {
+          "id": "xiaoye_more_pills",
+          "version": "1.0.8"
+        }
+      ]
+    },
+    {
+      "file": "[小夜更多体质（超标）]xiaoxiang_more_physiques-1.0.2.jar",
+      "size": 52292,
+      "sha256": "8f35335507b8465736596820fd4e730679b9d65d2cae26faccb88a5b954b6efc",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_more_physiques",
+          "version": "1.0.2"
+        }
+      ]
+    },
+    {
+      "file": "[小夜更好的宗门]xiaoxiang-fushu-2.0.1-崩溃修复.jar",
+      "size": 3491797,
+      "sha256": "56fd81984d7f616ada0a87ebc354f05e605fd42e755ec0c85cd219388d3df201",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_disciple_hall",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[小翔修仙世界-宗门数量提升]xiaoxiang_cultivation_tuning-1.0.1.jar",
+      "size": 5418,
+      "sha256": "5eeee2ed12d13ae0ddc882d27cba4330736aff4fc883133448702bc7dce08a03",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_cultivation_tuning",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "file": "[小翔修仙体验优化]xiaoxiang_experience-1.0.0.jar",
+      "size": 134577,
+      "sha256": "c2077509d2711f3a2c1e04c0bb4928855db4ba88c52d21525882fc0216366f6b",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_experience",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[小翔的修仙世界扩展] xiaoxiang_expansion-1.6.22.jar",
+      "size": 2007843,
+      "sha256": "64e32a3358c2cd043e4cea5f7fcd73b783d9ab59c80cbde0f196b1fcdc2b51ad",
+      "mod_ids": [
+        {
+          "id": "pobingfu",
+          "version": "1.6.22"
+        },
+        {
+          "id": "slashblade_casket",
+          "version": "1.1.13"
+        }
+      ]
+    },
+    {
+      "file": "[小翔的修仙世界的修复] xiaoxiang_worldgen_fix-1.0.59.jar",
+      "size": 69193,
+      "sha256": "8e3b1ee9f3b8bb7836e60d121880bb853f92794b6817e6bb7c2252deab8e40f3",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_worldgen_fix",
+          "version": "1.0.59"
+        }
+      ]
+    },
+    {
+      "file": "[小翔的修仙世界附属：更多日常法术]xiaoxiang_utility_spells-0.1.2.jar",
+      "size": 508335,
+      "sha256": "ed1a027832608d903bc1c9b7b9dde4209a98d9824c2456744e41f8a7c7a59cf1",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_utility_spells",
+          "version": "0.1.2"
+        },
+        {
+          "id": "twin_axe_arts",
+          "version": "1.0.0-r5"
+        },
+        {
+          "id": "mod_c6eefe42",
+          "version": "1.0.0-r2"
+        }
+      ]
+    },
+    {
+      "file": "[建筑手杖]constructionwand-1.20.1-2.15.5.jar",
+      "size": 185644,
+      "sha256": "7f30c38d6eb502e764e97c49bb49338c3cbbdc0c18d5c4b1b324ba527ed77eaa",
+      "mod_ids": [
+        {
+          "id": "constructionwand",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[御霄剑经优化]taixucap-1.0.1.jar",
+      "size": 5754,
+      "sha256": "dc34477999b2a2a7bf2dca2b080dd5aee2094ec54e4ac30af191a393c9eb1e86",
+      "mod_ids": [
+        {
+          "id": "taixucap",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "file": "[我来助你！] fast_tpa-forge1.20.1-1.3.0.jar",
+      "size": 30707,
+      "sha256": "7485d9d2419e1b593f3e51aa95cd3c225b90743d16c6770c15328134477968ea",
+      "mod_ids": [
+        {
+          "id": "fast_tpa",
+          "version": "1.3.0"
+        }
+      ]
+    },
+    {
+      "file": "[救救我的答辩网络] smsn-forge-1.4.3-1.20.1.jar",
+      "size": 134583,
+      "sha256": "d4cda714e52d4fc5cd6b4f7b2f10a44df99ea7585097f59f6ce345c4e61cf26f",
+      "mod_ids": [
+        {
+          "id": "smsn",
+          "version": "1.4.3-1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "[斗破苍穹附属]doupo-addon-7.01.jar",
+      "size": 1666294,
+      "sha256": "a15f7d257ffc69a703f585eb9563429ad659d325b89c7c2acd704b316f4d2a6c",
+      "mod_ids": [
+        {
+          "id": "fenjue",
+          "version": "7.01"
+        }
+      ]
+    },
+    {
+      "file": "[无障碍上坡] accessible-step-forge-mc1.20.1-2.4.0+1.20.1.jar",
+      "size": 129480,
+      "sha256": "e5d95b379fff5f9ee423f4d260fa9e83c5ff7d7860ea88086454e65156514ffc",
+      "mod_ids": [
+        {
+          "id": "accessible_step",
+          "version": "2.4.0+1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "[星穹洪荒拓展]xuanqiong_honghuang-1.2.8.jar",
+      "size": 16740,
+      "sha256": "08a4434b1819c58baeecceb18d23a26ed8389806dea04785c1f564a563d9565f",
+      "mod_ids": [
+        {
+          "id": "xuanqiong_honghuang",
+          "version": "1.2.8"
+        }
+      ]
+    },
+    {
+      "file": "[更多动画] notenoughanimations-forge-1.12.7-mc1.20.1.jar",
+      "size": 1872910,
+      "sha256": "e32732b87c6e0cf5031959c5746d1d3e8125dd39a9ba98627a2d2599d4085fb0",
+      "mod_ids": [
+        {
+          "id": "notenoughanimations",
+          "version": "1.12.7"
+        }
+      ]
+    },
+    {
+      "file": "[更好的进度显示]BetterAdvancements-1.20.1-0.3.2.161.jar",
+      "size": 71898,
+      "sha256": "b6b74abcb3588e38b22ae1f04daea1ade813442bad8947838e1d84f598da596f",
+      "mod_ids": [
+        {
+          "id": "betteradvancements",
+          "version": "0.3.2.161"
+        }
+      ]
+    },
+    {
+      "file": "[更真实的第一人称模型] firstperson-forge-2.7.3-mc1.20.1.jar",
+      "size": 1726107,
+      "sha256": "94441e7d294a51dc48754b7cd0f8780df38bb5c326feb46c2b88d2052fde42da",
+      "mod_ids": [
+        {
+          "id": "firstperson",
+          "version": "2.7.3"
+        }
+      ]
+    },
+    {
+      "file": "[更舒适的修仙]Atsoverhaul-1.1.1.jar",
+      "size": 9559593,
+      "sha256": "21413b6a3542c7f31f366c8e7d1dbe0b566264cb7a825055e3535bcdca7233c4",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_overhaul",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[汉化]xianmo_ui_tweaks-1.0.0.jar",
+      "size": 12399,
+      "sha256": "e8954c8967dcc2c30dc5ee1bbf03043e9a6057a302c3d197aef87426e06b1fa5",
+      "mod_ids": [
+        {
+          "id": "xianmo_ui_tweaks",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[法术功法搜索栏] fashusousuo-1.7.8-ctrl+左键可移动搜索栏（位置保存）.jar",
+      "size": 25599,
+      "sha256": "a4cea7ec68722ea094606fb8bf031851dd251d7bfc951d581ef557798f217056",
+      "mod_ids": [
+        {
+          "id": "spellsearch",
+          "version": "1.7.8"
+        }
+      ]
+    },
+    {
+      "file": "[洪荒突破修复] realmnext-1.0.0.jar",
+      "size": 16301,
+      "sha256": "b1cf3126c9ec60f0c507b95c22cba1ab5635ad49e8494585be522d7c38500bd2",
+      "mod_ids": [
+        {
+          "id": "realmnext",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[灵根拓展]xiaoxiang_linggen-2.9.2-mutation.jar",
+      "size": 29021914,
+      "sha256": "cc2139e2c75eef5f5e17acd5f687cf4f1b6f611d23685bf3eca261af0709c296",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_linggen",
+          "version": "2.9.2"
+        }
+      ]
+    },
+    {
+      "file": "[灵石矿脉] xiaoxiang_spirit_veins-1.0.0.jar",
+      "size": 54021,
+      "sha256": "ce385204ab4931433f98928c923f93ab7b619f75023dd51e65dda84c55ffa2aa",
+      "mod_ids": [
+        {
+          "id": "spirit_veins",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[炼丹炼器建筑自动建造]xiaoxiang_autobuild-1.0.0.jar",
+      "size": 7766,
+      "sha256": "f51e9df1bcf25001c8d7ffb22bb8a76913b44dd1b1dad21c04207ec333d28374",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_autobuild",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[炼器融合] xiaoxiang-fusion-1.0.0.jar",
+      "size": 26961,
+      "sha256": "88e0e71b95d1b2d1c7378d28c2afaf057355c9ead8b8e81b9b6034c4d9b721e0",
+      "mod_ids": [
+        {
+          "id": "xiaoxiangfusion",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[物品栏HUD+] inventoryhud.forge.1.20.1-3.4.26.jar",
+      "size": 238088,
+      "sha256": "01d9a2d1e26fffff78eb47f3e4837189e7567dde849810b1bf6d278520c1e971",
+      "mod_ids": [
+        {
+          "id": "inventoryhud",
+          "version": "3.4.26"
+        }
+      ]
+    },
+    {
+      "file": "[物品边框] ItemBorders-1.20.1-forge-1.2.2.jar",
+      "size": 20832,
+      "sha256": "23710606b68c5367ef28d2efa55d8efc4a7d1df8ac1f232e4327977cd1a16b56",
+      "mod_ids": [
+        {
+          "id": "itemborders",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[玄重尺]1.03.jar",
+      "size": 99036,
+      "sha256": "e8a9e92768253b29654fd533cede3192407ca19f764a8eca1ec5978de811979a",
+      "mod_ids": [
+        {
+          "id": "xuanzhongchi",
+          "version": "1.10"
+        }
+      ]
+    },
+    {
+      "file": "[玉 🔍] Jade-1.20.1-Forge-11.13.3.jar",
+      "size": 553487,
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "mod_ids": [
+        {
+          "id": "jade",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[现代化 UI] ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+      "size": 25104473,
+      "sha256": "49fea599522316ef7abd8897e8bcad3ed742d935f0a53726eba1f00c9ca8fe4c",
+      "mod_ids": [
+        {
+          "id": "modernui",
+          "version": "3.12.0.1"
+        }
+      ]
+    },
+    {
+      "file": "[现代化修复] modernfix-forge-5.27.89+mc1.20.1.jar",
+      "size": 1010226,
+      "sha256": "96750ec3e12b581ee7a936ce2b7c2b35251e97b6f729b2db8bc0d5c9a2dc12fa",
+      "mod_ids": [
+        {
+          "id": "modernfix",
+          "version": "5.27.89+mc1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "[界面调整]主界面左移与全按键自定义 layout_tuner-1.3.10.jar",
+      "size": 32319,
+      "sha256": "723abd51955ca663026024bd70e1549405478d68f97257aba2f087f8c0d88e64",
+      "mod_ids": [
+        {
+          "id": "layout_tuner",
+          "version": "1.3.10"
+        }
+      ]
+    },
+    {
+      "file": "[白的修仙拓展]baidexiuxiantuozhan-1.5.jar",
+      "size": 351796,
+      "sha256": "b9bba969e047285d5d2c0537073188d30a711c75f090ef0f48d4023a63e6eef6",
+      "mod_ids": [
+        {
+          "id": "baidexiuxiantuozhan",
+          "version": "1.0.0-r93"
+        }
+      ]
+    },
+    {
+      "file": "[祛魔编辑台] DisenchantmentEditTable-1.20-1.1.2.jar",
+      "size": 100605,
+      "sha256": "fda071b58ee9e2ff5f8944e654727fb800321f25af252b92a9f749ecac70b33e",
+      "mod_ids": [
+        {
+          "id": "editenchanting",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[神咒]shenzhou1.100.0.jar",
+      "size": 86007,
+      "sha256": "4d42dc3ede5b5dd36865e0b6d305e39b7fcd5615234d8a44ecbdaab856c3cd28",
+      "mod_ids": [
+        {
+          "id": "bazhou",
+          "version": "1.100.0"
+        }
+      ]
+    },
+    {
+      "file": "[秘境信息显示] xiaoxiang_manifestation_info-1.0.0.jar",
+      "size": 28735,
+      "sha256": "d667ad1542e6005207a6b6a9e011c73068503a7dc18a192d9e369ba7181c3682",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_manifestation_info",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[秘境随机武器防具饰品]secret_treasure_random-1.2.0.jar",
+      "size": 3702,
+      "sha256": "8c70576883b2e9bf40e6570fa6d84d175853644eabdef44835a0ed6c831a4af2",
+      "mod_ids": [
+        {
+          "id": "secret_treasure_random",
+          "version": "1.2.0"
+        }
+      ]
+    },
+    {
+      "file": "[竹叶清] aotake_sweep-forge-1.20.1-1.1.1.jar",
+      "size": 485168,
+      "sha256": "8157dd1a0ff43b565bda9931a3a935146ce6a0506b1e775fa72703d0b9455c50",
+      "mod_ids": [
+        {
+          "id": "aotake_sweep",
+          "version": "1.20.1-1.1.1"
+        }
+      ]
+    },
+    {
+      "file": "[自动汉化更新] I18nUpdateMod-3.7.0-all.jar",
+      "size": 50589,
+      "sha256": "4e69178deb2c0178ada0203f3e3938a307c76dae4d85a509b5347e56439cf4db"
+    },
+    {
+      "file": "[自定义局域网联机] lanserverproperties-1.11.1-forge.jar",
+      "size": 44387,
+      "sha256": "dd59193804b778cf8d42284695b325d945150e4a973fb04e961fcd8b0c807b89",
+      "mod_ids": [
+        {
+          "id": "lanserverproperties",
+          "version": "1.11.1"
+        }
+      ]
+    },
+    {
+      "file": "[自定义遁光效果]xiaoxiang_more_escape_light-1.0.0.jar",
+      "size": 96535,
+      "sha256": "745f1c6679d551d198bcf58d7658408320b76eed9b3401d6bbf851dc3c3879f6",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_more_escape_light",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[自然罗盘／生物群系指南针] NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "size": 227495,
+      "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+      "mod_ids": [
+        {
+          "id": "naturescompass",
+          "version": "1.20.1-1.12.0-forge"
+        }
+      ]
+    },
+    {
+      "file": "[苹果皮]appleskin-forge-mc1.20.1-2.5.1.jar",
+      "size": 47428,
+      "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+      "mod_ids": [
+        {
+          "id": "appleskin",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[补丁]真实修仙门槛修正1.1.0.jar",
+      "size": 3813,
+      "sha256": "31581a0e238e8d5b7c28f2187a681e4094c62e336d93d28010117aca21efbe2f",
+      "mod_ids": [
+        {
+          "id": "xm_real_only",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[词条抽取系统]xiaoxiang_wanfa_dual1.1.0.jar",
+      "size": 111442,
+      "sha256": "4f64116603391c25defff82e7f61677dcbb1f983cd1571960f36709415a8d06c",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_cheat",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[试验假人] dummmmmmy-1.20-2.0.12-forge.jar",
+      "size": 839685,
+      "sha256": "bd7f168ec56f14a25d36d9d0dc4d281e88f77b1ba678907b5c570e5c051a5ca4",
+      "mod_ids": [
+        {
+          "id": "dummmmmmy",
+          "version": "1.20-2.0.11"
+        }
+      ]
+    },
+    {
+      "file": "[超越维度] beyonddimensions-1.20.1-forge-0.7.30.jar",
+      "size": 1619002,
+      "sha256": "8dd8bab2c35e4e63fa0cbe49fd1bd61a42395aefb2b632e2927e35ba188a7ce5",
+      "mod_ids": [
+        {
+          "id": "beyonddimensions",
+          "version": "0.7.30"
+        }
+      ]
+    },
+    {
+      "file": "[车万女仆] touhoulittlemaid-1.5.3-forge+mc1.20.1.jar",
+      "size": 24413134,
+      "sha256": "8c341567e57aa3c006f9fa85c7a5e3bc36a53b1cca4e3538c3db705eeeea1bbc",
+      "mod_ids": [
+        {
+          "id": "touhou_little_maid",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[轻松建造] effortlessbuilding-1.20.1-3.11.jar",
+      "size": 2326090,
+      "sha256": "c40ee9a5b49fb4721e6e6a629d6236a640b6da76f95e3f636c77db8f2eb92dc2",
+      "mod_ids": [
+        {
+          "id": "effortlessbuilding",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[输入法冲突修复] IMBlocker-5.6.2.1-forge+1.17-1.20.4.jar",
+      "size": 232400,
+      "sha256": "d429017d6ad053acf6bccbb77750c9da398826a4782bda91cc3e142cb9e33c2a",
+      "mod_ids": [
+        {
+          "id": "imblocker",
+          "version": "5.6.2.1"
+        }
+      ]
+    },
+    {
+      "file": "[连锁破坏] ftb-ultimine-forge-2001.1.8.jar",
+      "size": 129653,
+      "sha256": "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730",
+      "mod_ids": [
+        {
+          "id": "ftbultimine",
+          "version": "2001.1.8"
+        }
+      ]
+    },
+    {
+      "file": "[通用拼音搜索] jecharacters-1.20.1-forge-4.6.12.jar",
+      "size": 273197,
+      "sha256": "0fbd81e9e0deb0bbe6802ea05e0d2b105a2eb634919cc5e9dcd0e4596f610f9d",
+      "mod_ids": [
+        {
+          "id": "jecharacters",
+          "version": "4.6.12"
+        }
+      ]
+    },
+    {
+      "file": "[遁光可控性优化]xiaoxiang_dunguang-0.1.0.jar",
+      "size": 7112,
+      "sha256": "000ac496551308433ed28a5ef42d8276e136aeeb75c9ec712e43c30f9c2a5a43",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_dunguang",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[道侣守护]xianmo_partner_keep-1.0.0.jar",
+      "size": 7571,
+      "sha256": "e662d65feffcedc079daf5662de99f0292fa5d38b053624b537f3b53122bb903",
+      "mod_ids": [
+        {
+          "id": "xianmo_partner_keep",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[遗骨回收]qiqi_bone_tune-1.1.0.jar",
+      "size": 16154,
+      "sha256": "8f4252e585552c236a07ff2f707e2408b192233cb4348829de453ece5e78365e",
+      "mod_ids": [
+        {
+          "id": "qiqi_bone_tune",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "[配置界面] configured-forge-1.20.1-2.2.3.jar",
+      "size": 418929,
+      "sha256": "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f",
+      "mod_ids": [
+        {
+          "id": "configured",
+          "version": "2.2.3"
+        }
+      ]
+    },
+    {
+      "file": "[镇妖塔边缘保护和冷却取消]tower_guard-1.0.0.jar",
+      "size": 5205,
+      "sha256": "830416ba6f3ee5f3da2980b50994c847439d4513c4591ce76865199f47290e7d",
+      "mod_ids": [
+        {
+          "id": "tower_guard",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[附魔描述] EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "size": 66883,
+      "sha256": "909d1941d4ef6e4b7336738ee31380d6e1117c3c22feb70b64fed47f1cba2b07",
+      "mod_ids": [
+        {
+          "id": "enchdesc",
+          "version": "17.1.21"
+        }
+      ]
+    },
+    {
+      "file": "[附魔灌注台] EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+      "size": 177441,
+      "sha256": "1fe75e73787718a864932415ce0785426c88b7051829ee34768ddbd2cf119fa5",
+      "mod_ids": [
+        {
+          "id": "enchantinginfuser",
+          "version": "8.0.3"
+        }
+      ]
+    },
+    {
+      "file": "[雷劫附属]xiaoxiang_leijie_addon-1.0.0.jar",
+      "size": 73774,
+      "sha256": "35d31904159f785b5d9cca03a07a892a84d3ccc4052f550f7f53bdfe52d7f8c6",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_leijie_addon",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "[饰品兼容与本命剑增强] smywjr-1.0.1.jar",
+      "size": 20108,
+      "sha256": "a992e8414c0ff1346d53641a50bb93fe3a5a37262a376df6757366584cc9dbed",
+      "mod_ids": [
+        {
+          "id": "smywjr",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "file": "[饰品栏]curios-forge-5.14.1+1.20.1.jar",
+      "size": 398066,
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "mod_ids": [
+        {
+          "id": "curios",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "[鼠标手势]MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "size": 76237,
+      "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "mod_ids": [
+        {
+          "id": "mousetweaks",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "balm-forge-1.20.1-7.3.44.jar",
+      "size": 561741,
+      "sha256": "c9dc421214fa3eccdcd5ad4d8974a422acef09396f5ee0f6250ae44cf5902810",
+      "mod_ids": [
+        {
+          "id": "balm",
+          "version": "7.3.44"
+        }
+      ]
+    },
+    {
+      "file": "bookfix-1.0.0.jar",
+      "size": 2643,
+      "sha256": "b303c1e87fb297c04c832d40b1ac90464277f0d7e84c5725133361d45f44538b",
+      "mod_ids": [
+        {
+          "id": "bookfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "byepregen-1.20.1-1.1.3.3-all.jar",
+      "size": 1386407,
+      "sha256": "9f932cc8015a45a4b11dcd55d5ee44cebc97656e62947b5e98bd58bdbec96deb",
+      "mod_ids": [
+        {
+          "id": "byepregen",
+          "version": "1.1.3.3"
+        }
+      ]
+    },
+    {
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "size": 40125,
+      "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "mod_ids": [
+        {
+          "id": "caelus",
+          "version": "3.2.0+1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "constantmusic-forge-1.20.1-1.0.5.jar",
+      "size": 152029,
+      "sha256": "5a07095073766b71cca5783f15903b8a3711ee8c2f86ee89ba1f341440c1efa0",
+      "mod_ids": [
+        {
+          "id": "constantmusic",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "file": "dantian-0.3.1.jar",
+      "size": 10793625,
+      "sha256": "4d2b8822148d400e946e2eefe0f822760f50feb7f6011cc56bf64036d871eb74",
+      "mod_ids": [
+        {
+          "id": "dantian",
+          "version": "0.3.1"
+        }
+      ]
+    },
+    {
+      "file": "dongtian_expansion-0.3.1.jar",
+      "size": 2046332,
+      "sha256": "2bec4e4eae6a1d6a1b09bbb2f8a8188ea76c772ed15b37344ac9918858ef42a0",
+      "mod_ids": [
+        {
+          "id": "dongtian_expansion",
+          "version": "0.3.1"
+        }
+      ]
+    },
+    {
+      "file": "dongtian_loot_fix-1.0.0.jar",
+      "size": 4880,
+      "sha256": "9a4b35d3e793b77ac254827c5fbd95d6e2bad510bc73d0759269e4bca327947a",
+      "mod_ids": [
+        {
+          "id": "dongtian_loot_fix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "e4mc-forge-6.2.3-自建版.jar",
+      "size": 5416639,
+      "sha256": "7184f377490f186f53834a04e0db4c056a3716c585bc0166f3e996ad77d895ed",
+      "mod_ids": [
+        {
+          "id": "e4mc",
+          "version": "6.2.3"
+        }
+      ]
+    },
+    {
+      "file": "fancymenu_forge_3.9.14_MC_1.20.1.jar",
+      "size": 26191988,
+      "sha256": "2d14bc9b0cb32e5e3f2f9661add8a78762f2b29df3fbb6db7412675786e76f16",
+      "mod_ids": [
+        {
+          "id": "fancymenu",
+          "version": "3.9.14"
+        }
+      ]
+    },
+    {
+      "file": "ftb-library-forge-2001.2.13.jar",
+      "size": 780558,
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+      "mod_ids": [
+        {
+          "id": "ftblibrary",
+          "version": "2001.2.13"
+        }
+      ]
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.8.5.jar",
+      "size": 1044857,
+      "sha256": "385b8888d7c739f554e3aa33855aa7f8d5f984cbb484fabc82d94d38f2c478fa",
+      "mod_ids": [
+        {
+          "id": "geckolib",
+          "version": "4.8.5"
+        }
+      ]
+    },
+    {
+      "file": "gongfa_fix-1.0.0.jar",
+      "size": 3439,
+      "sha256": "1e78709fc520c2dd264134cde8826d6df1846d2406ead7840220aec6af57abcb",
+      "mod_ids": [
+        {
+          "id": "gongfa_fix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "gongfagrid-1.0.0.jar",
+      "size": 3143,
+      "sha256": "325e653c791c1b27ccf78fb0cee005b5487d3f58841e20d0737116f38c6498be",
+      "mod_ids": [
+        {
+          "id": "gongfagrid",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "grottosectfix-1.0.0.jar",
+      "size": 4207,
+      "sha256": "c1784648a84f8a6aab446c27eb5afe7837f5aba69e501fa29e5b9b004e5ee8b3",
+      "mod_ids": [
+        {
+          "id": "grottosectfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "imst-2.1.0.jar",
+      "size": 463596,
+      "sha256": "ac45067364f2edb551e43b2d138681342f5f96c0338f0dedf4eb2c74ac487844",
+      "mod_ids": [
+        {
+          "id": "imst",
+          "version": "2.1.0"
+        }
+      ]
+    },
+    {
+      "file": "jeed-1.20-2.2.5.jar",
+      "size": 159288,
+      "sha256": "841dee59c98c1b490073866a47dbd77f13125d425a8c6a8e850cf8c43e699a83",
+      "mod_ids": [
+        {
+          "id": "jeed",
+          "version": "1.20-2.2.5"
+        }
+      ]
+    },
+    {
+      "file": "jiujiesoulfix-1.0.0.jar",
+      "size": 4004,
+      "sha256": "c398827f8a5cacfda93cb4673a3591755dfa056ca17eb2f2ce1604cc36ceb2ae",
+      "mod_ids": [
+        {
+          "id": "jiujiesoulfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "jlme-1.20.1forge-ver2a-all.jar",
+      "size": 911022,
+      "sha256": "e812027e74c0655d14c42bd7da95b4fd62a07ed76a28fe5cf5c01d9b84a74b47",
+      "mod_ids": [
+        {
+          "id": "jlme",
+          "version": "1.20.1forge-ver2a"
+        }
+      ]
+    },
+    {
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "size": 625185,
+      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+      "mod_ids": [
+        {
+          "id": "konkrete",
+          "version": "1.8.0"
+        }
+      ]
+    },
+    {
+      "file": "kxtest-0.2.8.jar",
+      "size": 17397,
+      "sha256": "6f4fd9589cc095a0524c9295c97fa224c7d4f0e74ffcc9f7e2e19bb0bde8905d",
+      "mod_ids": [
+        {
+          "id": "kxtest",
+          "version": "0.2.8"
+        }
+      ]
+    },
+    {
+      "file": "ldlib-forge-1.20.1-1.0.52.a.jar",
+      "size": 3125867,
+      "sha256": "a9b0827d264e0d15f90482de0d4783a28fc2dad9dfb477f344dc5e959168838d",
+      "mod_ids": [
+        {
+          "id": "ldlib",
+          "version": "1.0.52.a"
+        }
+      ]
+    },
+    {
+      "file": "libIPN-forge-1.20-4.0.2.jar",
+      "size": 693301,
+      "sha256": "cb96fa15eddc74c243677f7f5b6e3ecaa87bb33f4854ae0353646f304058add6",
+      "mod_ids": [
+        {
+          "id": "libipn",
+          "version": "4.0.2"
+        }
+      ]
+    },
+    {
+      "file": "lightspeed-1.20.1-2.0.5+hotfix.jar",
+      "size": 907912,
+      "sha256": "8531d652a1dc057414efe9824c9c8c97d1ceb6ca4ab935b802c91cc17d8281c9",
+      "mod_ids": [
+        {
+          "id": "lightspeed",
+          "version": "1.20.1-2.0.5+hotfix"
+        }
+      ]
+    },
+    {
+      "file": "lootr-forge-1.20-0.7.35.94.jar",
+      "size": 463485,
+      "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+      "mod_ids": [
+        {
+          "id": "lootr",
+          "version": "0.7.35.94"
+        }
+      ]
+    },
+    {
+      "file": "lukis-grand-capitals-1.1.3.jar",
+      "size": 9037598,
+      "sha256": "58182dc8d306afd944e708e0480d939a9adc3fcdab75c0bebd122a32c63d3851",
+      "mod_ids": [
+        {
+          "id": "mr_lukis_grandcapitals",
+          "version": "1.1.3"
+        }
+      ]
+    },
+    {
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "size": 37178,
+      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
+      "mod_ids": [
+        {
+          "id": "melody",
+          "version": "1.0.2"
+        }
+      ]
+    },
+    {
+      "file": "mijingqiyutuozhan-3.0.1.jar",
+      "size": 221288,
+      "sha256": "8d0faec81f5b7150b831fc37fc8504f5256dd3de48e2a5991c39cefc6d2226b3",
+      "mod_ids": [
+        {
+          "id": "secret_treasure_extra",
+          "version": "2.4.4"
+        }
+      ]
+    },
+    {
+      "file": "moonlight-1.20-2.16.39-forge.jar",
+      "size": 1423451,
+      "sha256": "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754",
+      "mod_ids": [
+        {
+          "id": "moonlight",
+          "version": "1.20-2.16.39"
+        }
+      ]
+    },
+    {
+      "file": "noisium-forge-2.3.0+mc1.20-1.20.1.jar",
+      "size": 218152,
+      "sha256": "b0b020250c81e8cce7776c3dc8f7085f269e2007570d5fbd492c4497ad60685c",
+      "mod_ids": [
+        {
+          "id": "noisium",
+          "version": "2.3.0+mc1.20-1.20.1"
+        }
+      ]
+    },
+    {
+      "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "size": 188661,
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+      "mod_ids": [
+        {
+          "id": "packetfixer",
+          "version": "3.3.2"
+        }
+      ]
+    },
+    {
+      "file": "physique_fix-1.0.0.jar",
+      "size": 4377,
+      "sha256": "b0c84927765d15928781c9ea92c9516100a0b790326cab2cdaa0c7373b256e00",
+      "mod_ids": [
+        {
+          "id": "physique_fix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "pml-1.0.5b-all.jar",
+      "size": 208289,
+      "sha256": "0e771972923907febbc3e3103b76bb2f872c72ca1ae8ca492d28cb9374039207",
+      "mod_ids": [
+        {
+          "id": "pml",
+          "version": "1.0.5b"
+        }
+      ]
+    },
+    {
+      "file": "preta-addon-1.1.8.jar",
+      "size": 7710266,
+      "sha256": "2b63b11eaa12ef72983df2e13253ea5c8e96af9aca4ef99de1c44fe26e801402",
+      "mod_ids": [
+        {
+          "id": "preta_addon",
+          "version": "1.1.8"
+        }
+      ]
+    },
+    {
+      "file": "primordial_xiaoxiang_bridge-1.0.80.jar",
+      "size": 182044116,
+      "sha256": "28673b9c7b5d9b26c684dc313eb6b393f1b6c7edc7df65c67206ff81c5c71783",
+      "mod_ids": [
+        {
+          "id": "primordial_xiaoxiang_bridge",
+          "version": "1.0.80"
+        }
+      ]
+    },
+    {
+      "file": "punchy-3.2b-forge-1.20.1.jar",
+      "size": 4500972,
+      "sha256": "e634d223e8d6c8ab943d6f27230d77ec7eca402da67472f056576254d2b5add7",
+      "mod_ids": [
+        {
+          "id": "punchy",
+          "version": "3.2b"
+        }
+      ]
+    },
+    {
+      "file": "qiqi_cultivation_patch-1.0.0.jar",
+      "size": 247504,
+      "sha256": "e3c7b2dbde16d915e6f430251521db9fc7de653de20a43909639b481542f1ca0",
+      "mod_ids": [
+        {
+          "id": "qiqi_cultivation_patch",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "qiqi_menu_audio_fix-1.0.1.jar",
+      "size": 13086,
+      "sha256": "44fa8ae5dadcfcb2e1ff2c59078dabcab2c5fef8af567daee36c9e6bfdb761e7",
+      "mod_ids": [
+        {
+          "id": "qiqi_menu_audio_fix",
+          "version": "1.0.1"
+        }
+      ]
+    },
+    {
+      "file": "qiqi_wanfa_bag-1.0.0-r6.jar",
+      "size": 46039,
+      "sha256": "44e9b32551cb109c367c95ffbf91377ed3965b0ab652434fb12398c3c53e2582",
+      "mod_ids": [
+        {
+          "id": "qiqi_wanfa_bag",
+          "version": "1.0.0-r6"
+        }
+      ]
+    },
+    {
+      "file": "qixiu_qiling-1.1.2.jar",
+      "size": 85336,
+      "sha256": "70a5ff59f169ff268584279707cbc0bec12753ce0cf9347e891cf72c7189a313",
+      "mod_ids": [
+        {
+          "id": "qiling",
+          "version": "1.1.2"
+        }
+      ]
+    },
+    {
+      "file": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "size": 713454,
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+      "mod_ids": [
+        {
+          "id": "radium",
+          "version": "0.12.4+git.26c9d8e"
+        }
+      ]
+    },
+    {
+      "file": "saturn-mc1.20.1-0.1.3.jar",
+      "size": 92319,
+      "sha256": "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8",
+      "mod_ids": [
+        {
+          "id": "saturn",
+          "version": "0.1.3"
+        }
+      ]
+    },
+    {
+      "file": "sectfix-1.0.8.jar",
+      "size": 4112,
+      "sha256": "ddd7d4b70c34dcedd240054b13ee22530c8ccdb0f572390d4888578e1d5c5830",
+      "mod_ids": [
+        {
+          "id": "sectfix",
+          "version": "1.0.8"
+        }
+      ]
+    },
+    {
+      "file": "shiyiyuedexiuxianfushu-1.3.4.jar",
+      "size": 1571337,
+      "sha256": "8ecdcac08674ddcaf41f3a73fce1b83660aeb290ec5d464555d0d03bfdce771b",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_editor",
+          "version": "1.3.4"
+        }
+      ]
+    },
+    {
+      "file": "sophisticatedcore-1.20.1-1.5.24.2453.jar",
+      "size": 1774479,
+      "sha256": "682e63c8a7e8eddeb8cd8c76683ec0517782c7c755af668f5884d84ed4172476",
+      "mod_ids": [
+        {
+          "id": "sophisticatedcore",
+          "version": "1.5.24.2453"
+        }
+      ]
+    },
+    {
+      "file": "spark-1.10.53-forge.jar",
+      "size": 3114590,
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+      "mod_ids": [
+        {
+          "id": "spark",
+          "version": "1.10.53"
+        }
+      ]
+    },
+    {
+      "file": "spellcompat-1.0.0.jar",
+      "size": 4059,
+      "sha256": "125d967c3b0193dbd45592624eb96a3c248ae5d3488fa6b0088742d39bd8c05d",
+      "mod_ids": [
+        {
+          "id": "spellcompat",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "taixuanfix-1.0.0.jar",
+      "size": 4399,
+      "sha256": "cd9400933be6f7b1e79865073cd29eb6c99718dd601a74aa8741763d4fa5ff4a",
+      "mod_ids": [
+        {
+          "id": "taixuanfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "talismanfix-1.0.0.jar",
+      "size": 4115,
+      "sha256": "9134b4200b84edaa49b7680431b8f968f072da20c838db86211486e95b884d86",
+      "mod_ids": [
+        {
+          "id": "talismanfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "tdd_origin-1.1.0.jar",
+      "size": 12175,
+      "sha256": "61a8ee936b5725a82847621ff51a95ed1f8788785c50cb689cad49f555940862",
+      "mod_ids": [
+        {
+          "id": "tdd_origin",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "thousand-demon-daggers-1.20.1-forge-1.2.8.jar",
+      "size": 1763863,
+      "sha256": "f2cc209c053f7265d7d614d02bbae8cda5732757c931a0c16e3fa61366e81b4c",
+      "mod_ids": [
+        {
+          "id": "thousand_demon_daggers",
+          "version": "1.2.8"
+        }
+      ]
+    },
+    {
+      "file": "tiandao_timefix-1.0.0.jar",
+      "size": 3231,
+      "sha256": "87eeb674f409212420328a2da97733a6b7dd55be53842468109689773827a5dd",
+      "mod_ids": [
+        {
+          "id": "tiandao_timefix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "touhou_maid_mine_together-1.1.11.jar",
+      "size": 128866,
+      "sha256": "9d165aeb0d48a1dcd81c92ec361fec4115a3888ff59af138c45f59ec78696642",
+      "mod_ids": [
+        {
+          "id": "touhou_maid_mine_together",
+          "version": "1.1.11"
+        }
+      ]
+    },
+    {
+      "file": "ultramarine-1.20.1-0.5.1.jar",
+      "size": 4818918,
+      "sha256": "f1a62626ffb9481b8f7ff46665fd5d822a10f81acd8116470a6b7915e5e206fb",
+      "mod_ids": [
+        {
+          "id": "ultramarine",
+          "version": "0.5.1"
+        }
+      ]
+    },
+    {
+      "file": "veinsectfix-1.0.0.jar",
+      "size": 2437,
+      "sha256": "1a09dbf1118d76f6e518096f1ca008e93ac11a88ff8af9918d8cdc7148d537aa",
+      "mod_ids": [
+        {
+          "id": "veinsectfix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "voxy-mc1.20.1-forge-client.jar",
+      "size": 14154512,
+      "sha256": "8b17b56443d49f8919094e1745e3305ed553b58f7f050216bb87ef61e02297a5",
+      "mod_ids": [
+        {
+          "id": "voxy",
+          "version": "0.3.3"
+        }
+      ]
+    },
+    {
+      "file": "xianmo-jiujie-fix-0.2.0.jar",
+      "size": 4552,
+      "sha256": "8fd807b07f63f36a8f5f5559a2d28749d973c2814be195f0260f175416c369b6",
+      "mod_ids": [
+        {
+          "id": "xianmo_jiujie_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "xianmo_natal_fix-0.1.0.jar",
+      "size": 5639,
+      "sha256": "3edc20c2afbf7b99ddc1616337f8786ffa047df9cfe78a402d7a7a8345e56b6a",
+      "mod_ids": [
+        {
+          "id": "xianmo_natal_fix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
+      "file": "xianmo_诸天法则与飞升-1.14.21_active108.jar",
+      "size": 63643673,
+      "sha256": "004591a075b7907a22cf8df666b3bc8402e7ca97b524c0b14353a62c270e4131",
+      "mod_ids": [
+        {
+          "id": "xianmo_addon",
+          "version": "1.14.21"
+        }
+      ]
+    },
+    {
+      "file": "xianmo_诸天法则兼容优化-1.0.42.jar",
+      "size": 37134,
+      "sha256": "a15f03c2ed5eb5c45443d2c7981d2652f9a528e489ca92904db39dc7ddf00733",
+      "mod_ids": [
+        {
+          "id": "xianmo_optimizer",
+          "version": "${file.jarVersion}"
+        }
+      ]
+    },
+    {
+      "file": "xianmoascendfix-1.0.3.jar",
+      "size": 7712,
+      "sha256": "ee1f962b66ec0fcf9306624e566d8caed54ba98d3f7d7d1175df67069fbc6afe",
+      "mod_ids": [
+        {
+          "id": "xianmoascendfix",
+          "version": "1.0.3"
+        }
+      ]
+    },
+    {
+      "file": "xianmofix-1.0.0.jar",
+      "size": 3176,
+      "sha256": "443ec165386019fa590ea67ab63f4d182ff5081923d205d41e858e23a4c24825",
+      "mod_ids": [
+        {
+          "id": "xianmofix",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "xianti_expansion-1.0.6.jar",
+      "size": 37199,
+      "sha256": "2df323a39a3e7590ccdf727d2ffe04cf4296534e7b67f430a06df2c2fb3803a5",
+      "mod_ids": [
+        {
+          "id": "xianti_expansion",
+          "version": "1.0.6"
+        }
+      ]
+    },
+    {
+      "file": "xianxiu_addon-4.0.1.jar",
+      "size": 10187171,
+      "sha256": "327258bb12c75a16e6724113bebd718f3557fd39fa7de8f4f4fada6fd1016595",
+      "mod_ids": [
+        {
+          "id": "xianxiu_addon",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiang_cultivation-0.3.377.jar",
+      "size": 288647088,
+      "sha256": "4972bfba6adf6aa1cd68b6318ed3afe6b0725cc0aef25747e4910bea1f98c106",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_cultivation",
+          "version": "0.3.377"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiang_second_soul-0.2.6.jar",
+      "size": 80378,
+      "sha256": "3ab6f2a266a830fa6a07efd604f1779c86911787af46415a1fe872e484d1a7da",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_second_soul",
+          "version": "0.2.6"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiang_sects-1.0.174-低密度45-25.jar",
+      "size": 5084675,
+      "sha256": "9366e594684807bda3fe32ad64b031464cddfa2b758b82a121e1db5548ed345a",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_sects",
+          "version": "1.0.174"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiang_wanfa_alchemy-0.1.13-放宽.jar",
+      "size": 342980,
+      "sha256": "cd1c91240e33794954389a688ee93155405350fa90115f0ad541725d3fc5b9a6",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanfa_alchemy",
+          "version": "0.1.13"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiangminigame小游戏开关附属-1.1.0.jar",
+      "size": 17912,
+      "sha256": "f8cdfa2a13b13c297fc97d2b0d97ec09a225480695425f27022f7f12b349c12c",
+      "mod_ids": [
+        {
+          "id": "xiaoxiangminigame",
+          "version": "1.1.0"
+        }
+      ]
+    },
+    {
+      "file": "xiaoxiangpatch-1.2.0，延迟优化.jar",
+      "size": 11629,
+      "sha256": "5161c20299fcf61405394a22ea8ac25b617d73b58048d73d5caa4d3b88cc6e67",
+      "mod_ids": [
+        {
+          "id": "xiaoxiangpatch",
+          "version": "1.2.0"
+        }
+      ]
+    },
+    {
+      "file": "xiuxian_vein-1.0.0_p10_14_native_worldgen.jar",
+      "size": 310310,
+      "sha256": "fa3008ff7f0065c420281c1d6be6e5abe08baadf582c4cc4e22a4d91e5cd2cc6",
+      "mod_ids": [
+        {
+          "id": "xiuxian_vein",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "xxbookreg-1.0.0.jar",
+      "size": 3579,
+      "sha256": "df0428918d2603cfd4984b7efd3e6b55ecba63c137c3710c6a209e340a0d59f6",
+      "mod_ids": [
+        {
+          "id": "xxbookreg",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "xxguitweak-1.0.2.jar",
+      "size": 10899,
+      "sha256": "cb7d79fbc5b9e0d9a054ff35fc1a6f44c92db7a4db1b71b3a1ac0b73947f2e25",
+      "mod_ids": [
+        {
+          "id": "xxguitweak",
+          "version": "1.0.2"
+        }
+      ]
+    },
+    {
+      "file": "yaoshou-7.9.1.jar",
+      "size": 6371451,
+      "sha256": "9716fac9f0114600c92e7a85c029f57197ea936f7c6a666983a1edf931b06ae6",
+      "mod_ids": [
+        {
+          "id": "yaoshou",
+          "version": "7.9.1"
+        }
+      ]
+    },
+    {
+      "file": "yaoshoufix-3.0.3.jar",
+      "size": 5759,
+      "sha256": "46f188c3fa167caf1559eb0dbae794b00f7ae32d64fee14bf3407316c07105df",
+      "mod_ids": [
+        {
+          "id": "yaoshoufix",
+          "version": "3.0.3"
+        }
+      ]
+    },
+    {
+      "file": "zhenyuaninput-1.0.5.jar",
+      "size": 10339,
+      "sha256": "441dd0780fc616958e26e530aeb3837a67365d39a838cb3e66861c3a100438c5",
+      "mod_ids": [
+        {
+          "id": "zhenyuaninput",
+          "version": "1.0.5"
+        }
+      ]
+    },
+    {
+      "file": "zhenyuankeep-1.0.0.jar",
+      "size": 3166,
+      "sha256": "b7e393e9592b2c10ba0b6eb14805ec7dbe6060405ef6f9720807588914d821ee",
+      "mod_ids": [
+        {
+          "id": "zhenyuankeep",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "zongmenlingpaizhaomu-1.0.0.jar",
+      "size": 15148,
+      "sha256": "e19463d9a3625b4125a393b658dbc4b57573d1f17a14a13a9818969135c54d6f",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_recruit",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "file": "【附属：含境界_正邪值扩展】xiu_shendao-0.3.3.jar",
+      "size": 113599,
+      "sha256": "1b305e8e58ccebf3f6a1e8016216640be242aa63e2d57c40744dfb555c9d4df6",
+      "mod_ids": [
+        {
+          "id": "xiu_shendao",
+          "version": "0.3.3"
+        }
+      ]
+    },
+    {
+      "file": "七七r24.jar",
+      "size": 580634,
+      "sha256": "531eecc81743f772d1e21224a50d475495dbf48e653761d21cb03f9f82730358",
+      "mod_ids": [
+        {
+          "id": "mod_8b3a01f7",
+          "version": "1.0.0-r24"
+        }
+      ]
+    },
+    {
+      "file": "修仙伙伴-3.11.0.jar",
+      "size": 163502,
+      "sha256": "e819ddd39f56f02c8def8eece0696e5b7bd7022f6e59b6c45f21f91f0820d8e3",
+      "mod_ids": [
+        {
+          "id": "xiuxian_companion_plus",
+          "version": "3.11.0"
+        }
+      ]
+    },
+    {
+      "file": "小翔修仙斗地主1.3.1.jar",
+      "size": 266531,
+      "sha256": "f72716ec35c559fb5b3d7eb8fecae6f384e29de50318b8c6f4273b9848fd8f59",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_doudizhu",
+          "version": "1.3.1"
+        }
+      ]
+    },
+    {
+      "file": "超级夺基术0.9.50-修复bug.jar",
+      "size": 244546,
+      "sha256": "f3121eec78c30771c49b3578c5dd6398eba6929ce7db5ed15f1ad2cf1e86b843",
+      "mod_ids": [
+        {
+          "id": "xiaoxiang_wanji",
+          "version": "0.9.50"
+        }
+      ]
+    },
+    {
+      "file": "逍遥西游-超脱纪元-0.4.3-alpha.1.jar",
+      "size": 498964,
+      "sha256": "28acfbd53605125503d7261b2a99546e622203a41c59d5ea5bcb9fd073d56fd0",
+      "mod_ids": [
+        {
+          "id": "wukong_transcendence",
+          "version": "0.4.3-alpha.1"
+        }
+      ]
+    }
+  ]
+}

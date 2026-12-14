@@ -24,6 +24,8 @@ def download(f):
     return f['path']
 
 def main():
+    if (ROOT / 'mods.lock.json').exists():
+        raise SystemExit('当前目录已应用版本化修复。请勿用旧 mrpack 恢复覆盖；若需原版，请在另一个空目录展开。')
     with zipfile.ZipFile(ROOT / 'modpack.mrpack') as z:
         index = json.loads(z.read('modrinth.index.json'))
         target('modrinth.index.json').write_bytes(z.read('modrinth.index.json'))
