@@ -7,7 +7,7 @@
 //   xianmo_sect_tags.js
 //
 // 性质：性能重构（A 档），行为严格等价：
-//   * 触发相位不变：仍然每 20 tick 扫描一次（全局计数器 % 20 === 0）；
+//   * 触发相位不变：仍然每 40 tick 扫描一次（全局计数器 % 40 === 0）；
 //   * 标签名、写入条件、写入顺序、player.tell 文案、命令名/输出都不变；
 //   * 每个玩家每轮只取一次 getTags() / getPersistentData() /
 //     CultivationCapability / 境界与分阶 id，7 个模块共享同一个 ctx；
@@ -610,7 +610,7 @@ function xmSwordSync(ctx, verbose) {
 	if (verbose || !xmHas(ctx, 'du_xiaoyan_met')) {
 		xsPrebuildRl()
 		put('du_xiaoyan_met', xsNearby(player, 16.0, function (e) {
-			return xsEntityTypeKey(e) === 'fenjue:xiao_yan'
+			return ['doupo:xiaoyan_sannianzhiyue', 'fenjue:xiao_yan'].indexOf(xsEntityTypeKey(e)) >= 0
 		}))
 	}
 
@@ -1192,17 +1192,17 @@ function xmSectSync(ctx, verbose) {
 }
 
 // =====================================================================
-// 统一调度：每 20 tick 一轮；顺序与原脚本加载顺序一致
+// 统一调度：每 40 tick 一轮；顺序与原脚本加载顺序一致
 // =====================================================================
 
 function xmSyncAll(ctx, verbose) {
-	try { xmMiscSync(ctx, verbose) } catch (e) {}
-	try { xmSwordSync(ctx, verbose) } catch (e) {}
-	try { xmExtraSync(ctx, verbose) } catch (e) {}
-	try { xmTiandaoSync(ctx, verbose) } catch (e) {}
-	try { xmRankSync(ctx, verbose) } catch (e) {}
-	try { xmRealmSync(ctx, verbose) } catch (e) {}
-	try { xmSectSync(ctx, verbose) } catch (e) {}
+	try { xmMiscSync(ctx, verbose) } catch (e) { xmWarn('Misc', e) }
+	try { xmSwordSync(ctx, verbose) } catch (e) { xmWarn('Sword', e) }
+	try { xmExtraSync(ctx, verbose) } catch (e) { xmWarn('Extra', e) }
+	try { xmTiandaoSync(ctx, verbose) } catch (e) { xmWarn('Tiandao', e) }
+	try { xmRankSync(ctx, verbose) } catch (e) { xmWarn('Rank', e) }
+	try { xmRealmSync(ctx, verbose) } catch (e) { xmWarn('Realm', e) }
+	try { xmSectSync(ctx, verbose) } catch (e) { xmWarn('Sect', e) }
 }
 
 ServerEvents.tick(function (event) {
@@ -1523,3 +1523,28 @@ ServerEvents.commandRegistry(function (event) {
 // 加载日志：原 7 条合并为 1 条
 // =====================================================================
 console.info('[仙魔核心] 统一标签调度已加载：每 ' + XM_SCAN_INTERVAL + ' tick 同步 7 个模块（杂项/剑道/额外/天道/品级/境界/宗门）')
+var xmWarnTimes = {}
+function xmWarn(module, err) {
+    var now = Date.now()
+    if (xmWarnTimes[module] && now - xmWarnTimes[module] < 60000) return
+    xmWarnTimes[module] = now
+    console.warn('[xianmo-core] ' + module + ' sync failed: ' + err)
+}
+
+PlayerEvents.tick(function(event) {
+    var player = event.player
+    if (player.level.isClientSide()) return
+    try {
+        var pd = player.persistentData
+        if (pd.getInt('fenjue_baji_beng_cooldown') > 0) player.addTag('fenjue_baji_cast')
+        if (pd.getInt('fenjue_wind_yunsha_cooldown') > 0) player.addTag('fenjue_wind_cast')
+        var menu = player.containerMenu
+        var active = String(menu.getClass().getName()).indexOf('com.fenjue.tiandi.TiandiAlchemyMenu') === 0
+        // Only menu transitions use the broader module; avoid a full entity scan every tick.
+        if (active !== pd.getBoolean('xs_menu_open')) xmSwordSync(xmBuildCtx(player), false)
+        if (active && menu.virtual && menu.virtual.pillCount() > 0) {
+            player.addTag('fenjue_tiandi_craft')
+            player.addTag('fenjue_tiandi_close')
+        }
+    } catch (err) { xmWarn('transient', err) }
+})

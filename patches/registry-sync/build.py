@@ -12,7 +12,7 @@ import zipfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-VERSION = "0.2.8"
+VERSION = "0.2.9"
 BASE_NAME = "kxtest-0.2.7.jar"
 BASE_SHA256 = "667ffc0d6f4fefef066e6078e4b8f66200ad847d82a2fce0925c771a568ab5e6"
 MIXIN_SHA256 = "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d"
@@ -79,6 +79,7 @@ def build():
         metadata = metadata.replace('version = "0.1.0"', 'version = "' + VERSION + '"', 1)
         metadata = metadata.replace('versionRange = "[0.3.377,)"', 'versionRange = "[0.3.377]"')
         metadata += '\n[[dependencies.kxtest]]\nmodId = "xiaoxiang_linggen"\nmandatory = true\nversionRange = "[2.9.2]"\nordering = "AFTER"\nside = "BOTH"\n'
+        metadata += '\n[[dependencies.kxtest]]\nmodId = "fenjue"\nmandatory = true\nversionRange = "*"\nordering = "AFTER"\nside = "BOTH"\n'
         entries["META-INF/mods.toml"] = metadata.encode()
         for source_root in (classes, HERE / "src/main/resources"):
             for path in source_root.rglob("*"):

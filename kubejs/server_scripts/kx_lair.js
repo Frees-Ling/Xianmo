@@ -84,10 +84,10 @@ function kxHasPeak(srv, player, tier) {
     if (!req) return true
     const tag = 'realm_' + req[0] + '_peak'
     try {
-        return srv.runCommandSilent('execute if entity @a[name="' + player.username + '",tag=' + tag + ']') === 1
+        return player.getTags().contains(tag)
     } catch (err) {
         console.error('[KXLAIR] peak check ' + err)
-        return true
+        return false
     }
 }
 
@@ -111,21 +111,33 @@ function kxs(srv, x, y, z, block) {
 }
 
 function kxBuildLair(player, tier) {
-    const srv = player.getServer()
+    const realServer = player.getServer()
+    const srv = {runCommandSilent: function(cmd) { return realServer.runCommandSilent('execute in xianmo:trials run ' + cmd) }}
     const pal = LAIR_PALETTES[tier] || LAIR_PALETTES['foundation']
     const brick = pal[0], floor = pal[1], roof = pal[2], eave = pal[3]
     const pillar = pal[4], beam = pal[5], bracket = pal[6], windowB = pal[7], lamp = pal[8]
 
-    const bp = player.blockPosition()
-    const cx = bp.getX(), cz = bp.getZ()
-    const cy = Math.min(bp.getY() + LAIR_RISE, LAIR_MAXY)
-    const h = LAIR_HALF, w = LAIR_WALL
-
     const pd = player.persistentData
+    if (!player.isAlive()) return false
+    const spd = realServer.persistentData
+    const slot = spd.getInt('kxNextTrialSlot')
+    if (slot < 0 || slot > 100000) { player.tell('道场地块已满，请联系管理员'); return false }
+    const cx = slot * 128, cz = 0, cy = 100
+    const h = LAIR_HALF, w = LAIR_WALL
+    if (realServer.runCommandSilent('execute in xianmo:trials run forceload add ' + (cx-h) + ' ' + (cz-h) + ' ' + (cx+h) + ' ' + (cz+h)) === 0) {
+        player.tell('无法加载试炼维度，请重启游戏后重试'); return false
+    }
+    spd.putInt('kxNextTrialSlot', slot + 1)
+    pd.putString('kxReturnDim', String(player.level.dimension))
     pd.putDouble('kxReturnX', player.getX())
     pd.putDouble('kxReturnY', player.getY())
     pd.putDouble('kxReturnZ', player.getZ())
-
+    pd.putString('kxTrialTag', 'kx_instance_' + slot)
+    pd.putInt('kxSchema', 2)
+    pd.putBoolean('kxRewardGranted', false)
+    pd.putInt('kxBX', cx); pd.putInt('kxBY', cy); pd.putInt('kxBZ', cz)
+    pd.putBoolean('kxActive', true)
+    try {
     // 岛基
     kxf(srv, cx - h, cy - 3, cz - h, cx + h, cy - 3, cz + h, 'minecraft:stone')
     kxf(srv, cx - h, cy - 2, cz - h, cx + h, cy - 2, cz + h, brick)
@@ -187,7 +199,7 @@ function kxBuildLair(player, tier) {
 
     // 四角宝箱 + 宫灯
     for (const c of [[-h + 3, -h + 3], [h - 3, -h + 3], [-h + 3, h - 3], [h - 3, h - 3]]) {
-        kxs(srv, cx + c[0], cy, cz + c[1], 'minecraft:chest[facing=south]{LootTable:"kxtest:chests/lair_basic"}')
+        kxs(srv, cx + c[0], cy, cz + c[1], 'minecraft:chest[facing=south]')
         kxs(srv, cx + c[0], cy + 1, cz + c[1], 'minecraft:air')
         kxs(srv, cx + c[0], cy + 2, cz + c[1], lamp)
     }
@@ -195,7 +207,7 @@ function kxBuildLair(player, tier) {
     // 归位台（西侧，避开山门落点）
     const padX = cx - h + 4
     const pad = cz + 3
-    kxf(srv, padX - 1, cy, pad - 1, padX + 1, cy, pad + 1, 'minecraft:gold_block')
+    kxf(srv, padX - 1, cy, pad - 1, padX + 1, cy, pad + 1, 'minecraft:polished_blackstone')
     kxf(srv, padX - 1, cy + 1, pad - 1, padX + 1, cy + 3, pad + 1, 'minecraft:air')
 
     pd.putInt('kxBX', cx)
@@ -205,44 +217,64 @@ function kxBuildLair(player, tier) {
     pd.putInt('kxPadZ', pad)
     pd.putBoolean('kxActive', true)
 
-    kxc(srv, 'tp ' + player.username + ' ' + (cx + 0.5) + ' ' + (cy + 1) + ' ' + (cz + h - 3.5) + ' 180 0')
+    if (kxc(srv, 'tp ' + player.username + ' ' + (cx + 0.5) + ' ' + (cy + 1) + ' ' + (cz + h - 3.5) + ' 180 0') !== 1) { kxGoBack(player, '传送失败'); return false }
     kxc(srv, 'effect give ' + player.username + ' minecraft:slow_falling 20 0 true')
     const bossCmd = 'kxtest:boss_' + tier
     const cxF = cx + 0.5
     const cyF = cy + 2
     const czF = cz + 0.5
-    const exists = kxc(srv, 'execute if entity @e[type=' + bossCmd + ',distance=0..40,x=' + cxF + ',y=' + cyF + ',z=' + czF + ',limit=1]')
-    if (exists === 1) {
-        console.info('[KXLAIR] boss already present for ' + tier + ', skip summon')
-    } else {
-        kxc(srv, 'summon ' + bossCmd + ' ' + cxF + ' ' + cyF + ' ' + czF)
-        console.info('[KXLAIR] summoned ' + bossCmd)
+    const tag = pd.getString('kxTrialTag')
+    if (kxc(srv, 'summon ' + bossCmd + ' ' + cxF + ' ' + cyF + ' ' + czF + ' {Tags:["kxlair_boss","' + tag + '"]}') !== 1) {
+        player.tell('Boss 创建失败，正在退出道场；图纸未消耗')
+        kxGoBack(player, '创建失败')
+        return false
     }
-    kxc(srv, 'tag @e[type=' + bossCmd + ',distance=0..6,x=' + cxF + ',y=' + (cyF - 1) + ',z=' + czF + ',limit=1] add kxlair_boss')
+    pd.putBoolean('kxBossSpawned', true)
 
     player.tell('\u00a7d' + (LAIR_NAMES[tier] || tier) + '\u5df2\u5f00\u542f\uff1aBoss \u5df2\u964d\u4e34')
-    player.tell('\u00a7b\u79bb\u5f00\u8bf7\u7ad9\u4e0a\u5c71\u95e8\u5185\u4fa7\u7684\u91d1\u5757\u5f52\u4f4d\u53f0')
+    player.tell('\u00a7b\u79bb\u5f00\u8bf7\u7ad9\u4e0a\u5c71\u95e8\u5185\u4fa7\u7684\u9ed1\u77f3\u5f52\u4f4d\u53f0')
+    } catch (err) {
+        console.error('[KXLAIR] build failed: ' + err)
+        kxGoBack(player, '建造异常')
+        return false
+    }
+    return true
 }
 
 function kxGoBack(player, why) {
     const pd = player.persistentData
     if (!pd.getBoolean('kxActive')) return false
     const srv = player.getServer()
+    if (pd.getInt('kxSchema') !== 2) {
+        pd.putBoolean('kxActive', false)
+        player.tell('旧道场状态已解除；为保护地形，旧区域不自动清空')
+        return true
+    }
     const bx = pd.getInt('kxBX'), by = pd.getInt('kxBY'), bz = pd.getInt('kxBZ')
     const rx = pd.getDouble('kxReturnX'), ry = pd.getDouble('kxReturnY'), rz = pd.getDouble('kxReturnZ')
-    kxc(srv, 'tp ' + player.username + ' ' + rx + ' ' + ry + ' ' + rz)
-    kxc(srv, 'effect give ' + player.username + ' minecraft:slow_falling 15 0 true')
-    kxf(srv, bx - LAIR_HALF, by - 3, bz - LAIR_HALF, bx + LAIR_HALF, by + LAIR_WALL + 12, bz + LAIR_HALF, 'minecraft:air')
-    kxc(srv, 'execute at ' + player.username + ' run particle minecraft:end_rod ~ ~1 ~ 1.5 1.5 1.5 0.1 250 force')
-    kxc(srv, 'tag @e[tag=kxlair_boss] remove kxlair_boss')
+    const dim = pd.getString('kxReturnDim')
+    if (!/^[a-z0-9_.-]+:[a-z0-9_/. -]+$/.test(dim) || dim.indexOf(' ') >= 0) throw new Error('Invalid return dimension')
+    if (srv.runCommandSilent('execute in ' + dim + ' run tp ' + player.username + ' ' + rx + ' ' + ry + ' ' + rz) !== 1) {
+        player.tell('返回失败，已保留道场状态，请重试 /kxlair leave'); return false
+    }
+    const tag = pd.getString('kxTrialTag')
+    kxLoadTrial(player, 'add')
+    srv.runCommandSilent('execute in xianmo:trials run kill @e[tag=' + tag + ']')
+    srv.runCommandSilent('execute in xianmo:trials run fill ' + (bx-16) + ' ' + (by-3) + ' ' + (bz-16) + ' ' + (bx+16) + ' ' + (by+16) + ' ' + (bz+16) + ' air')
+    srv.runCommandSilent('execute in xianmo:trials run forceload remove ' + (bx-16) + ' ' + (bz-16) + ' ' + (bx+16) + ' ' + (bz+16))
+
     pd.putBoolean('kxActive', false)
     player.tell('\u00a7b\u5df2\u8fd4\u56de\u5730\u9762\uff1a' + why)
     return true
 }
 
 function kxCheckPlayer(player) {
+    if (!player.isAlive()) return
     const pd = player.persistentData
     if (!pd.getBoolean('kxActive')) return
+    if (pd.getInt('kxSchema') !== 2) { kxGoBack(player, '旧状态迁移'); return }
+    if (String(player.level.dimension) !== 'xianmo:trials') { kxGoBack(player, '离开试炼维度'); return }
+    kxAwardLair(player)
     const bx = pd.getInt('kxBX'), by = pd.getInt('kxBY')
     const padX = pd.getInt('kxPadX'), pz = pd.getInt('kxPadZ')
     const dx = player.getX() - (padX + 0.5)
@@ -277,7 +309,8 @@ Object.keys(LAIR_PALETTES).forEach(function (tier) {
             }
             return
         }
-        kxBuildLair(ply, tier)
+        if (kxBuildLair(ply, tier) !== true) return
+        if (!ply.isCreative()) ev.item.count--
         ply.swing()
     })
 })
@@ -304,8 +337,8 @@ ServerEvents.commandRegistry(function (ev) {
         .then(Commands.literal('reset').executes(function (ctx) {
             const p1 = ctx.source.player
             if (p1) {
-                p1.persistentData.putBoolean('kxActive', false)
-                p1.tell('\u00a7a\u9053\u573a\u72b6\u6001\u5df2\u91cd\u7f6e')
+                kxGoBack(p1, '重置')
+
             }
             return 1
         }))
@@ -333,3 +366,45 @@ ServerEvents.recipes(function (ev) {
         ], { S: mat, P: 'minecraft:paper' })
     })
 })
+
+// 奖励只在本实例 Boss 消失且玩家仍存活时解锁一次。
+function kxAwardLair(player) {
+    const pd = player.persistentData
+    if (!pd.getBoolean('kxBossSpawned') || pd.getBoolean('kxRewardGranted') || !player.isAlive()) return
+    const srv = player.getServer(), tag = pd.getString('kxTrialTag')
+    if (!srv.persistentData.getBoolean('kxDefeated_' + tag)) return
+    pd.putBoolean('kxRewardGranted', true)
+    const x = pd.getInt('kxBX'), y = pd.getInt('kxBY'), z = pd.getInt('kxBZ')
+    for (const corner of [[-13,-13],[13,-13],[-13,13],[13,13]]) {
+        srv.runCommandSilent('execute in xianmo:trials run setblock ' + (x+corner[0]) + ' ' + y + ' ' + (z+corner[1]) + ' chest{LootTable:"kxtest:chests/lair_basic"}')
+    }
+}
+
+EntityEvents.death(function(event) {
+    if (!event.source || !event.source.player) return
+    const server = event.source.player.getServer()
+    server.getPlayerList().getPlayers().forEach(function(player) {
+        const pd = player.persistentData
+        if (pd.getBoolean('kxActive') && pd.getInt('kxSchema') === 2 && event.entity.getTags().contains(pd.getString('kxTrialTag'))) {
+            server.persistentData.putBoolean('kxDefeated_' + pd.getString('kxTrialTag'), true)
+        }
+    })
+})
+
+// 试炼建筑不是可重复领取的材料包；宝箱交互仍可正常进行。
+BlockEvents.broken(function(event) {
+    if (String(event.level.dimension) === 'xianmo:trials') event.cancel()
+})
+BlockEvents.placed(function(event) {
+    if (String(event.level.dimension) === 'xianmo:trials') event.cancel()
+})
+
+// 离线不持续强制加载试炼区，登录时恢复；实例状态保留用于返回。
+PlayerEvents.loggedOut(function(event) { kxLoadTrial(event.player, 'remove') })
+PlayerEvents.loggedIn(function(event) { kxLoadTrial(event.player, 'add') })
+function kxLoadTrial(player, action) {
+    const pd = player.persistentData
+    if (!pd.getBoolean('kxActive') || pd.getInt('kxSchema') !== 2) return
+    const x = pd.getInt('kxBX'), z = pd.getInt('kxBZ')
+    player.getServer().runCommandSilent('execute in xianmo:trials run forceload ' + action + ' ' + (x-16) + ' ' + (z-16) + ' ' + (x+16) + ' ' + (z+16))
+}

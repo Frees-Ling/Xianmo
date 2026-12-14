@@ -2,7 +2,8 @@
 
 function kxLeashOne(player) {
     const lpd = player.persistentData
-    if (!lpd.getBoolean('kxActive')) return
+    if (!lpd.getBoolean('kxActive') || lpd.getInt('kxSchema') !== 2) return
+    const instanceTag = lpd.getString('kxTrialTag')
     const lbx = lpd.getInt('kxBX')
     const lby = lpd.getInt('kxBY')
     const lbz = lpd.getInt('kxBZ')
@@ -11,18 +12,18 @@ function kxLeashOne(player) {
     const cy = lby + 1
     const cz = lbz + 0.5
 
-    const cmd = 'tp @e[tag=kxlair_boss,distance=20..90,x=' + cx + ',y=' + lby + ',z=' + cz +
+    const cmd = 'tp @e[tag=' + instanceTag + ',distance=20..90,x=' + cx + ',y=' + lby + ',z=' + cz +
         ',limit=10] ' + cx + ' ' + cy + ' ' + cz
     try {
-        lsrv.runCommandSilent(cmd)
+        lsrv.runCommandSilent('execute in xianmo:trials run ' + cmd)
     } catch (err) {
         console.error('[KXLEASH] tp ' + err)
     }
 
-    const cmd2 = 'effect give @e[tag=kxlair_boss,distance=0..12,x=' + cx + ',y=' + lby + ',z=' + cz +
+    const cmd2 = 'effect give @e[tag=' + instanceTag + ',distance=0..12,x=' + cx + ',y=' + lby + ',z=' + cz +
         ',limit=10] minecraft:slow_falling 10 0 true'
     try {
-        lsrv.runCommandSilent(cmd2)
+        lsrv.runCommandSilent('execute in xianmo:trials run ' + cmd2)
     } catch (err) {
         console.error('[KXLEASH] effect ' + err)
     }

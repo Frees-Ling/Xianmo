@@ -1,9 +1,7 @@
 // =====================================================================
 // 萧炎 · 三年之约：金丹后必定刷出一次（每个存档只刷一次）
 // ---------------------------------------------------------------------
-// 配合 jar 本体改动：com/fenjue/xiaoyan/XiaoYanSpawner 的随机刷新
-// （SPAWN_CHANCE 1e-5）已在 [斗破苍穹附属]v4.3.jar 内改为 0，随机刷新彻底关闭。
-//
+// kxtest 0.2.9 的 XiaoYanSpawnerMixin 关闭模组本体随机刷新。
 // 本脚本负责“必定刷一次”：
 //   * 玩家境界达到 金丹（Realm.GOLDEN_CORE，ordinal = 3）之后，
 //     在玩家附近 6~12 格刷出 1 只萧炎；
@@ -203,9 +201,8 @@ function xySpawn(server, player) {
 		var x = px + Math.cos(ang) * dist
 		var z = pz + Math.sin(ang) * dist
 		var y = py + 2
-		var cmd = 'summon ' + XY_ENTITY + ' ' + x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + z.toFixed(2)
-		server.runCommandSilent(cmd)
-		return true
+		var cmd = 'execute at ' + player.username + ' run summon ' + XY_ENTITY + ' ' + x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + z.toFixed(2)
+		return server.runCommandSilent(cmd) === 1
 	} catch (e) {
 		console.warn('[萧炎] 刷出指令失败：' + e)
 		return false
@@ -268,7 +265,7 @@ ServerEvents.tick(function (event) {
 		if (ord < XY_MIN_ORDINAL) continue
 
 		// 存档里已有萧炎：只补标记，不重复刷
-		if (xyNearby(player, 128)) {
+		if (xyExisting(server)) {
 			xyFlagSet(player, server)
 			console.info('[萧炎] 检测到已存在的萧炎，写入一次性标记（不再刷新）')
 			return
@@ -283,3 +280,13 @@ ServerEvents.tick(function (event) {
 		return
 	}
 })
+// 检查所有已加载维度中的实体；未加载实体仍由持久标记防重复。
+function xyExisting(server) {
+    var levels = server.getAllLevels().iterator()
+    while (levels.hasNext()) {
+        var level = levels.next()
+        var dim = String(level.dimension)
+        if (server.runCommandSilent('execute in ' + dim + ' if entity @e[type=' + XY_ENTITY + ']') > 0) return true
+    }
+    return false
+}

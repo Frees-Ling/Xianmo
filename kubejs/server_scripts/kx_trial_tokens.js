@@ -41,9 +41,10 @@ function kxPeakOk(server, player, tierId) {
     const req = KX_PEAK_REQ[tierId]
     if (!req) return true
     try {
-        return server.runCommandSilent('execute if entity @a[name="' + player.username + '",tag=realm_' + req[0] + '_peak"]') === 1
+        return player.getTags().contains('realm_' + req[0] + '_peak')
     } catch (err) {
-        return true
+        console.error('[KXTRIAL] peak check: ' + err)
+        return false
     }
 }
 
@@ -70,8 +71,9 @@ function kxSummonBoss(player, tierId) {
     const name = player.username
     const cmd = 'execute at ' + name + ' run summon kxtest:boss_' + tierId + ' ~ ~2 ~'
     try {
-        server.runCommandSilent(cmd)
-        player.tell('\u00a7d\u8bd5\u70bc\u5f00\u59cb\uff1a\u4fee\u58eb\u5df2\u964d\u4e34')
+        if (server.runCommandSilent(cmd) !== 1) return false
+        player.tell('试炼开始：修士已降临')
+        return true
     } catch (err) {
         console.error('[KXTRIAL] summon failed: ' + err)
         player.tell('\u00a7c\u53ec\u5524\u5931\u8d25')
@@ -87,7 +89,7 @@ KX_TIERS.forEach(function (t) {
         const player = event.player
         const item = event.item
         if (event.hand !== 'main_hand') return
-        kxSummonBoss(player, t[0])
+        if (kxSummonBoss(player, t[0]) !== true) return
         if (!player.isCreative()) {
             item.count = item.count - 1
         }

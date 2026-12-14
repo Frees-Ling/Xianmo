@@ -34,7 +34,7 @@ ItemEvents.rightClicked(DICE_ID, event => {
         var pd = player.persistentData
         var now = level.getGameTime()
         var last = pd.getLong(TAG_LAST)
-        if (last > 0 && now - last < DICE_COOLDOWN_TICKS) {
+        if (pd.contains(TAG_LAST) && now - last < DICE_COOLDOWN_TICKS) {
             onCooldown = true
             mins = Math.ceil((DICE_COOLDOWN_TICKS - (now - last)) / 1200)
         } else {
@@ -45,6 +45,7 @@ ItemEvents.rightClicked(DICE_ID, event => {
         }
     } catch (e) {
         console.warn('[仙魔·气运骰] 处理异常：' + e)
+        onCooldown = true
     }
 
     if (onCooldown) {

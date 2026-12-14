@@ -132,7 +132,7 @@ class RegistryFixTests(unittest.TestCase):
                     self.assertEqual(original.read(name), patched.read(name), name)
             config = json.loads(patched.read("kxtest.registryfix.mixins.json"))
             self.assertTrue(config["required"])
-            self.assertEqual(config["mixins"], ["ModItemsLinggenMixin"])
+            self.assertEqual(config["mixins"], ["ModItemsLinggenMixin", "XiaoYanSpawnerMixin"])
             self.assertIn(b"MixinConfigs: kxtest.registryfix.mixins.json",
                           patched.read("META-INF/MANIFEST.MF"))
         javap = subprocess.run([builder.java_tool("javap"), "-p", "-v", "-classpath", str(self.output),
