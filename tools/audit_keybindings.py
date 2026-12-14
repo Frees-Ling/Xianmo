@@ -30,5 +30,8 @@ for key,entries in collisions.items():
   text.append(f'{label} (`{identifier}`，options.txt:{v["line"]})'+('【已移除模组残留】' if v['removed_mod'] else ''))
  lines.append('| '+key+' | '+'；'.join(text)+' |')
 lines+=['','## 重点处理顺序','','1. 鼠标侧键 4：FTB 连锁与千魔匕首格挡。','2. M/B/Y/Z：Xaero 地图与宗门精通、储物袋/领域术/图鉴、本命飞剑指令、遁光轮盘等。','3. V/J/R/G/K/O/C：多个修仙操作或界面同时共用。','4. 单引号：光影重载与开关光影。','5. Tab、左右 Alt、中括号、F8 等其他复用，需结合持物/菜单状态确定。','','## 补充检查','','- config/punchy/triggerable-keybindings.json 的两个扩展绑定均为 unknown，没有新增冲突。','- Inventory Profiles Next 配置未发现显式自定义热键，模组默认快捷键仍需在游戏控制界面查看。','- ConstructionWand ShiftOpt=false，Ctrl 功能可能只在持手杖时生效，应测试 Ctrl 疾跑与工具选项的条件冲突。','- options.txt 中 Sophisticated Core 已删除模组的三个快捷键是残留，不会单独加载模组；报告已标出，不视为必然活跃冲突。','- 模组文件里按代码注册、但尚未写入 options.txt 的默认键不在本次完整性保证范围。需实际启动后重新保存控制设置再运行本工具。']
+if not collisions:
+ a=lines.index('## 重点处理顺序');b=lines.index('## 补充检查');lines[a:b]=['## 当前结论','','当前保存配置没有重复绑定；组合键仍需实际游戏验证。','']
+ lines=[line for line in lines if not line.startswith('- options.txt 中 Sophisticated Core')]
 (ROOT/'代码审查/按键冲突检查.md').write_text('\n'.join(lines)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k not in ('collisions','limits')},ensure_ascii=False))
