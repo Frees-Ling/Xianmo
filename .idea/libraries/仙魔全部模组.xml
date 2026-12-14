@@ -19,7 +19,6 @@
       <root url="jar://$PROJECT_DIR$/mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/Searchables-forge-1.20.1-1.0.3.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/TerraBlender-forge-1.20.1-3.0.1.11.jar!/" />
-      <root url="jar://$PROJECT_DIR$/mods/[FTB 区块] ftb-chunks-forge-2001.3.8.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/[FTB任务]ftb-quests-forge-2001.4.22.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/[FTB团队]ftb-teams-forge-2001.3.2.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/[JEI物品管理器] jei-1.20.1-forge-15.62.0.219.jar!/" />
@@ -203,7 +202,6 @@
       <root url="jar://$PROJECT_DIR$/mods/saturn-mc1.20.1-0.1.3.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/sectfix-1.0.8.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/shiyiyuedexiuxianfushu-1.3.4.jar!/" />
-      <root url="jar://$PROJECT_DIR$/mods/sophisticatedcore-1.20.1-1.5.24.2453.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/spark-1.10.53-forge.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/spellcompat-1.0.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/taixuanfix-1.0.0.jar!/" />
@@ -214,7 +212,6 @@
       <root url="jar://$PROJECT_DIR$/mods/touhou_maid_mine_together-1.1.11.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/ultramarine-1.20.1-0.5.1.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/veinsectfix-1.0.0.jar!/" />
-      <root url="jar://$PROJECT_DIR$/mods/voxy-mc1.20.1-forge-client.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xianmo-jiujie-fix-0.2.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xianmo_natal_fix-0.1.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xianmo_诸天法则与飞升-1.14.21_active108.jar!/" />
@@ -230,10 +227,12 @@
       <root url="jar://$PROJECT_DIR$/mods/xiaoxiangminigame小游戏开关附属-1.1.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xiaoxiangpatch-1.2.0，延迟优化.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xiuxian_vein-1.0.0_p10_14_native_worldgen.jar!/" />
+      <root url="jar://$PROJECT_DIR$/mods/xmxw-2.12.1+1.20.1-forge.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xxbookreg-1.0.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/xxguitweak-1.0.2.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/yaoshou-7.9.1.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/yaoshoufix-3.0.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/zhenyuaninput-1.0.5.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/zhenyuankeep-1.0.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/mods/zongmenlingpaizhaomu-1.0.0.jar!/" />

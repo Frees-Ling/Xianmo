@@ -1541,7 +1541,10 @@ PlayerEvents.tick(function(event) {
         var menu = player.containerMenu
         var active = String(menu.getClass().getName()).indexOf('com.fenjue.tiandi.TiandiAlchemyMenu') === 0
         // Only menu transitions use the broader module; avoid a full entity scan every tick.
-        if (active !== pd.getBoolean('xs_menu_open')) xmSwordSync(xmBuildCtx(player), false)
+        if (active !== pd.getBoolean('xs_menu_open')) {
+            xmSwordSync(xmBuildCtx(player), false)
+            pd.putBoolean('xs_menu_open', active)
+        }
         if (active && menu.virtual && menu.virtual.pillCount() > 0) {
             player.addTag('fenjue_tiandi_craft')
             player.addTag('fenjue_tiandi_close')

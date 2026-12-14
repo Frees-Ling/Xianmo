@@ -32,7 +32,7 @@ damageTiltStrength:0.0
 highContrast:false
 gamma:1.0
 renderDistance:8
-simulationDistance:7
+simulationDistance:5
 entityDistanceScaling:0.75
 guiScale:3
 particles:1
@@ -228,14 +228,7 @@ key_key.touhou_little_maid.stt_chat.desc:key.keyboard.x
 key_key.touhou_little_maid.dismount.desc:key.keyboard.c
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbultimine:key.mouse.4
-key_key.ftbquests.quests:key.keyboard.unknown
-key_key.ftbchunks.map:key.keyboard.m
-key_key.ftbchunks.toggle_minimap:key.keyboard.unknown
-key_key.ftbchunks.claim_manager:key.keyboard.unknown
-key_key.ftbchunks.minimap.zoomIn:key.keyboard.equal
-key_key.ftbchunks.minimap.zoomOut:key.keyboard.minus
-key_key.ftbchunks.add_waypoint:key.keyboard.unknown
-key_key.ftbchunks.waypoint_manager:key.keyboard.unknown
+key_key.ftbquests.quests:key.keyboard.grave.accent
 key_key.beyonddimensions.open_gui:key.keyboard.o
 key_key.beyonddimensions.open_terminal_quick_key:key.keyboard.p
 key_key.beyonddimensions.main_hand_item_transfer_key:key.mouse.middle

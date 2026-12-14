@@ -1,6 +1,7 @@
 {
   "minecraft": "1.20.1",
   "forge": "47.4.28",
+  "profile": "0.3.0-xaero-memory",
   "mods": [
     {
       "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
@@ -186,17 +187,6 @@
         {
           "id": "terrablender",
           "version": "${file.jarVersion}"
-        }
-      ]
-    },
-    {
-      "file": "[FTB 区块] ftb-chunks-forge-2001.3.8.jar",
-      "size": 1159043,
-      "sha256": "783f7aa42089b6f72500801284796f7cc8eb641ecddcf76f65bf586c017efb02",
-      "mod_ids": [
-        {
-          "id": "ftbchunks",
-          "version": "2001.3.8"
         }
       ]
     },
@@ -401,7 +391,8 @@
     {
       "file": "[万用皮肤补丁] CustomSkinLoader_Universal-15.1.jar",
       "size": 222917,
-      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb"
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "mod_ids": []
     },
     {
       "file": "[万魂幡专属栏位] wanhun_dock-2.0.0.jar",
@@ -795,7 +786,8 @@
     {
       "file": "[前置]kotlinforforge-4.12.0-all.jar",
       "size": 7442998,
-      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "mod_ids": []
     },
     {
       "file": "[前置]kubejs-forge-2001.6.5-build.26.jar",
@@ -1461,7 +1453,8 @@
     {
       "file": "[自动汉化更新] I18nUpdateMod-3.7.0-all.jar",
       "size": 50589,
-      "sha256": "4e69178deb2c0178ada0203f3e3938a307c76dae4d85a509b5347e56439cf4db"
+      "sha256": "4e69178deb2c0178ada0203f3e3938a307c76dae4d85a509b5347e56439cf4db",
+      "mod_ids": []
     },
     {
       "file": "[自定义局域网联机] lanserverproperties-1.11.1-forge.jar",
@@ -1949,14 +1942,14 @@
     },
     {
       "file": "kxtest-0.2.9.jar",
+      "size": 18092,
+      "sha256": "e84b5395f19426218ed990fed6e0e29abc00e59261c12a09bbf09310474b9c22",
       "mod_ids": [
         {
           "id": "kxtest",
           "version": "0.2.9"
         }
-      ],
-      "size": 18092,
-      "sha256": "e84b5395f19426218ed990fed6e0e29abc00e59261c12a09bbf09310474b9c22"
+      ]
     },
     {
       "file": "ldlib-forge-1.20.1-1.0.52.a.jar",
@@ -2212,17 +2205,6 @@
       ]
     },
     {
-      "file": "sophisticatedcore-1.20.1-1.5.24.2453.jar",
-      "size": 1774479,
-      "sha256": "682e63c8a7e8eddeb8cd8c76683ec0517782c7c755af668f5884d84ed4172476",
-      "mod_ids": [
-        {
-          "id": "sophisticatedcore",
-          "version": "1.5.24.2453"
-        }
-      ]
-    },
-    {
       "file": "spark-1.10.53-forge.jar",
       "size": 3114590,
       "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
@@ -2329,17 +2311,6 @@
         {
           "id": "veinsectfix",
           "version": "1.0.0"
-        }
-      ]
-    },
-    {
-      "file": "voxy-mc1.20.1-forge-client.jar",
-      "size": 14154512,
-      "sha256": "8b17b56443d49f8919094e1745e3305ed553b58f7f050216bb87ef61e02297a5",
-      "mod_ids": [
-        {
-          "id": "voxy",
-          "version": "0.3.3"
         }
       ]
     },
@@ -2509,6 +2480,17 @@
       ]
     },
     {
+      "file": "xmxw-2.12.1+1.20.1-forge.jar",
+      "size": 129287,
+      "sha256": "33e900ce37d356b7d3c1c07130808d5b77689c1f5aadbaba60c7cb3b31ff0776",
+      "mod_ids": [
+        {
+          "id": "xmxw",
+          "version": "2.12.1+1.20.1-forge"
+        }
+      ]
+    },
+    {
       "file": "xxbookreg-1.0.0.jar",
       "size": 3579,
       "sha256": "df0428918d2603cfd4984b7efd3e6b55ecba63c137c3710c6a209e340a0d59f6",
@@ -2549,6 +2531,17 @@
         {
           "id": "yaoshoufix",
           "version": "3.0.3"
+        }
+      ]
+    },
+    {
+      "file": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "size": 1105891,
+      "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
+      "mod_ids": [
+        {
+          "id": "yet_another_config_lib_v3",
+          "version": "3.6.6+1.20.1-forge"
         }
       ]
     },

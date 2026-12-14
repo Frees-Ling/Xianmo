@@ -1,0 +1,10 @@
+{
+  "top_level_jars": 240,
+  "resolved_mod_ids": 254,
+  "duplicate_ids": [],
+  "missing_mandatory_dependencies": [],
+  "bridge_api_references_checked": 113,
+  "bridge_api_errors": [],
+  "missing_script_classes": [],
+  "limits": "Static names/descriptors only; optional integrations and runtime Mixin application require Forge validation."
+}
