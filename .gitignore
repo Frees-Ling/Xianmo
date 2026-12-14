@@ -16,3 +16,5 @@ screenshots/
 **/.gradle/
 # 原始导入包与展开内容重复；来源和哈希记录在版本清单中。
 /modpack.mrpack
+
+/.release/
