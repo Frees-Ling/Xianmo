@@ -1,0 +1,113 @@
+Compiled from "KXRegistry.java"
+public final class com.kx.KXRegistry {
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.entity.EntityType<?>> ENTITIES;
+
+  public static final java.util.Map<java.lang.String, net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.kx.KXBossEntity>>> BOSSES;
+
+  public static final net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.kx.KXBossEntity>> TEST_BOSS;
+
+  public static com.kx.KXBossDefs$Def defOf(net.minecraft.world.entity.EntityType<?>);
+    Code:
+       0: getstatic     #42                 // Field BOSSES:Ljava/util/Map;
+       3: invokeinterface #46,  1           // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+       8: invokeinterface #52,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      13: astore_1
+      14: aload_1
+      15: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      20: ifeq          104
+      23: aload_1
+      24: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      29: checkcast     #7                  // class java/util/Map$Entry
+      32: astore_2
+      33: aload_2
+      34: invokeinterface #65,  1           // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+      39: checkcast     #67                 // class net/minecraftforge/registries/RegistryObject
+      42: invokevirtual #70                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      45: aload_0
+      46: if_acmpne     101
+      49: getstatic     #74                 // Field com/kx/KXBossDefs.ALL:Ljava/util/List;
+      52: invokeinterface #77,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      57: astore_3
+      58: aload_3
+      59: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      64: ifeq          101
+      67: aload_3
+      68: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      73: checkcast     #12                 // class com/kx/KXBossDefs$Def
+      76: astore        4
+      78: aload         4
+      80: getfield      #81                 // Field com/kx/KXBossDefs$Def.id:Ljava/lang/String;
+      83: aload_2
+      84: invokeinterface #84,  1           // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+      89: invokevirtual #90                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      92: ifeq          98
+      95: aload         4
+      97: areturn
+      98: goto          58
+     101: goto          14
+     104: aconst_null
+     105: areturn
+
+  private com.kx.KXRegistry();
+    Code:
+       0: aload_0
+       1: invokespecial #102                // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static net.minecraft.world.entity.EntityType lambda$static$0(com.kx.KXBossDefs$Def);
+    Code:
+       0: invokedynamic #127,  0            // InvokeDynamic #0:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #133                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #137                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: aload_0
+      12: getfield      #141                // Field com/kx/KXBossDefs$Def.width:F
+      15: aload_0
+      16: getfield      #144                // Field com/kx/KXBossDefs$Def.height:F
+      19: invokevirtual #148                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      22: bipush        10
+      24: invokevirtual #152                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      27: aload_0
+      28: getfield      #81                 // Field com/kx/KXBossDefs$Def.id:Ljava/lang/String;
+      31: invokedynamic #164,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      36: invokevirtual #168                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      39: areturn
+
+  static {};
+    Code:
+       0: getstatic     #175                // Field net/minecraftforge/registries/ForgeRegistries.ENTITY_TYPES:Lnet/minecraftforge/registries/IForgeRegistry;
+       3: ldc           #177                // String kxtest
+       5: invokestatic  #183                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+       8: putstatic     #185                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+      11: new           #187                // class java/util/LinkedHashMap
+      14: dup
+      15: invokespecial #188                // Method java/util/LinkedHashMap."<init>":()V
+      18: putstatic     #42                 // Field BOSSES:Ljava/util/Map;
+      21: getstatic     #74                 // Field com/kx/KXBossDefs.ALL:Ljava/util/List;
+      24: invokeinterface #77,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      29: astore_0
+      30: aload_0
+      31: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      36: ifeq          81
+      39: aload_0
+      40: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      45: checkcast     #12                 // class com/kx/KXBossDefs$Def
+      48: astore_1
+      49: getstatic     #42                 // Field BOSSES:Ljava/util/Map;
+      52: aload_1
+      53: getfield      #81                 // Field com/kx/KXBossDefs$Def.id:Ljava/lang/String;
+      56: getstatic     #185                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+      59: aload_1
+      60: getfield      #81                 // Field com/kx/KXBossDefs$Def.id:Ljava/lang/String;
+      63: aload_1
+      64: invokedynamic #197,  0            // InvokeDynamic #2:get:(Lcom/kx/KXBossDefs$Def;)Ljava/util/function/Supplier;
+      69: invokevirtual #201                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+      72: invokeinterface #205,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      77: pop
+      78: goto          30
+      81: getstatic     #42                 // Field BOSSES:Ljava/util/Map;
+      84: ldc           #207                // String boss_golden_core
+      86: invokeinterface #210,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      91: checkcast     #67                 // class net/minecraftforge/registries/RegistryObject
+      94: putstatic     #212                // Field TEST_BOSS:Lnet/minecraftforge/registries/RegistryObject;
+      97: return
+}

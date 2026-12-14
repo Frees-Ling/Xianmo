@@ -1,0 +1,95 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E3A0000000000004"
+	group: "74A58FAAC775F6D0"
+	icon: "doupo:flame_essence"
+	id: "4E00000000000076"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E0000000000000A"]
+			description: [
+				"【章节】异火精粹：把已吞噬的异火再炼一次，稳定获取精粹；本章共 2 关。"
+				"【前置】焚诀本源·第一次炼化。"
+				"【目标】对已炼化过的异火再完成一次炼化。"
+				"【判定】完成 1 次重复炼化（阶段「fenjue_dupcount_1」）。"
+				"【要点】品阶不再上涨，但析出 1 个「异火精粹」，并永久获得自由真元 +10、火属性法术伤害 +10%。"
+				"【提示】精粹是天地为炉、法宝精炼、妖丹替代的关键材料；下一章「天地为炉」会用到。"
+				"【奖励】中品灵石×16、修为果×2、灵草×3。"
+			]
+			icon: "doupo:flame_essence"
+			id: "4E0000000000006D"
+			rewards: [
+				{
+					count: 16
+					id: "4E0000000000006F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "42ACD108D56D4B39"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7796B973E1F3A51E"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "一火两吃"
+			tasks: [{
+				id: "7310CA925E569998"
+				stage: "fenjue_dupcount_1"
+				type: "gamestage"
+			}]
+			title: "重复炼化"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0000000000006D"]
+			description: [
+				"【目标】累计重复炼化 8 次，累计获得 8 份异火精粹。"
+				"【判定】完成阶段「xmq_fenjue_dupcount_8」；按累计次数/历史获得判定，不要求当前背包一直留着 8 份。"
+				"【用途】可当妖丹使用；可作法宝精炼材料（每个 +10% 法宝全伤害）；可放进天地为炉催化位，把升品率固定到 75%。"
+				"【提示】如果已经花掉精粹，仍然可以完成本关；不要为了凑数停止使用。"
+				"【奖励】上品灵石×8、灵草×4。"
+			]
+			icon: "doupo:flame_essence"
+			id: "4E00000000000070"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000072"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2C7D4FAB09557FC1"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "精粹自由"
+			tasks: [{
+				id: "4E00000000000071"
+				stage: "xmq_fenjue_dupcount_8"
+				type: "gamestage"
+			}]
+			title: "精粹积攒"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "§c异火精粹"
+}

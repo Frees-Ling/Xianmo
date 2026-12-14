@@ -1,0 +1,195 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E3A0000000000001"
+	group: "74A58FAAC775F6D0"
+	icon: "doupo:technique_book_fenjue"
+	id: "4E00000000000013"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【章节】焚诀本源：从拿到功法书，到第一次炼化与首次晋升。"
+				"【前置】跨组主线「金丹」；本关是斗破篇入口。"
+				"【目标】取得《功法书：焚诀》，并把它留在背包中。"
+				"【判定】持有 1 本《功法书：焚诀》即可完成。"
+				"【来源】任意战利品箱约 5%，焚塔顶层必出；v3.1 起已移除工作台配方。"
+				"【顺序】本章共 5 关：焚诀入手 → 主修焚诀 → 蒲团入定 → 第一次炼化 → 焚诀晋升。拿到书先设为主修，不要急着找配方。"
+				"【衔接】第一次炼化需要的异火来自下一章「异火榜」入口「玄黄炎」；拿到玄黄炎后回本章完成最后两关，再继续异火榜。"
+				"【奖励】中品灵石×16。"
+			]
+			icon: "doupo:technique_book_fenjue"
+			id: "4E00000000000001"
+			rewards: [{
+				count: 16
+				id: "4E00000000000003"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "先拿书，再论修"
+			tasks: [{
+				id: "4E00000000000002"
+				item: "doupo:technique_book_fenjue"
+				type: "item"
+			}]
+			title: "焚诀入手"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000001"]
+			description: [
+				"【目标】把《焚诀》设为主修功法并装备生效。"
+				"【判定】完成阶段「xmq_fenjue_equipped」；不能靠持有物品代替，必须实操。"
+				"【基础】火属性法术伤害 +50%，攻击/防御/生命各 +10，暴击率 +20%。"
+				"【成长】每炼化一种异火，额外 +20% 火系法术伤害、自由真元 +20；装备焚诀炼化成功率 +20%，每种异火再 +5%（上限 +100%）。"
+				"【提示】放在背包里不算主修；先设为主修，再进入蒲团步骤。"
+				"【奖励】上品灵石×8、朱砂×4、灵草×3。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "4E00000000000004"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000006"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4397F05A4943DCB5"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "不装备等于没学"
+			tasks: [{
+				id: "53EC3988A2DB5F30"
+				stage: "xmq_fenjue_equipped"
+				type: "gamestage"
+			}]
+			title: "主修焚诀"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000004"]
+			description: [
+				"【目标】获得 1 个蒲团，并确认可以在其上打坐。"
+				"【判定】持有蒲团即可完成；真正的打坐引导在下一步执行。"
+				"【要点】炼化异火必须在蒲团上打坐，站着右键异火无效；建议把蒲团放在安全、封闭的位置。"
+				"【提示】蒲团放下后右键坐下；炼化期间不能移动，失败会死，周围先清怪。"
+				"【奖励】修为果×4。"
+			]
+			icon: "xiaoxiang_cultivation:cushion"
+			id: "4E00000000000007"
+			rewards: [{
+				count: 4
+				id: "4E00000000000009"
+				item: "xiaoxiang_cultivation:cultivation_fruit"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：持有蒲团"
+			tasks: [{
+				id: "4E00000000000008"
+				item: "xiaoxiang_cultivation:cushion"
+				type: "item"
+			}]
+			title: "蒲团入定"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000014"]
+			description: [
+				"【前置】异火榜入口「玄黄炎」收集关；拿到第一枚异火再回本关。"
+				"【目标】在蒲团上成功炼化任意一种异火。"
+				"【判定】完成阶段「fenjue_flamecount_1」：首次炼化成功，焚诀已记录第 1 种异火；本关与「焚诀晋升」同时达成。"
+				"【精粹】首次炼化只完成吞噬，不额外产出精粹；精粹来自对已吞噬异火的重复炼化（后续「异火精粹」章节）。"
+				"【流程】先完成对应异火的收集关，再坐蒲团右键异火；引导 10 秒，期间不能移动。"
+				"【风险】成功率按异火榜位约 2%~23%，失败即死（可先用免死/替死手段）；第一次建议选低阶异火。"
+				"【提示】炼化会消耗异火本体；若这件异火还有收集关没完成，先别炼化。之后想拿精粹，需要同种异火的第二枚。"
+				"【奖励】中品灵石×32、朱砂×4。"
+			]
+			icon: "doupo:xuanhuang_fire"
+			id: "4E0000000000000A"
+			rewards: [
+				{
+					count: 32
+					id: "4E0000000000000C"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A002"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "引火入体"
+			tasks: [{
+				id: "4E0000000000000B"
+				stage: "fenjue_flamecount_1"
+				type: "gamestage"
+			}]
+			title: "第一次炼化"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0000000000000A"]
+			description: [
+				"【目标】让焚诀从入门晋升到「中品」。"
+				"【判定】完成阶段「fenjue_flamecount_1」：已炼化 1 种异火。"
+				"【阶梯】1种→中品、3种→上品、6种→绝品、10种→仙品、15种→天道级、21种→混沌大道级。"
+				"【要点】晋升只看已吞噬的异火种类数，重复炼化同一种不会增加种类；本章只要求第一种，后续在「异火榜」继续。"
+				"【提示】本章到此结束；下一章「异火榜」继续收集其余异火，第一枚异火已入体。"
+				"【奖励】上品灵石×8、灵草×3。"
+			]
+			icon: "minecraft:blaze_powder"
+			id: "4E0000000000000D"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000000F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2726880D8126B7A0"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "吞噬即成长"
+			tasks: [{
+				id: "4E950621E7E2CB11"
+				stage: "fenjue_flamecount_1"
+				type: "gamestage"
+			}]
+			title: "焚诀晋升"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "§c焚诀本源"
+}

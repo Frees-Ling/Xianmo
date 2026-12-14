@@ -1,0 +1,15 @@
+
+#法则特效
+[law_effect]
+	#特效档位：FULL=完整（单玩家 ≤ 40 光点）、SIMPLE=简约（≤ 15）、OFF=关闭
+	#Allowed Values: FULL, SIMPLE, OFF
+	mode = "FULL"
+	#命中闪光（≤ 6 颗/次，冷却 40 tick）
+	flash = true
+	#加色混合：核心/白核/亮环这类发光层用 SRC_ALPHA+ONE 混合，叠层会真正变亮。
+	#关掉则全部退回原来的 alpha 叠加（画面更保守）
+	additive = true
+	#后处理泛光（bloom）：整套 post chain 在 GPU 上跑。
+	#加载失败（缺文件/OptiFine 冲突/驱动异常）会自动降级并只打一行日志，加色混合不受影响
+	bloom = true
+

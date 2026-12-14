@@ -1,0 +1,4567 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000001"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:nether_star"
+	id: "5CE2FBC31C94D121"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】仙途引路"
+				"【推荐】炼气→大道圣人"
+				"【产出】24 境界、突破材料、减寿提醒"
+				"【提示】本章共 127 关，入口关「炼气·入门」；分支与收集关可后补，不阻断下一章。"
+				"【目标】将修为突破至「炼气」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】下品灵石 ×8，以及一本炼气期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC300000001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC300000002"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000003"
+					item: "xiaoxiang_cultivation:technique_book_eternal_qi_refining"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入炼气之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/qi_refining"
+				criterion: ""
+				id: "5CE2FBC300000004"
+				type: "advancement"
+			}]
+			title: "炼气·入门"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC300000001"]
+			description: [
+				"【目标】把「炼气」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000005"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000006"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "1E3F1CA1082A606E"
+				stage: "realm_qi_refining_peak"
+				type: "gamestage"
+			}]
+			title: "炼气·圆满"
+			x: 2.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC300000001"]
+			description: [
+				"【目标】获得并持有「筑基丹」——晋升筑基所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000008"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC300000009"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC300009001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC30000000A"
+				item: "xiaoxiang_cultivation:zhuji_dan"
+				type: "item"
+			}]
+			title: "炼气·关键之物"
+			x: 2.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000005"
+				"5CE2FBC300000008"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，本阶段收尾。"
+				"【要点】人仙为当前版本最高境界，突破路线尚未更新，此任务仅作阶段收尾。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC30000000E"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC30000000F"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC300000010"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "2905100CC1589A82"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "282AF3C033759D4D"
+				stage: "realm_qi_refining_peak"
+				type: "gamestage"
+			}]
+			title: "炼气·突破准备"
+			x: 4.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC30000000E"]
+			description: [
+				"【目标】将修为突破至「筑基」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】下品灵石 ×16，以及一本筑基期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC300000012"
+			rewards: [
+				{
+					count: 8
+					id: "5CE2FBC300000013"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000014"
+					item: "xiaoxiang_cultivation:technique_book_basic_body"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入筑基之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/foundation_building"
+				criterion: ""
+				id: "5CE2FBC300000015"
+				type: "advancement"
+			}]
+			title: "筑基·入门"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC300000012"]
+			description: [
+				"【目标】把「筑基」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000016"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000017"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "67F60F3F324853AE"
+				stage: "realm_foundation_building_peak"
+				type: "gamestage"
+			}]
+			title: "筑基·圆满"
+			x: 8.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC300000012"]
+			description: [
+				"【目标】获得并持有「结丹丸」——晋升金丹所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000019"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC30000001A"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC30000A001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC30000001B"
+				item: "xiaoxiang_cultivation:jiedan_pill"
+				type: "item"
+			}]
+			title: "筑基·关键之物"
+			x: 8.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000016"
+				"5CE2FBC300000019"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，准备踏入「地仙」。"
+				"【要点】人仙之后不能再按 K 键直接突破，改走星穹劫的「路线 + 材料 + 试炼」："
+				"　　　　　/honghuang routes 查看可走路线　/honghuang breakthrough 开始仪式"
+				"【要点】地仙一线需要 地脉结晶 + 淬仙露 + 地仙道种 + 仙灵玉髓，详见右侧任务。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC30000001F"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC300000020"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC300000021"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "3C1005599C822568"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "015269CCACD8DE1C"
+				stage: "realm_foundation_building_peak"
+				type: "gamestage"
+			}]
+			title: "筑基·突破准备"
+			x: 10.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC30000001F"]
+			description: [
+				"【目标】将修为突破至「金丹」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】下品灵石 ×24，以及一本金丹期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC300000023"
+			rewards: [
+				{
+					count: 12
+					id: "5CE2FBC300000024"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000025"
+					item: "xiaoxiang_cultivation:technique_book_dandao_zhenquan"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入金丹之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/golden_core"
+				criterion: ""
+				id: "5CE2FBC300000026"
+				type: "advancement"
+			}]
+			title: "金丹·入门"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC300000023"]
+			description: [
+				"【目标】把「金丹」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000027"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000028"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "7EB21963D0843C6C"
+				stage: "realm_golden_core_peak"
+				type: "gamestage"
+			}]
+			title: "金丹·圆满"
+			x: 14.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC300000023"]
+			description: [
+				"【目标】获得并持有「化婴丹」——晋升元婴所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC30000002A"
+			rewards: [
+				{
+					count: 6
+					id: "5CE2FBC30000002B"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC30000A002"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC30000002C"
+				item: "xiaoxiang_cultivation:nascent_transformation_pill"
+				type: "item"
+			}]
+			title: "金丹·关键之物"
+			x: 14.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000027"
+				"5CE2FBC30000002A"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC300000033"
+			rewards: [
+				{
+					count: 6
+					id: "5CE2FBC300000034"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC300000035"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "0719CF754A2410EC"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "2D95437457757297"
+				stage: "realm_golden_core_peak"
+				type: "gamestage"
+			}]
+			title: "金丹·突破准备"
+			x: 16.0d
+			y: 0.625d
+		}
+		{
+			dependencies: ["5CE2FBC300000033"]
+			description: [
+				"【目标】将修为突破至「元婴」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】中品灵石 ×10，以及一本元婴期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC300000037"
+			rewards: [
+				{
+					count: 5
+					id: "5CE2FBC300000038"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000039"
+					item: "xiaoxiang_cultivation:technique_book_heart_sutra"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入元婴之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/nascent_soul"
+				criterion: ""
+				id: "5CE2FBC30000003A"
+				type: "advancement"
+			}]
+			title: "元婴·入门"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC300000037"]
+			description: [
+				"【目标】把「元婴」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC30000003B"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC30000003C"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "7E6ABB0923A3505B"
+				stage: "realm_nascent_soul_peak"
+				type: "gamestage"
+			}]
+			title: "元婴·圆满"
+			x: 20.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC300000037"]
+			description: [
+				"【目标】获得并持有「化神丹」——晋升化神所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC30000003E"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC30000003F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC30000A004"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000040"
+				item: "xiaoxiang_cultivation:soul_transformation_pill"
+				type: "item"
+			}]
+			title: "元婴·关键之物"
+			x: 20.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["5CE2FBC300000037"]
+			description: [
+				"【目标】完成「元婴」的内景试炼：问心化神。"
+				"【要点】元婴突破化神时会出现心魔幻境，必须战胜心魔才能化神。"
+				"　　　　失败可以重来，不必担心一次不成功。"
+				"【奖励】试炼后的材料补偿。"
+			]
+			icon: "minecraft:nether_star"
+			id: "5CE2FBC300000041"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC300000042"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A005"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "内景试炼"
+			tasks: [{
+				entity: "xiaoxiang_cultivation:void_trial_controller"
+				id: "5CE2FBC300000043"
+				type: "kill"
+				value: 1L
+			}]
+			title: "元婴·问心化神"
+			x: 20.0d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC30000003B"
+				"5CE2FBC30000003E"
+				"5CE2FBC300000041"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC300000047"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC300000048"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC300000049"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "2AD2E740D7A5FD82"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "05BD944FA9F9A563"
+				stage: "realm_nascent_soul_peak"
+				type: "gamestage"
+			}]
+			title: "元婴·突破准备"
+			x: 22.0d
+			y: 0.625d
+		}
+		{
+			dependencies: ["5CE2FBC300000047"]
+			description: [
+				"【目标】将修为突破至「化神」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】中品灵石 ×16，以及一本化神期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC30000004B"
+			rewards: [
+				{
+					count: 8
+					id: "5CE2FBC30000004C"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC30000004D"
+					item: "xiaoxiang_cultivation:technique_book_immortal_body"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入化神之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/soul_formation"
+				criterion: ""
+				id: "5CE2FBC30000004E"
+				type: "advancement"
+			}]
+			title: "化神·入门"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC30000004B"]
+			description: [
+				"【目标】把「化神」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC30000004F"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000050"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "6CFFA13B9C97CB9E"
+				stage: "realm_soul_formation_peak"
+				type: "gamestage"
+			}]
+			title: "化神·圆满"
+			x: 26.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC30000004B"]
+			description: [
+				"【目标】获得并持有「返虚丹」——晋升炼虚所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000052"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC300000053"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A006"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000054"
+				item: "xiaoxiang_cultivation:void_return_pill"
+				type: "item"
+			}]
+			title: "化神·关键之物"
+			x: 26.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC30000004F"
+				"5CE2FBC300000052"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC300000058"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC300000059"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC30000005A"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "2FBADE06C7AA2D9C"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "57487C6EFB57E6C3"
+				stage: "realm_soul_formation_peak"
+				type: "gamestage"
+			}]
+			title: "化神·突破准备"
+			x: 28.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC300000058"]
+			description: [
+				"【目标】将修为突破至「炼虚」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】上品灵石 ×6，以及一本炼虚期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC30000005C"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC30000005D"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC30000005E"
+					item: "xiaoxiang_cultivation:technique_book_lingxu_bufa"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入炼虚之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/void_refining"
+				criterion: ""
+				id: "5CE2FBC30000005F"
+				type: "advancement"
+			}]
+			title: "炼虚·入门"
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC30000005C"]
+			description: [
+				"【目标】把「炼虚」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000060"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000061"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "0285D4C4A92D4C7B"
+				stage: "realm_void_refining_peak"
+				type: "gamestage"
+			}]
+			title: "炼虚·圆满"
+			x: 32.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC30000005C"]
+			description: [
+				"【目标】获得并持有「合体丹」——晋升合体所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000063"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC300000064"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A007"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000065"
+				item: "xiaoxiang_cultivation:body_integration_pill"
+				type: "item"
+			}]
+			title: "炼虚·关键之物"
+			x: 32.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000060"
+				"5CE2FBC300000063"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC300000069"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC30000006A"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC30000006B"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "29B3163B2B597718"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "4587757A6A7F4588"
+				stage: "realm_void_refining_peak"
+				type: "gamestage"
+			}]
+			title: "炼虚·突破准备"
+			x: 34.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC300000069"]
+			description: [
+				"【目标】将修为突破至「合体」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】上品灵石 ×10，以及一本合体期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC30000006D"
+			rewards: [
+				{
+					count: 5
+					id: "5CE2FBC30000006E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC30000006F"
+					item: "xiaoxiang_cultivation:technique_book_great_harmony"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入合体之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/body_integration"
+				criterion: ""
+				id: "5CE2FBC300000070"
+				type: "advancement"
+			}]
+			title: "合体·入门"
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC30000006D"]
+			description: [
+				"【目标】把「合体」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000071"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000072"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "2B52569DF53A3BF2"
+				stage: "realm_body_integration_peak"
+				type: "gamestage"
+			}]
+			title: "合体·圆满"
+			x: 38.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC30000006D"]
+			description: [
+				"【目标】获得并持有「大乘丹」——晋升大乘所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000074"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC300000075"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A008"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000076"
+				item: "xiaoxiang_cultivation:mahayana_pill"
+				type: "item"
+			}]
+			title: "合体·关键之物"
+			x: 38.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000071"
+				"5CE2FBC300000074"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC30000007A"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC30000007B"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC30000007C"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "0479A74FE6815E31"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "4BCF95082D81E8CD"
+				stage: "realm_body_integration_peak"
+				type: "gamestage"
+			}]
+			title: "合体·突破准备"
+			x: 40.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC30000007A"]
+			description: [
+				"【目标】将修为突破至「大乘」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】上品灵石 ×14，以及一本大乘期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC30000007E"
+			rewards: [
+				{
+					count: 7
+					id: "5CE2FBC30000007F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000080"
+					item: "xiaoxiang_cultivation:technique_book_taiyin_xuanbing"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入大乘之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/mahayana"
+				criterion: ""
+				id: "5CE2FBC300000081"
+				type: "advancement"
+			}]
+			title: "大乘·入门"
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC30000007E"]
+			description: [
+				"【目标】把「大乘」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000082"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000083"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "09DC256E1B5402D8"
+				stage: "realm_mahayana_peak"
+				type: "gamestage"
+			}]
+			title: "大乘·圆满"
+			x: 44.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC30000007E"]
+			description: [
+				"【目标】获得并持有「引劫丹」——晋升渡劫所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000085"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC300000086"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A009"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000087"
+				item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+				type: "item"
+			}]
+			title: "大乘·关键之物"
+			x: 44.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000082"
+				"5CE2FBC300000085"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC30000008B"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC30000008C"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC30000008D"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "571D6FBD6E470BC8"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "038EBD80C21EBC9F"
+				stage: "realm_mahayana_peak"
+				type: "gamestage"
+			}]
+			title: "大乘·突破准备"
+			x: 46.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC30000008B"]
+			description: [
+				"【目标】将修为突破至「渡劫」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】极品灵石 ×4，以及一本渡劫期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC30000008F"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC300000090"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC300000091"
+					item: "xiaoxiang_cultivation:technique_book_nine_heavens_thunder"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入渡劫之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/tribulation_transcendence"
+				criterion: ""
+				id: "5CE2FBC300000092"
+				type: "advancement"
+			}]
+			title: "渡劫·入门"
+			x: 48.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CE2FBC30000008F"]
+			description: [
+				"【目标】把「渡劫」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC300000093"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC300000094"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "0931E6C59E538E23"
+				stage: "realm_tribulation_transcendence_peak"
+				type: "gamestage"
+			}]
+			title: "渡劫·圆满"
+			x: 50.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5CE2FBC30000008F"]
+			description: [
+				"【目标】获得并持有「飞升丹」——晋升人仙所需的关键丹药。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC300000096"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC300000097"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A00A"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC300000098"
+				item: "xiaoxiang_cultivation:ascension_pill"
+				type: "item"
+			}]
+			title: "渡劫·关键之物"
+			x: 50.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000093"
+				"5CE2FBC300000096"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC30000009C"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC30000009D"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC30000009E"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "07F0EE3A034C871C"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "1B786EC89ABA93A1"
+				stage: "realm_tribulation_transcendence_peak"
+				type: "gamestage"
+			}]
+			title: "渡劫·突破准备"
+			x: 52.0d
+			y: -0.625d
+		}
+		{
+			dependencies: ["5CE2FBC30000009C"]
+			description: [
+				"【目标】将修为突破至「人仙」境界。"
+				"【要点】修为满后按 &eK&r 突破；按 &eG&r 可查看当前突破概率与所需修为。"
+				"　　　　突破失败不扣修为，但概率偏低时不要硬冲，先补丹药或提升属性。"
+				"【奖励】极品灵石 ×6，以及一本人仙期可用的功法。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC3000000A0"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC3000000A1"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC3000000A2"
+					item: "xiaoxiang_cultivation:technique_book_celestial_immortal"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入人仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/true_immortal"
+				criterion: ""
+				id: "5CE2FBC3000000A3"
+				type: "advancement"
+			}]
+			title: "人仙·入门"
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC3000000A0"]
+			description: [
+				"【目标】把「人仙」的修为推进到圆满（可渡劫节点）。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹，帮助你更快攒满。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC3000000A4"
+			rewards: [{
+				count: 4
+				id: "5CE2FBC3000000A5"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "788D100BF9901EDA"
+				stage: "realm_true_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "人仙·圆满"
+			x: 2.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["5CE2FBC3000000A0"]
+			description: [
+				"【目标】获得并持有「境界之门核心」——人仙阶段的专用设施核心。"
+				"【要点】本任务只需持有，不会扣除物品。"
+				"【奖励】灵石，便于你继续兑换或炼制其余材料。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC3000000A7"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC3000000A8"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC30000A00B"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "握有突破所需之物"
+			tasks: [{
+				id: "5CE2FBC3000000A9"
+				item: "xiaoxiang_cultivation:realm_gate_core"
+				type: "item"
+			}]
+			title: "人仙·关键之物"
+			x: 2.0d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"5CE2FBC3000000A4"
+				"5CE2FBC3000000A7"
+			]
+			description: [
+				"【目标】确认以上各项均已达成，然后准备突破。"
+				"【要点】突破前建议：修为满、丹药备齐、装备修好、心魔抗性足够。"
+				"【奖励】突破辅助丹药。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC3000000AD"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC3000000AE"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC3000000AF"
+					item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+					type: "item"
+				}
+				{
+					id: "3C9A613228C98A5E"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "万事俱备"
+			tasks: [{
+				id: "51DB1C7BE6A76E68"
+				stage: "realm_true_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "人仙·突破准备"
+			x: 4.300000000000004d
+			y: 7.2d
+		}
+		{
+			dependencies: ["5CE2FBC3000000AD"]
+			description: [
+				"【目标】将修为突破至「地仙」境界。"
+				"【要点】三材与通用仙材备齐后，/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700000000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900000000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC700009001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入地仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/earth_immortal"
+				criterion: ""
+				id: "5CE2FBC800000000"
+				type: "advancement"
+			}]
+			title: "地仙·入门"
+			x: 6.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700000000"]
+			description: [
+				"【目标】把「地仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700000001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900000008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "6E4FD8567E4AAB84"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "3716FB98CF27ED93"
+				stage: "realm_earth_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "地仙·圆满"
+			x: 7.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["5CE2FBC700000001"]
+			description: [
+				"【目标】获得并持有「地脉结晶」×1。"
+				"【要点】地仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700000002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900000010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800000010"
+				item: "primordial_cultivat_b403:dimai_jiejing"
+				type: "item"
+			}]
+			title: "地仙·材料·甲"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700000001"]
+			description: [
+				"【目标】获得并持有「淬仙露」×1。"
+				"【要点】地仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700000003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900000018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A002"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800000018"
+				item: "primordial_cultivat_b403:cuixian_lu"
+				type: "item"
+			}]
+			title: "地仙·材料·乙"
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700000001"]
+			description: [
+				"【目标】获得并持有「地仙道种」×1。"
+				"【要点】地仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700000004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900000020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A003"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800000020"
+				item: "primordial_cultivat_b403:dixian_daozhong"
+				type: "item"
+			}]
+			title: "地仙·道种"
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700000002"
+				"5CE2FBC700000003"
+				"5CE2FBC700000004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「仙灵玉髓」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「仙灵玉髓」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700000005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900000028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900000029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800000028"
+					item: "primordial_cultivat_b403:xianling_yusui"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800000029"
+					item: "primordial_cultivat_b403:xianling_yusui"
+					type: "item"
+				}
+			]
+			title: "地仙·突破准备"
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700000005"]
+			description: [
+				"【目标】将修为突破至「天仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700010000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900010000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC700019001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入天仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/celestial_immortal"
+				criterion: ""
+				id: "5CE2FBC800010000"
+				type: "advancement"
+			}]
+			title: "天仙·入门"
+			x: 14.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700010000"]
+			description: [
+				"【目标】把「天仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700010001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900010008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "28CE62AAD28DB881"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "0F6EB3F0AE49312B"
+				stage: "realm_celestial_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "天仙·圆满"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700010001"]
+			description: [
+				"【目标】获得并持有「罡风灵羽」×1。"
+				"【要点】天仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700010002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900010010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A004"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800010010"
+				item: "primordial_cultivat_b403:gangfeng_lingyu"
+				type: "item"
+			}]
+			title: "天仙·材料·甲"
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700010001"]
+			description: [
+				"【目标】获得并持有「九霄云髓」×1。"
+				"【要点】天仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700010003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900010018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A005"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800010018"
+				item: "primordial_cultivat_b403:jiuxiao_yunsui"
+				type: "item"
+			}]
+			title: "天仙·材料·乙"
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700010001"]
+			description: [
+				"【目标】获得并持有「天罡道印」×1。"
+				"【要点】天仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700010004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900010020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A006"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800010020"
+				item: "primordial_cultivat_b403:tiangang_daoyin"
+				type: "item"
+			}]
+			title: "天仙·道种"
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700010002"
+				"5CE2FBC700010003"
+				"5CE2FBC700010004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「阴阳灵髓」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「阴阳灵髓」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700010005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900010028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900010029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800010028"
+					item: "primordial_cultivat_b403:yinyang_lingsui"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800010029"
+					item: "primordial_cultivat_b403:yinyang_lingsui"
+					type: "item"
+				}
+			]
+			title: "天仙·突破准备"
+			x: 20.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700010005"]
+			description: [
+				"【目标】将修为突破至「真仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700020000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900020000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC700029001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入真仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/perfected_immortal"
+				criterion: ""
+				id: "5CE2FBC800020000"
+				type: "advancement"
+			}]
+			title: "真仙·入门"
+			x: 22.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700020000"]
+			description: [
+				"【目标】把「真仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700020001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900020008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "5B096777E6898746"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "27223E36D3E476F2"
+				stage: "realm_perfected_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "真仙·圆满"
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700020001"]
+			description: [
+				"【目标】获得并持有「无垢仙露」×1。"
+				"【要点】真仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700020002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900020010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A007"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800020010"
+				item: "primordial_cultivat_b403:wugou_xianlu"
+				type: "item"
+			}]
+			title: "真仙·材料·甲"
+			x: 26.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700020001"]
+			description: [
+				"【目标】获得并持有「纯阳仙晶」×1。"
+				"【要点】真仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700020003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900020018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A008"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800020018"
+				item: "primordial_cultivat_b403:chunyang_xianjing"
+				type: "item"
+			}]
+			title: "真仙·材料·乙"
+			x: 26.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700020001"]
+			description: [
+				"【目标】获得并持有「返真道胎」×1。"
+				"【要点】真仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_early），单件概率约 5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700020004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900020020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A009"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800020020"
+				item: "primordial_cultivat_b403:fanzhen_daotai"
+				type: "item"
+			}]
+			title: "真仙·道种"
+			x: 26.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700020002"
+				"5CE2FBC700020003"
+				"5CE2FBC700020004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「仙灵玉髓」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「仙灵玉髓」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700020005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900020028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900020029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800020028"
+					item: "primordial_cultivat_b403:xianling_yusui"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800020029"
+					item: "primordial_cultivat_b403:xianling_yusui"
+					type: "item"
+				}
+			]
+			title: "真仙·突破准备"
+			x: 28.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700020005"]
+			description: [
+				"【目标】将修为突破至「玄仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700030000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900030000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC700039001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入玄仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/mystic_immortal"
+				criterion: ""
+				id: "5CE2FBC800030000"
+				type: "advancement"
+			}]
+			title: "玄仙·入门"
+			x: 30.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700030000"]
+			description: [
+				"【目标】把「玄仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700030001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900030008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "08984A654D533FC0"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "6E2A7BB5A78492AA"
+				stage: "realm_mystic_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "玄仙·圆满"
+			x: 32.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700030001"]
+			description: [
+				"【目标】获得并持有「玄牝灵髓」×1。"
+				"【要点】玄仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700030002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900030010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A00A"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800030010"
+				item: "primordial_cultivat_b403:xuanpin_lingsui"
+				type: "item"
+			}]
+			title: "玄仙·材料·甲"
+			x: 34.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700030001"]
+			description: [
+				"【目标】获得并持有「太初玄晶」×1。"
+				"【要点】玄仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700030003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900030018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A00B"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800030018"
+				item: "primordial_cultivat_b403:taichu_xuanjing"
+				type: "item"
+			}]
+			title: "玄仙·材料·乙"
+			x: 34.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700030001"]
+			description: [
+				"【目标】获得并持有「玄妙道章」×1。"
+				"【要点】玄仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700030004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900030020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A00C"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800030020"
+				item: "primordial_cultivat_b403:xuanmiao_daozhang"
+				type: "item"
+			}]
+			title: "玄仙·道种"
+			x: 34.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700030002"
+				"5CE2FBC700030003"
+				"5CE2FBC700030004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「法则碎片」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「法则碎片」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700030005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900030028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900030029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800030028"
+					item: "primordial_cultivat_b403:faze_suipian"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800030029"
+					item: "primordial_cultivat_b403:faze_suipian"
+					type: "item"
+				}
+			]
+			title: "玄仙·突破准备"
+			x: 36.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700030005"]
+			description: [
+				"【目标】将修为突破至「金仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700040000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900040000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC700049001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/golden_immortal"
+				criterion: ""
+				id: "5CE2FBC800040000"
+				type: "advancement"
+			}]
+			title: "金仙·入门"
+			x: 38.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700040000"]
+			description: [
+				"【目标】把「金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700040001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900040008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "692F919C4A64E0A5"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "265EDA668A141493"
+				stage: "realm_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "金仙·圆满"
+			x: 40.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700040001"]
+			description: [
+				"【目标】获得并持有「不朽金砂」×1。"
+				"【要点】金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700040002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900040010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A00D"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800040010"
+				item: "primordial_cultivat_b403:buxiu_jinsha"
+				type: "item"
+			}]
+			title: "金仙·材料·甲"
+			x: 42.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700040001"]
+			description: [
+				"【目标】获得并持有「不灭仙髓」×1。"
+				"【要点】金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700040003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900040018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A00E"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800040018"
+				item: "primordial_cultivat_b403:bumie_xiansui"
+				type: "item"
+			}]
+			title: "金仙·材料·乙"
+			x: 42.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700040001"]
+			description: [
+				"【目标】获得并持有「金性道种」×1。"
+				"【要点】金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700040004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900040020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A00F"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800040020"
+				item: "primordial_cultivat_b403:jinxing_daozhong"
+				type: "item"
+			}]
+			title: "金仙·道种"
+			x: 42.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700040002"
+				"5CE2FBC700040003"
+				"5CE2FBC700040004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「雷劫余烬」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「雷劫余烬」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700040005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900040028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900040029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800040028"
+					item: "primordial_cultivat_b403:leijie_yujin"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800040029"
+					item: "primordial_cultivat_b403:leijie_yujin"
+					type: "item"
+				}
+			]
+			title: "金仙·突破准备"
+			x: 44.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700040005"]
+			description: [
+				"【目标】将修为突破至「太乙金仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700050000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900050000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC700059001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入太乙金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/taiyi_golden_immortal"
+				criterion: ""
+				id: "5CE2FBC800050000"
+				type: "advancement"
+			}]
+			title: "太乙金仙·入门"
+			x: 46.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700050000"]
+			description: [
+				"【目标】把「太乙金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700050001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900050008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "7EEA47A8AE15F0AB"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "22A38669B1E930FF"
+				stage: "realm_taiyi_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "太乙金仙·圆满"
+			x: 48.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700050001"]
+			description: [
+				"【目标】获得并持有「五气源珠」×1。"
+				"【要点】太乙金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700050002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900050010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A010"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800050010"
+				item: "primordial_cultivat_b403:wuqi_yuanzhu"
+				type: "item"
+			}]
+			title: "太乙金仙·材料·甲"
+			x: 50.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700050001"]
+			description: [
+				"【目标】获得并持有「五行道髓」×1。"
+				"【要点】太乙金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700050003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900050018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A011"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800050018"
+				item: "primordial_cultivat_b403:wuxing_daosui"
+				type: "item"
+			}]
+			title: "太乙金仙·材料·乙"
+			x: 50.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700050001"]
+			description: [
+				"【目标】获得并持有「太乙道胎」×1。"
+				"【要点】太乙金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_middle），单件概率约 4%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700050004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900050020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A012"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800050020"
+				item: "primordial_cultivat_b403:taiyi_daotai"
+				type: "item"
+			}]
+			title: "太乙金仙·道种"
+			x: 50.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700050002"
+				"5CE2FBC700050003"
+				"5CE2FBC700050004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「五行精粹」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「五行精粹」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700050005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900050028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900050029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800050028"
+					item: "primordial_cultivat_b403:wuxing_jingcui"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800050029"
+					item: "primordial_cultivat_b403:wuxing_jingcui"
+					type: "item"
+				}
+			]
+			title: "太乙金仙·突破准备"
+			x: 52.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700050005"]
+			description: [
+				"【目标】将修为突破至「大罗金仙」境界。"
+				"【要点】大罗之后分两行：下面第一行准圣一线，第二行混元一线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700060000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900060000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC700069001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入大罗金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/daluo_golden_immortal"
+				criterion: ""
+				id: "5CE2FBC800060000"
+				type: "advancement"
+			}]
+			title: "大罗金仙·入门"
+			x: 54.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["5CE2FBC700060000"]
+			description: [
+				"【目标】把「大罗金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700060001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900060008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "396F46E75F3BBD98"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "06DE148001F24481"
+				stage: "realm_daluo_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "大罗金仙·圆满"
+			x: 56.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700060001"]
+			description: [
+				"【目标】获得并持有「三花道露」×1。"
+				"【要点】大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700060002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900060010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A013"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800060010"
+				item: "primordial_cultivat_b403:sanhua_daolu"
+				type: "item"
+			}]
+			title: "大罗金仙·材料·甲"
+			x: 58.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5CE2FBC700060001"]
+			description: [
+				"【目标】获得并持有「时空道晶」×1。"
+				"【要点】大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700060003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900060018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A014"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800060018"
+				item: "primordial_cultivat_b403:shikong_daojing"
+				type: "item"
+			}]
+			title: "大罗金仙·材料·乙"
+			x: 58.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700060001"]
+			description: [
+				"【目标】获得并持有「大罗道果」×1。"
+				"【要点】大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700060004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900060020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A015"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800060020"
+				item: "primordial_cultivat_b403:daluo_daoguo"
+				type: "item"
+			}]
+			title: "大罗金仙·道种"
+			x: 58.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700060002"
+				"5CE2FBC700060003"
+				"5CE2FBC700060004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「天地本源」，准备突破。"
+				"【要点】大罗之上分两行：下面第一行准圣一线，第二行混元一线，两行都从这里起步。"
+				"【要点】/honghuang routes 看路线，/honghuang route <路线> 选定，/honghuang breakthrough 开始。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「天地本源」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700060005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900060028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900060029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800060028"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800060029"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+			]
+			title: "大罗金仙·突破准备"
+			x: 60.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5CE2FBC700060005"]
+			description: [
+				"【目标】将修为突破至「准圣」境界。"
+				"【要点】准圣一线：准圣 → 圣人 → 道祖。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700070000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900070000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC700079001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入准圣之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/quasi_saint"
+				criterion: ""
+				id: "5CE2FBC800070000"
+				type: "advancement"
+			}]
+			title: "准圣·入门"
+			x: -0.5d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5CE2FBC700070000"]
+			description: [
+				"【目标】把「准圣」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700070001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900070008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "40565AEF2814FBF2"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "095B3945BB81F1B1"
+				stage: "realm_quasi_saint_peak"
+				type: "gamestage"
+			}]
+			title: "准圣·圆满"
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700070001"]
+			description: [
+				"【目标】获得并持有「三念心晶」×1。"
+				"【要点】准圣 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700070002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900070010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A016"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800070010"
+				item: "primordial_cultivat_b403:sannian_xinjing"
+				type: "item"
+			}]
+			title: "准圣·材料·甲"
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700070001"]
+			description: [
+				"【目标】获得并持有「斩尸灵胚」×1。"
+				"【要点】准圣 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700070003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900070018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A017"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800070018"
+				item: "primordial_cultivat_b403:zhanshi_lingpei"
+				type: "item"
+			}]
+			title: "准圣·材料·乙"
+			x: 3.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700070001"]
+			description: [
+				"【目标】获得并持有「天道敕印」×1。"
+				"【要点】准圣 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700070004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900070020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A018"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800070020"
+				item: "primordial_cultivat_b403:tiandao_chiyin"
+				type: "item"
+			}]
+			title: "准圣·道种"
+			x: 3.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700070002"
+				"5CE2FBC700070003"
+				"5CE2FBC700070004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「功德金砂」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「功德金砂」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700070005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900070028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900070029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800070028"
+					item: "primordial_cultivat_b403:gongde_jinsha"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800070029"
+					item: "primordial_cultivat_b403:gongde_jinsha"
+					type: "item"
+				}
+			]
+			title: "准圣·突破准备"
+			x: 5.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700070005"]
+			description: [
+				"【目标】将修为突破至「圣人」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700080000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900080000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC700089001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入圣人之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/saint"
+				criterion: ""
+				id: "5CE2FBC800080000"
+				type: "advancement"
+			}]
+			title: "圣人·入门"
+			x: 7.5d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5CE2FBC700080000"]
+			description: [
+				"【目标】把「圣人」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700080001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900080008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "03B0F0875E06392D"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "5CB790B230987F01"
+				stage: "realm_saint_peak"
+				type: "gamestage"
+			}]
+			title: "圣人·圆满"
+			x: 9.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700080001"]
+			description: [
+				"【目标】获得并持有「功德道莲」×1。"
+				"【要点】圣人 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700080002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900080010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A019"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800080010"
+				item: "primordial_cultivat_b403:gongde_daolian"
+				type: "item"
+			}]
+			title: "圣人·材料·甲"
+			x: 11.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700080001"]
+			description: [
+				"【目标】获得并持有「鸿蒙道引」×1。"
+				"【要点】圣人 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700080003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900080018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A01A"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800080018"
+				item: "primordial_cultivat_b403:hongmeng_daoyin"
+				type: "item"
+			}]
+			title: "圣人·材料·乙"
+			x: 11.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700080001"]
+			description: [
+				"【目标】获得并持有「天道圣位印」×1。"
+				"【要点】圣人 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700080004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900080020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A01B"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800080020"
+				item: "primordial_cultivat_b403:tiandao_shengweiyin"
+				type: "item"
+			}]
+			title: "圣人·道种"
+			x: 11.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700080002"
+				"5CE2FBC700080003"
+				"5CE2FBC700080004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「功德金砂」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「功德金砂」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700080005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900080028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900080029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800080028"
+					item: "primordial_cultivat_b403:gongde_jinsha"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800080029"
+					item: "primordial_cultivat_b403:gongde_jinsha"
+					type: "item"
+				}
+			]
+			title: "圣人·突破准备"
+			x: 13.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700080005"]
+			description: [
+				"【目标】将修为突破至「道祖」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC700090000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC900090000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC700099001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入道祖之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/dao_ancestor"
+				criterion: ""
+				id: "5CE2FBC800090000"
+				type: "advancement"
+			}]
+			title: "道祖·入门"
+			x: 15.5d
+			y: 15.75d
+		}
+		{
+			dependencies: ["5CE2FBC700090000"]
+			description: [
+				"【目标】把「道祖」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC700090001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC900090008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "097F8D6462B4F53A"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "7CF5262147B706F5"
+				stage: "realm_dao_ancestor_peak"
+				type: "gamestage"
+			}]
+			title: "道祖·圆满"
+			x: 17.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700090001"]
+			description: [
+				"【目标】获得并持有「天心玉牒」×1。"
+				"【要点】道祖 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700090002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900090010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A01C"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800090010"
+				item: "primordial_cultivat_b403:tianxin_yudie"
+				type: "item"
+			}]
+			title: "道祖·材料·甲"
+			x: 19.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CE2FBC700090001"]
+			description: [
+				"【目标】获得并持有「合道之契」×1。"
+				"【要点】道祖 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700090003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900090018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A01D"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800090018"
+				item: "primordial_cultivat_b403:hedao_zhiqi"
+				type: "item"
+			}]
+			title: "道祖·材料·乙"
+			x: 19.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700090001"]
+			description: [
+				"【目标】获得并持有「万道归一印」×1。"
+				"【要点】道祖 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC700090004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900090020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A01E"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC800090020"
+				item: "primordial_cultivat_b403:wandao_guiyi_yin"
+				type: "item"
+			}]
+			title: "道祖·道种"
+			x: 19.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC700090002"
+				"5CE2FBC700090003"
+				"5CE2FBC700090004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「天地本源」，准备突破。"
+				"【要点】本行到此为止；若想走混元一线，请从「大罗金仙·突破准备」重新选路线。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「天地本源」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC700090005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC900090028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC900090029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC800090028"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC800090029"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+			]
+			title: "道祖·突破准备"
+			x: 21.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5CE2FBC700060005"]
+			description: [
+				"【目标】将修为突破至「混元金仙」境界。"
+				"【要点】混元一线：混元金仙 → 混元大罗金仙 → 混元无极大罗金仙 → 大道圣人。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC7000A0000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC9000A0000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC7000A9001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入混元金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/hunyuan_golden_immortal"
+				criterion: ""
+				id: "5CE2FBC8000A0000"
+				type: "advancement"
+			}]
+			title: "混元金仙·入门"
+			x: 0.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["5CE2FBC7000A0000"]
+			description: [
+				"【目标】把「混元金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC7000A0001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC9000A0008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "5AC4A21D443ACB3A"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "0E210851E308A4ED"
+				stage: "realm_hunyuan_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "混元金仙·圆满"
+			x: 2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000A0001"]
+			description: [
+				"【目标】获得并持有「混沌精血」×1。"
+				"【要点】混元金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000A0002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000A0010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A01F"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000A0010"
+				item: "primordial_cultivat_b403:hundun_jingxue"
+				type: "item"
+			}]
+			title: "混元金仙·材料·甲"
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000A0001"]
+			description: [
+				"【目标】获得并持有「力之道痕」×1。"
+				"【要点】混元金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000A0003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000A0018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A020"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000A0018"
+				item: "primordial_cultivat_b403:lizhi_daohen"
+				type: "item"
+			}]
+			title: "混元金仙·材料·乙"
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000A0001"]
+			description: [
+				"【目标】获得并持有「混元道胎」×1。"
+				"【要点】混元金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000A0004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000A0020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A021"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000A0020"
+				item: "primordial_cultivat_b403:hunyuan_daotai"
+				type: "item"
+			}]
+			title: "混元金仙·道种"
+			x: 4.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5CE2FBC7000A0002"
+				"5CE2FBC7000A0003"
+				"5CE2FBC7000A0004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「混沌元炁」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「混沌元炁」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC7000A0005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000A0028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC9000A0029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC8000A0028"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC8000A0029"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+			]
+			title: "混元金仙·突破准备"
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000A0005"]
+			description: [
+				"【目标】将修为突破至「混元大罗金仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC7000B0000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC9000B0000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC7000B9001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入混元大罗金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/hunyuan_daluo_golden_immortal"
+				criterion: ""
+				id: "5CE2FBC8000B0000"
+				type: "advancement"
+			}]
+			title: "混元大罗金仙·入门"
+			x: 8.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["5CE2FBC7000B0000"]
+			description: [
+				"【目标】把「混元大罗金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC7000B0001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC9000B0008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "75EBE60034B8CDBA"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "76F5ED652871A27C"
+				stage: "realm_hunyuan_daluo_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "混元大罗金仙·圆满"
+			x: 10.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000B0001"]
+			description: [
+				"【目标】获得并持有「大道真晶」×1。"
+				"【要点】混元大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000B0002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000B0010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A022"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000B0010"
+				item: "primordial_cultivat_b403:dadao_zhenjing"
+				type: "item"
+			}]
+			title: "混元大罗金仙·材料·甲"
+			x: 12.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000B0001"]
+			description: [
+				"【目标】获得并持有「混沌道莲」×1。"
+				"【要点】混元大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000B0003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000B0018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A023"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000B0018"
+				item: "primordial_cultivat_b403:hundun_daolian"
+				type: "item"
+			}]
+			title: "混元大罗金仙·材料·乙"
+			x: 12.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000B0001"]
+			description: [
+				"【目标】获得并持有「混元道果」×1。"
+				"【要点】混元大罗金仙 突破所需仙材，出自星穹劫·洪荒星球遗迹宝箱（immortal_late），单件概率约 2.5%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000B0004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000B0020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A024"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000B0020"
+				item: "primordial_cultivat_b403:hunyuan_daoguo"
+				type: "item"
+			}]
+			title: "混元大罗金仙·道种"
+			x: 12.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5CE2FBC7000B0002"
+				"5CE2FBC7000B0003"
+				"5CE2FBC7000B0004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「混沌元炁」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「混沌元炁」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC7000B0005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000B0028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC9000B0029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC8000B0028"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC8000B0029"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+			]
+			title: "混元大罗金仙·突破准备"
+			x: 14.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000B0005"]
+			description: [
+				"【目标】将修为突破至「混元无极大罗金仙」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC7000C0000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC9000C0000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC7000C9001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入混元无极大罗金仙之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/hunyuan_wuji_daluo_golden_immortal"
+				criterion: ""
+				id: "5CE2FBC8000C0000"
+				type: "advancement"
+			}]
+			title: "混元无极大罗金仙·入门"
+			x: 16.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["5CE2FBC7000C0000"]
+			description: [
+				"【目标】把「混元无极大罗金仙」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC7000C0001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC9000C0008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "06033EE7C58AFDA9"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "027D5B093C9B067D"
+				stage: "realm_hunyuan_wuji_daluo_golden_immortal_peak"
+				type: "gamestage"
+			}]
+			title: "混元无极大罗金仙·圆满"
+			x: 18.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000C0001"]
+			description: [
+				"【目标】获得并持有「诸界源髓」×1。"
+				"【要点】混元无极大罗金仙 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000C0002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000C0010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A025"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000C0010"
+				item: "primordial_cultivat_b403:zhujie_yuansui"
+				type: "item"
+			}]
+			title: "混元无极大罗金仙·材料·甲"
+			x: 20.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000C0001"]
+			description: [
+				"【目标】获得并持有「无极道胚」×1。"
+				"【要点】混元无极大罗金仙 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000C0003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000C0018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A026"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000C0018"
+				item: "primordial_cultivat_b403:wuji_daopei"
+				type: "item"
+			}]
+			title: "混元无极大罗金仙·材料·乙"
+			x: 20.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000C0001"]
+			description: [
+				"【目标】获得并持有「万法归一晶」×1。"
+				"【要点】混元无极大罗金仙 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000C0004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000C0020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A027"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000C0020"
+				item: "primordial_cultivat_b403:wanfa_guiyi_jing"
+				type: "item"
+			}]
+			title: "混元无极大罗金仙·道种"
+			x: 20.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5CE2FBC7000C0002"
+				"5CE2FBC7000C0003"
+				"5CE2FBC7000C0004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「天地本源」，准备突破。"
+				"【要点】/honghuang routes 看路线，/honghuang breakthrough 开始仪式与试炼。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「天地本源」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC7000C0005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000C0028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC9000C0029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC8000C0028"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC8000C0029"
+					item: "primordial_cultivat_b403:tiandi_benyuan"
+					type: "item"
+				}
+			]
+			title: "混元无极大罗金仙·突破准备"
+			x: 22.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000C0005"]
+			description: [
+				"【目标】将修为突破至「大道圣人」境界。"
+				"【要点】完成上一境界的突破准备后，用 /honghuang breakthrough 走本境界路线。"
+				"【奖励】极品灵石 ×6。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5CE2FBC7000D0000"
+			rewards: [
+				{
+					count: 3
+					id: "5CE2FBC9000D0000"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC7000D9001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "踏入大道圣人之境"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/great_dao_saint"
+				criterion: ""
+				id: "5CE2FBC8000D0000"
+				type: "advancement"
+			}]
+			title: "大道圣人·入门"
+			x: 24.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["5CE2FBC7000D0000"]
+			description: [
+				"【目标】把「大道圣人」的修为推进到圆满。"
+				"【要点】打坐、服用修为丹、吸收灵气都能增长修为；圆满后才是突破的最佳时机。"
+				"【奖励】修为丹。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5CE2FBC7000D0001"
+			rewards: [
+				{
+					count: 4
+					id: "5CE2FBC9000D0008"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "7BD6D7DC632B42CB"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为修至巅峰"
+			tasks: [{
+				id: "2B671F0C413EA0E9"
+				stage: "realm_great_dao_saint_peak"
+				type: "gamestage"
+			}]
+			title: "大道圣人·圆满"
+			x: 26.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000D0001"]
+			description: [
+				"【目标】获得并持有「鸿蒙本源」×1。"
+				"【要点】大道圣人 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000D0002"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000D0010"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5CE2FBC70000A028"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000D0010"
+				item: "primordial_cultivat_b403:hongmeng_benyuan"
+				type: "item"
+			}]
+			title: "大道圣人·材料·甲"
+			x: 28.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5CE2FBC7000D0001"]
+			description: [
+				"【目标】获得并持有「大道真种」×1。"
+				"【要点】大道圣人 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000D0003"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000D0018"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC70000A029"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000D0018"
+				item: "primordial_cultivat_b403:dadao_zhenzhong"
+				type: "item"
+			}]
+			title: "大道圣人·材料·乙"
+			x: 28.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["5CE2FBC7000D0001"]
+			description: [
+				"【目标】获得并持有「超脱道印」×1。"
+				"【要点】大道圣人 突破所需仙材，出自升仙废墟宝箱（ascendant_ruin），单件概率约 1%；只需持有，不会扣除。"
+				"【奖励】极品灵石。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5CE2FBC7000D0004"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000D0020"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5CE2FBC70000A02A"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三材其一"
+			tasks: [{
+				id: "5CE2FBC8000D0020"
+				item: "primordial_cultivat_b403:chaotuo_daoyin"
+				type: "item"
+			}]
+			title: "大道圣人·道种"
+			x: 28.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5CE2FBC7000D0002"
+				"5CE2FBC7000D0003"
+				"5CE2FBC7000D0004"
+			]
+			description: [
+				"【目标】确认三材齐备，并备好通用仙材「混沌元炁」，准备突破。"
+				"【要点】大道圣人是当前版本终点。"
+				"【奖励】极品灵石与突破辅助丹药。"
+				"【判定】背包含有「混沌元炁」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "5CE2FBC7000D0005"
+			rewards: [
+				{
+					count: 2
+					id: "5CE2FBC9000D0028"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CE2FBC9000D0029"
+					item: "xiaoxiang_cultivation:pill_clear_mind_supreme"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "三材归一"
+			tasks: [
+				{
+					id: "5CE2FBC8000D0028"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+				{
+					id: "5CE2FBC8000D0029"
+					item: "primordial_cultivat_b403:hundun_yuanqi"
+					type: "item"
+				}
+			]
+			title: "大道圣人·突破准备"
+			x: 30.0d
+			y: 22.0d
+		}
+	]
+	title: "§6境界修行"
+}

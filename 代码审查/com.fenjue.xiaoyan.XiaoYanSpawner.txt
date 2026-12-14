@@ -1,0 +1,247 @@
+Compiled from "XiaoYanSpawner.java"
+public final class com.fenjue.xiaoyan.XiaoYanSpawner {
+  private static final double SPAWN_CHANCE;
+
+  private static final int CHECK_INTERVAL;
+
+  private static final double MIN_DISTANCE;
+
+  private static final double MAX_DISTANCE;
+
+  private com.fenjue.xiaoyan.XiaoYanSpawner();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void onServerTick(net.minecraftforge.event.TickEvent$ServerTickEvent);
+    Code:
+       0: aload_0
+       1: getfield      #7                  // Field net/minecraftforge/event/TickEvent$ServerTickEvent.phase:Lnet/minecraftforge/event/TickEvent$Phase;
+       4: getstatic     #13                 // Field net/minecraftforge/event/TickEvent$Phase.END:Lnet/minecraftforge/event/TickEvent$Phase;
+       7: if_acmpne     166
+      10: aload_0
+      11: invokevirtual #18                 // Method net/minecraftforge/event/TickEvent$ServerTickEvent.getServer:()Lnet/minecraft/server/MinecraftServer;
+      14: astore_1
+      15: aload_1
+      16: invokevirtual #22                 // Method net/minecraft/server/MinecraftServer.m_129783_:()Lnet/minecraft/server/level/ServerLevel;
+      19: invokevirtual #28                 // Method net/minecraft/server/level/ServerLevel.m_46467_:()J
+      22: ldc2_w        #34                 // long 100l
+      25: lrem
+      26: lconst_0
+      27: lcmp
+      28: ifne          166
+      31: aload_1
+      32: invokestatic  #36                 // Method hasLiving:(Lnet/minecraft/server/MinecraftServer;)Z
+      35: ifeq          39
+      38: return
+      39: aload_1
+      40: invokevirtual #42                 // Method net/minecraft/server/MinecraftServer.m_129785_:()Ljava/lang/Iterable;
+      43: invokeinterface #46,  1           // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+      48: astore_2
+      49: aload_2
+      50: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      55: ifeq          166
+      58: aload_2
+      59: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      64: checkcast     #29                 // class net/minecraft/server/level/ServerLevel
+      67: astore_3
+      68: aload_3
+      69: invokevirtual #62                 // Method net/minecraft/server/level/ServerLevel.m_46472_:()Lnet/minecraft/resources/ResourceKey;
+      72: getstatic     #66                 // Field net/minecraft/world/level/Level.f_46428_:Lnet/minecraft/resources/ResourceKey;
+      75: if_acmpne     163
+      78: aload_3
+      79: invokevirtual #72                 // Method net/minecraft/server/level/ServerLevel.m_6907_:()Ljava/util/List;
+      82: invokeinterface #76,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      87: astore        4
+      89: aload         4
+      91: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      96: ifeq          163
+      99: aload         4
+     101: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     106: checkcast     #79                 // class net/minecraft/server/level/ServerPlayer
+     109: astore        5
+     111: aload         5
+     113: invokevirtual #81                 // Method net/minecraft/server/level/ServerPlayer.m_5833_:()Z
+     116: ifne          160
+     119: aload         5
+     121: invokevirtual #84                 // Method net/minecraft/server/level/ServerPlayer.m_6084_:()Z
+     124: ifeq          160
+     127: aload_1
+     128: invokestatic  #36                 // Method hasLiving:(Lnet/minecraft/server/MinecraftServer;)Z
+     131: ifne          160
+     134: aload_3
+     135: invokevirtual #87                 // Method net/minecraft/server/level/ServerLevel.m_213780_:()Lnet/minecraft/util/RandomSource;
+     138: invokeinterface #91,  1           // InterfaceMethod net/minecraft/util/RandomSource.m_188500_:()D
+     143: ldc2_w        #97                 // double 1.0E-5d
+     146: dcmpg
+     147: ifge          160
+     150: aload_3
+     151: aload         5
+     153: aload_3
+     154: invokevirtual #87                 // Method net/minecraft/server/level/ServerLevel.m_213780_:()Lnet/minecraft/util/RandomSource;
+     157: invokestatic  #99                 // Method trySpawn:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/util/RandomSource;)V
+     160: goto          89
+     163: goto          49
+     166: return
+
+  private static boolean hasLiving(net.minecraft.server.MinecraftServer);
+    Code:
+       0: aload_0
+       1: invokevirtual #42                 // Method net/minecraft/server/MinecraftServer.m_129785_:()Ljava/lang/Iterable;
+       4: invokeinterface #46,  1           // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+       9: astore_1
+      10: aload_1
+      11: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      16: ifeq          83
+      19: aload_1
+      20: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      25: checkcast     #29                 // class net/minecraft/server/level/ServerLevel
+      28: astore_2
+      29: aload_2
+      30: invokevirtual #103                // Method net/minecraft/server/level/ServerLevel.m_8583_:()Ljava/lang/Iterable;
+      33: invokeinterface #46,  1           // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+      38: astore_3
+      39: aload_3
+      40: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      45: ifeq          80
+      48: aload_3
+      49: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      54: checkcast     #106                // class net/minecraft/world/entity/Entity
+      57: astore        4
+      59: aload         4
+      61: invokevirtual #108                // Method net/minecraft/world/entity/Entity.m_6084_:()Z
+      64: ifeq          77
+      67: aload         4
+      69: instanceof    #109                // class com/fenjue/xiaoyan/XiaoYanEntity
+      72: ifeq          77
+      75: iconst_1
+      76: ireturn
+      77: goto          39
+      80: goto          10
+      83: iconst_0
+      84: ireturn
+
+  private static void trySpawn(net.minecraft.server.level.ServerLevel, net.minecraft.server.level.ServerPlayer, net.minecraft.util.RandomSource);
+    Code:
+       0: getstatic     #111                // Field com/fenjue/FenjueMod.XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+       3: ifnull        256
+       6: getstatic     #111                // Field com/fenjue/FenjueMod.XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+       9: invokevirtual #117                // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+      12: ifeq          256
+      15: getstatic     #111                // Field com/fenjue/FenjueMod.XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+      18: invokevirtual #122                // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      21: checkcast     #125                // class net/minecraft/world/entity/EntityType
+      24: astore_3
+      25: aload_2
+      26: invokeinterface #91,  1           // InterfaceMethod net/minecraft/util/RandomSource.m_188500_:()D
+      31: ldc2_w        #129                // double 3.141592653589793d
+      34: dmul
+      35: ldc2_w        #131                // double 2.0d
+      38: dmul
+      39: dstore        4
+      41: ldc2_w        #133                // double 32.0d
+      44: aload_2
+      45: invokeinterface #91,  1           // InterfaceMethod net/minecraft/util/RandomSource.m_188500_:()D
+      50: ldc2_w        #135                // double 64.0d
+      53: dmul
+      54: dadd
+      55: dstore        6
+      57: aload_1
+      58: invokevirtual #137                // Method net/minecraft/server/level/ServerPlayer.m_20185_:()D
+      61: dload         4
+      63: invokestatic  #140                // Method java/lang/Math.cos:(D)D
+      66: dload         6
+      68: dmul
+      69: dadd
+      70: invokestatic  #144                // Method net/minecraft/util/Mth.m_14107_:(D)I
+      73: istore        8
+      75: aload_1
+      76: invokevirtual #150                // Method net/minecraft/server/level/ServerPlayer.m_20189_:()D
+      79: dload         4
+      81: invokestatic  #153                // Method java/lang/Math.sin:(D)D
+      84: dload         6
+      86: dmul
+      87: dadd
+      88: invokestatic  #144                // Method net/minecraft/util/Mth.m_14107_:(D)I
+      91: istore        9
+      93: aload_0
+      94: getstatic     #156                // Field net/minecraft/world/level/levelgen/Heightmap$Types.MOTION_BLOCKING_NO_LEAVES:Lnet/minecraft/world/level/levelgen/Heightmap$Types;
+      97: new           #162                // class net/minecraft/core/BlockPos
+     100: dup
+     101: iload         8
+     103: iconst_0
+     104: iload         9
+     106: invokespecial #164                // Method net/minecraft/core/BlockPos."<init>":(III)V
+     109: invokevirtual #167                // Method net/minecraft/server/level/ServerLevel.m_5452_:(Lnet/minecraft/world/level/levelgen/Heightmap$Types;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/core/BlockPos;
+     112: astore        10
+     114: aload         10
+     116: invokevirtual #171                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     119: aload_0
+     120: invokevirtual #175                // Method net/minecraft/server/level/ServerLevel.m_141937_:()I
+     123: if_icmple     256
+     126: aload         10
+     128: invokevirtual #171                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     131: aload_0
+     132: invokevirtual #178                // Method net/minecraft/server/level/ServerLevel.m_151558_:()I
+     135: if_icmpge     256
+     138: aload_3
+     139: aload         10
+     141: invokevirtual #181                // Method net/minecraft/core/BlockPos.m_123341_:()I
+     144: i2d
+     145: ldc2_w        #184                // double 0.5d
+     148: dadd
+     149: aload         10
+     151: invokevirtual #171                // Method net/minecraft/core/BlockPos.m_123342_:()I
+     154: i2d
+     155: aload         10
+     157: invokevirtual #186                // Method net/minecraft/core/BlockPos.m_123343_:()I
+     160: i2d
+     161: ldc2_w        #184                // double 0.5d
+     164: dadd
+     165: invokevirtual #189                // Method net/minecraft/world/entity/EntityType.m_20585_:(DDD)Lnet/minecraft/world/phys/AABB;
+     168: astore        11
+     170: aload_0
+     171: aload         11
+     173: invokevirtual #193                // Method net/minecraft/server/level/ServerLevel.m_45772_:(Lnet/minecraft/world/phys/AABB;)Z
+     176: ifeq          256
+     179: new           #197                // class net/minecraft/world/phys/AABB
+     182: dup
+     183: aload         10
+     185: invokespecial #199                // Method net/minecraft/world/phys/AABB."<init>":(Lnet/minecraft/core/BlockPos;)V
+     188: ldc2_w        #202                // double 128.0d
+     191: ldc2_w        #135                // double 64.0d
+     194: ldc2_w        #202                // double 128.0d
+     197: invokevirtual #204                // Method net/minecraft/world/phys/AABB.m_82377_:(DDD)Lnet/minecraft/world/phys/AABB;
+     200: astore        12
+     202: aload_0
+     203: ldc           #109                // class com/fenjue/xiaoyan/XiaoYanEntity
+     205: aload         12
+     207: invokedynamic #207,  0            // InvokeDynamic #0:test:()Ljava/util/function/Predicate;
+     212: invokevirtual #211                // Method net/minecraft/server/level/ServerLevel.m_6443_:(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;
+     215: invokeinterface #215,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     220: ifeq          256
+     223: aload_3
+     224: aload_0
+     225: aconst_null
+     226: aconst_null
+     227: aload         10
+     229: getstatic     #218                // Field net/minecraft/world/entity/MobSpawnType.NATURAL:Lnet/minecraft/world/entity/MobSpawnType;
+     232: iconst_1
+     233: iconst_0
+     234: invokevirtual #224                // Method net/minecraft/world/entity/EntityType.m_262455_:(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/nbt/CompoundTag;Ljava/util/function/Consumer;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/MobSpawnType;ZZ)Lnet/minecraft/world/entity/Entity;
+     237: astore        13
+     239: aload         13
+     241: ifnull        256
+     244: getstatic     #228                // Field com/fenjue/FenjueMod.LOGGER:Lorg/slf4j/Logger;
+     247: ldc           #232                // String [fenjue] 萧炎自然刷新于 {}
+     249: aload         10
+     251: invokeinterface #234,  3          // InterfaceMethod org/slf4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+     256: return
+
+  private static boolean lambda$trySpawn$0(com.fenjue.xiaoyan.XiaoYanEntity);
+    Code:
+       0: aload_0
+       1: invokevirtual #240                // Method com/fenjue/xiaoyan/XiaoYanEntity.m_6084_:()Z
+       4: ireturn
+}

@@ -1,0 +1,47 @@
+
+[general]
+	#总开关。关掉后本附属完全不介入，可用于实机对照。
+	enabled = true
+	#每次实际放大时输出一条日志（攻击者 / 目标 / 境界差 / 前后伤害）。
+	#排查「有没有生效」时打开。
+	logActions = false
+	#玩家同伴（学得 CompanionBond 的实体）是否参与放大。
+	#默认 false：避免玩家带的高境界同伴一刀一个。
+	includeCompanion = false
+
+[multiplier]
+	#大境界差 1 的倍率（如 金丹 → 筑基）。
+	#Range: 1.0 ~ 100.0
+	g1 = 5.0
+	#大境界差 2 的倍率（如 元婴 → 筑基）。
+	#Range: 1.0 ~ 100.0
+	g2 = 10.0
+	#大境界差 3 的倍率（如 化神 → 筑基）。
+	#Range: 1.0 ~ 100.0
+	g3 = 20.0
+	#大境界差 4 及以上的倍率（并档）。
+	#Range: 1.0 ~ 100.0
+	g4plus = 40.0
+	#天骄 / 绝世作为【被打的一方】时是否参与放大。
+	#默认 false：保护天骄，不让它被高境界普通修士一刀带走。
+	includeProdigy = false
+	#天骄 / 绝世作为【攻击的一方】时是否参与放大。
+	#默认 true：天骄打普通修士会按档位额外抬升等效境界差。
+	#关掉即回到「天骄完全不参与」的旧行为。
+	prodigyAsAttacker = true
+	#天骄标记的 NBT 键名（天骄录 ProdigyStore 写入的跨模组契约键）。
+	#天骄录改名时才需要动这里。
+	prodigyTag = "xxz_prodigy_tier"
+	#人杰折算的境界差加成。
+	#Range: 0 ~ 10
+	prodigyTierBonus1 = 1
+	#地英折算的境界差加成。
+	#Range: 0 ~ 10
+	prodigyTierBonus2 = 2
+	#惊天折算的境界差加成。
+	#Range: 0 ~ 10
+	prodigyTierBonus3 = 3
+	#绝世折算的境界差加成。
+	#Range: 0 ~ 10
+	prodigyTierBonus4 = 4
+

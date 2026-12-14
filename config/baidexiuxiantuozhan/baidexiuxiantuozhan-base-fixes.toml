@@ -1,0 +1,10 @@
+
+[technology]
+	#修复纳虚灵镜／纳虚天工镜（储物终端）／储物阵取出储物袋的问题，旧存档的旧格式袋子一并兼容。联机以服务器为准，修改后重启世界或服务器。
+	fixMirrorBagWithdrawal = true
+
+[taixuan]
+	#两次获得剑意至少相隔的游戏刻数。20 刻 = 1 秒，默认 6 刻 = 0.3 秒。联机以服务器为准。
+	#Range: > 1
+	swordIntentIntervalTicks = 6
+

@@ -1,0 +1,34 @@
+{
+    "com.xiaoxiang.cultivation.client.screen.AlchemyScreen": {
+        "buttonHints": {
+            "MOVE_TO_PLAYER": {
+                "top": 112
+            },
+            "SORT": {
+                "top": 100
+            },
+            "SORT_COLUMNS": {
+                "top": 100
+            },
+            "SORT_ROWS": {
+                "top": 100
+            }
+        }
+    },
+    "com.xiaoxiang.cultivation.client.screen.RefiningScreen": {
+        "buttonHints": {
+            "MOVE_TO_PLAYER": {
+                "top": 150
+            },
+            "SORT": {
+                "top": 136
+            },
+            "SORT_COLUMNS": {
+                "top": 136
+            },
+            "SORT_ROWS": {
+                "top": 136
+            }
+        }
+    }
+}

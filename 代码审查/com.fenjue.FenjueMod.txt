@@ -1,0 +1,1478 @@
+Compiled from "FenjueMod.java"
+public final class com.fenjue.FenjueMod {
+  public static final java.lang.String MODID;
+
+  public static final org.slf4j.Logger LOGGER;
+
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.Item> ITEMS;
+
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.effect.MobEffect> EFFECTS;
+
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.inventory.MenuType<?>> MENUS;
+
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.entity.EntityType<?>> ENTITIES;
+
+  public static final net.minecraftforge.registries.DeferredRegister<net.minecraft.world.item.CreativeModeTab> CREATIVE_TABS;
+
+  public static com.xiaoxiang.cultivation.cultivation.technique.Technique FIRE_BOOK;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> TECHNIQUE_BOOK_FIRE_BOOK;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPELL_BOOK_TIANDI_WEILU;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPELL_BOOK_FENG_ZHI_JI_YUN_SHA;
+
+  public static com.xiaoxiang.cultivation.cultivation.spell.Spell FENG_ZHI_JI_YUN_SHA;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SPELL_BOOK_BAJI_BENG;
+
+  public static com.xiaoxiang.cultivation.cultivation.spell.Spell BAJI_BENG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> WUXIN_PILL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> HUONU_MARK;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHUZHENG_PILL_LOW;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHUZHENG_PILL_MID;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHUZHENG_PILL_HIGH;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHUZHENG_PILL_SUPREME;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SHUZHENG_PILL_IMMORTAL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BLOOD_SPIRIT_PILL_LOW;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BLOOD_SPIRIT_PILL_MID;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BLOOD_SPIRIT_PILL_HIGH;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BLOOD_SPIRIT_PILL_SUPREME;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> BLOOD_SPIRIT_PILL_IMMORTAL;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> MEDUSA_QUEEN_SPAWN_EGG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.fenjue.medusa.MedusaQueenEntity>> MEDUSA_QUEEN;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.fenjue.entity.XuwuBossEntity>> XUWU_BOSS;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> XUWU_BOSS_SPAWN_EGG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.fenjue.entity.FenTowerCultivatorEntity>> FEN_TOWER_CULTIVATOR;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.fenjue.entity.SoulHallCultivatorEntity>> SOUL_HALL_CULTIVATOR;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> SOUL_HALL_CULTIVATOR_SPAWN_EGG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.entity.EntityType<com.fenjue.xiaoyan.XiaoYanEntity>> XIAO_YAN;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> XIAO_YAN_SPAWN_EGG;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.inventory.MenuType<com.fenjue.tiandi.TiandiAlchemyMenu>> TIANDI_ALCHEMY_MENU;
+
+  public static final java.util.Map<java.lang.String, net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item>> FLAMES;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.Item> FALLEN_HEART_FLAME;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.effect.MobEffect> HEART_FLAME;
+
+  public static net.minecraftforge.registries.RegistryObject<net.minecraft.world.item.CreativeModeTab> TAB;
+
+  public static net.minecraft.world.item.Item flame(java.lang.String);
+    Code:
+       0: getstatic     #1                  // Field FLAMES:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #7,  2            // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: checkcast     #13                 // class net/minecraftforge/registries/RegistryObject
+      12: astore_1
+      13: aload_1
+      14: ifnull        34
+      17: aload_1
+      18: invokevirtual #15                 // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+      21: ifeq          34
+      24: aload_1
+      25: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      28: checkcast     #22                 // class net/minecraft/world/item/Item
+      31: goto          35
+      34: aconst_null
+      35: areturn
+
+  public com.fenjue.FenjueMod();
+    Code:
+       0: aload_0
+       1: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #30                 // Method net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext.get:()Lnet/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext;
+       7: invokevirtual #35                 // Method net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext.getModEventBus:()Lnet/minecraftforge/eventbus/api/IEventBus;
+      10: astore_1
+      11: ldc           #39                 // String com.xiaoxiang.cultivation.registry.ModItems
+      13: invokestatic  #41                 // Method com/fenjue/TechniqueTablePatcher.forceInit:(Ljava/lang/String;)V
+      16: goto          31
+      19: astore_2
+      20: getstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+      23: ldc           #53                 // String [fenjue] 提前初始化原模组物品注册表失败（通常无碍）
+      25: aload_2
+      26: invokeinterface #55,  3           // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+      31: invokestatic  #61                 // Method com/fenjue/element/WindElementInjector.inject:()V
+      34: invokestatic  #66                 // Method com/fenjue/entity/SoulHallIdentityInjector.inject:()V
+      37: invokestatic  #69                 // Method com/fenjue/entity/XuwuIdentityInjector.inject:()V
+      40: goto          55
+      43: astore_2
+      44: new           #72                 // class java/lang/IllegalStateException
+      47: dup
+      48: ldc           #74                 // String [fenjue] 风属性/天风灵根注入失败，模组无法加载
+      50: aload_2
+      51: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      54: athrow
+      55: invokestatic  #78                 // Method com/fenjue/TechniqueInjector.inject:()Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+      58: putstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+      61: goto          76
+      64: astore_2
+      65: new           #72                 // class java/lang/IllegalStateException
+      68: dup
+      69: ldc           #87                 // String [fenjue] 焚诀注入失败，模组无法加载
+      71: aload_2
+      72: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      75: athrow
+      76: invokestatic  #89                 // Method com/fenjue/spell/SpellInjector.inject:()Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      79: pop
+      80: getstatic     #94                 // Field com/fenjue/spell/SpellInjector.TIANDI_WEILU:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      83: invokestatic  #98                 // Method com/fenjue/spell/SpellTablePatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)I
+      86: pop
+      87: getstatic     #94                 // Field com/fenjue/spell/SpellInjector.TIANDI_WEILU:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      90: invokestatic  #104                // Method com/fenjue/spell/SpellMapPatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+      93: goto          108
+      96: astore_2
+      97: new           #72                 // class java/lang/IllegalStateException
+     100: dup
+     101: ldc           #109                // String [fenjue] 天地为炉法术注入失败，模组无法加载
+     103: aload_2
+     104: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     107: athrow
+     108: invokestatic  #111                // Method com/fenjue/spell/WindSpellInjector.inject:()Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     111: putstatic     #114                // Field FENG_ZHI_JI_YUN_SHA:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     114: getstatic     #114                // Field FENG_ZHI_JI_YUN_SHA:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     117: invokestatic  #98                 // Method com/fenjue/spell/SpellTablePatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)I
+     120: pop
+     121: getstatic     #114                // Field FENG_ZHI_JI_YUN_SHA:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     124: invokestatic  #104                // Method com/fenjue/spell/SpellMapPatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+     127: goto          142
+     130: astore_2
+     131: new           #72                 // class java/lang/IllegalStateException
+     134: dup
+     135: ldc           #117                // String [fenjue] 风之极·陨杀法术注入失败，模组无法加载
+     137: aload_2
+     138: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     141: athrow
+     142: invokestatic  #119                // Method com/fenjue/spell/BajiSpellInjector.inject:()Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     145: putstatic     #122                // Field BAJI_BENG:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     148: getstatic     #122                // Field BAJI_BENG:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     151: invokestatic  #98                 // Method com/fenjue/spell/SpellTablePatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)I
+     154: pop
+     155: getstatic     #122                // Field BAJI_BENG:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     158: invokestatic  #104                // Method com/fenjue/spell/SpellMapPatcher.patch:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+     161: invokestatic  #125                // Method com/fenjue/spell/BajiNetwork.register:()V
+     164: goto          179
+     167: astore_2
+     168: new           #72                 // class java/lang/IllegalStateException
+     171: dup
+     172: ldc           #130                // String [fenjue] 八极崩战法注入/网络注册失败，模组无法加载
+     174: aload_2
+     175: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     178: athrow
+     179: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+     182: invokestatic  #132                // Method com/fenjue/TechniqueTablePatcher.patchSwitchTables:(Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;)I
+     185: istore_2
+     186: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+     189: getstatic     #136                // Field com/fenjue/FenjueGrowth.INSTANCE:Lcom/fenjue/FenjueGrowth;
+     192: invokestatic  #142                // Method com/fenjue/TechniqueTablePatcher.rebuildGrowingTable:(Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;Lcom/xiaoxiang/cultivation/cultivation/technique/GrowingTechnique;)V
+     195: invokestatic  #146                // Method com/fenjue/TechniqueTablePatcher.rebuildTechniqueBookTable:()V
+     198: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     201: ldc           #153                // String technique_book_fenjue
+     203: invokedynamic #155,  0            // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+     208: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     211: putstatic     #163                // Field TECHNIQUE_BOOK_FIRE_BOOK:Lnet/minecraftforge/registries/RegistryObject;
+     214: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     217: ldc           #167                // String spell_book_tiandiweilu
+     219: invokedynamic #169,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+     224: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     227: putstatic     #170                // Field SPELL_BOOK_TIANDI_WEILU:Lnet/minecraftforge/registries/RegistryObject;
+     230: getstatic     #94                 // Field com/fenjue/spell/SpellInjector.TIANDI_WEILU:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     233: getstatic     #170                // Field SPELL_BOOK_TIANDI_WEILU:Lnet/minecraftforge/registries/RegistryObject;
+     236: invokestatic  #173                // Method com/fenjue/spell/SpellBookTablePatcher.hook:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;Lnet/minecraftforge/registries/RegistryObject;)V
+     239: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     242: ldc           #179                // String spell_book_fengzhiji_yunsha
+     244: invokedynamic #181,  0            // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+     249: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     252: putstatic     #182                // Field SPELL_BOOK_FENG_ZHI_JI_YUN_SHA:Lnet/minecraftforge/registries/RegistryObject;
+     255: getstatic     #114                // Field FENG_ZHI_JI_YUN_SHA:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     258: getstatic     #182                // Field SPELL_BOOK_FENG_ZHI_JI_YUN_SHA:Lnet/minecraftforge/registries/RegistryObject;
+     261: invokestatic  #173                // Method com/fenjue/spell/SpellBookTablePatcher.hook:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;Lnet/minecraftforge/registries/RegistryObject;)V
+     264: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     267: ldc           #185                // String spell_book_bajibeng
+     269: invokedynamic #187,  0            // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+     274: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     277: putstatic     #188                // Field SPELL_BOOK_BAJI_BENG:Lnet/minecraftforge/registries/RegistryObject;
+     280: getstatic     #122                // Field BAJI_BENG:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+     283: getstatic     #188                // Field SPELL_BOOK_BAJI_BENG:Lnet/minecraftforge/registries/RegistryObject;
+     286: invokestatic  #173                // Method com/fenjue/spell/SpellBookTablePatcher.hook:(Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;Lnet/minecraftforge/registries/RegistryObject;)V
+     289: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     292: ldc           #191                // String huonu_mark
+     294: invokedynamic #193,  0            // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+     299: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     302: putstatic     #194                // Field HUONU_MARK:Lnet/minecraftforge/registries/RegistryObject;
+     305: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     308: ldc           #197                // String wuxin_pill
+     310: invokedynamic #199,  0            // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+     315: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     318: putstatic     #200                // Field WUXIN_PILL:Lnet/minecraftforge/registries/RegistryObject;
+     321: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     324: ldc           #203                // String suzheng_pill_low
+     326: invokedynamic #205,  0            // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+     331: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     334: putstatic     #206                // Field SHUZHENG_PILL_LOW:Lnet/minecraftforge/registries/RegistryObject;
+     337: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     340: ldc           #209                // String suzheng_pill_mid
+     342: invokedynamic #211,  0            // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+     347: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     350: putstatic     #212                // Field SHUZHENG_PILL_MID:Lnet/minecraftforge/registries/RegistryObject;
+     353: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     356: ldc           #215                // String suzheng_pill_high
+     358: invokedynamic #217,  0            // InvokeDynamic #8:get:()Ljava/util/function/Supplier;
+     363: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     366: putstatic     #218                // Field SHUZHENG_PILL_HIGH:Lnet/minecraftforge/registries/RegistryObject;
+     369: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     372: ldc           #221                // String suzheng_pill_supreme
+     374: invokedynamic #223,  0            // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+     379: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     382: putstatic     #224                // Field SHUZHENG_PILL_SUPREME:Lnet/minecraftforge/registries/RegistryObject;
+     385: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     388: ldc           #227                // String suzheng_pill_immortal
+     390: invokedynamic #229,  0            // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+     395: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     398: putstatic     #230                // Field SHUZHENG_PILL_IMMORTAL:Lnet/minecraftforge/registries/RegistryObject;
+     401: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     404: ldc           #233                // String blood_spirit_pill_low
+     406: invokedynamic #235,  0            // InvokeDynamic #11:get:()Ljava/util/function/Supplier;
+     411: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     414: putstatic     #236                // Field BLOOD_SPIRIT_PILL_LOW:Lnet/minecraftforge/registries/RegistryObject;
+     417: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     420: ldc           #239                // String xuexie_pill_mid
+     422: invokedynamic #241,  0            // InvokeDynamic #12:get:()Ljava/util/function/Supplier;
+     427: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     430: putstatic     #242                // Field BLOOD_SPIRIT_PILL_MID:Lnet/minecraftforge/registries/RegistryObject;
+     433: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     436: ldc           #245                // String xuexie_pill_high
+     438: invokedynamic #247,  0            // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+     443: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     446: putstatic     #248                // Field BLOOD_SPIRIT_PILL_HIGH:Lnet/minecraftforge/registries/RegistryObject;
+     449: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     452: ldc           #251                // String xuexie_pill_supreme
+     454: invokedynamic #253,  0            // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+     459: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     462: putstatic     #254                // Field BLOOD_SPIRIT_PILL_SUPREME:Lnet/minecraftforge/registries/RegistryObject;
+     465: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     468: ldc_w         #257                // String xuexie_pill_immortal
+     471: invokedynamic #259,  0            // InvokeDynamic #15:get:()Ljava/util/function/Supplier;
+     476: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     479: putstatic     #260                // Field BLOOD_SPIRIT_PILL_IMMORTAL:Lnet/minecraftforge/registries/RegistryObject;
+     482: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     485: ldc_w         #266                // String meidusa_jiama
+     488: invokedynamic #268,  0            // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+     493: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     496: putstatic     #269                // Field MEDUSA_QUEEN:Lnet/minecraftforge/registries/RegistryObject;
+     499: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     502: ldc_w         #272                // String meidusa_jiama_spawn_egg
+     505: invokedynamic #274,  0            // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+     510: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     513: putstatic     #275                // Field MEDUSA_QUEEN_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     516: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     519: ldc_w         #278                // String xiaoyan_sannianzhiyue
+     522: invokedynamic #280,  0            // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+     527: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     530: putstatic     #281                // Field XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+     533: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     536: ldc_w         #284                // String xiaoyan_sannianzhiyue_spawn_egg
+     539: invokedynamic #286,  0            // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+     544: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     547: putstatic     #287                // Field XIAO_YAN_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     550: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     553: ldc_w         #290                // String hundian_cultivator
+     556: invokedynamic #292,  0            // InvokeDynamic #20:get:()Ljava/util/function/Supplier;
+     561: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     564: putstatic     #293                // Field SOUL_HALL_CULTIVATOR:Lnet/minecraftforge/registries/RegistryObject;
+     567: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     570: ldc_w         #296                // String xuwu_boss
+     573: invokedynamic #298,  0            // InvokeDynamic #21:get:()Ljava/util/function/Supplier;
+     578: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     581: putstatic     #299                // Field XUWU_BOSS:Lnet/minecraftforge/registries/RegistryObject;
+     584: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     587: ldc_w         #302                // String xuwu_boss_spawn_egg
+     590: invokedynamic #304,  0            // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+     595: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     598: putstatic     #305                // Field XUWU_BOSS_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     601: aload_1
+     602: invokedynamic #308,  0            // InvokeDynamic #23:accept:()Ljava/util/function/Consumer;
+     607: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+     612: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     615: ldc_w         #318                // String fen_tower_cultivator
+     618: invokedynamic #320,  0            // InvokeDynamic #24:get:()Ljava/util/function/Supplier;
+     623: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     626: putstatic     #321                // Field FEN_TOWER_CULTIVATOR:Lnet/minecraftforge/registries/RegistryObject;
+     629: aload_1
+     630: invokedynamic #324,  0            // InvokeDynamic #25:accept:()Ljava/util/function/Consumer;
+     635: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+     640: aload_1
+     641: invokedynamic #325,  0            // InvokeDynamic #26:accept:()Ljava/util/function/Consumer;
+     646: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+     651: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     654: ldc_w         #326                // String hundian_cultivator_spawn_egg
+     657: invokedynamic #328,  0            // InvokeDynamic #27:get:()Ljava/util/function/Supplier;
+     662: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     665: putstatic     #329                // Field SOUL_HALL_CULTIVATOR_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     668: getstatic     #332                // Field MENUS:Lnet/minecraftforge/registries/DeferredRegister;
+     671: ldc_w         #335                // String tiandi_alchemy
+     674: invokedynamic #337,  0            // InvokeDynamic #28:get:()Ljava/util/function/Supplier;
+     679: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     682: putstatic     #338                // Field TIANDI_ALCHEMY_MENU:Lnet/minecraftforge/registries/RegistryObject;
+     685: invokestatic  #341                // Method com/fenjue/FenjueEssence.register:()V
+     688: getstatic     #344                // Field com/fenjue/FlameCatalog.ALL:Ljava/util/List;
+     691: invokeinterface #350,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     696: astore_3
+     697: aload_3
+     698: invokeinterface #356,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     703: ifeq          775
+     706: aload_3
+     707: invokeinterface #361,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     712: checkcast     #364                // class com/fenjue/FlameSpec
+     715: astore        4
+     717: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     720: aload         4
+     722: invokevirtual #366                // Method com/fenjue/FlameSpec.id:()Ljava/lang/String;
+     725: aload         4
+     727: invokedynamic #370,  0            // InvokeDynamic #29:get:(Lcom/fenjue/FlameSpec;)Ljava/util/function/Supplier;
+     732: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     735: astore        5
+     737: getstatic     #1                  // Field FLAMES:Ljava/util/Map;
+     740: aload         4
+     742: invokevirtual #366                // Method com/fenjue/FlameSpec.id:()Ljava/lang/String;
+     745: aload         5
+     747: invokeinterface #373,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     752: pop
+     753: ldc_w         #377                // String fallen_heart_flame
+     756: aload         4
+     758: invokevirtual #366                // Method com/fenjue/FlameSpec.id:()Ljava/lang/String;
+     761: invokevirtual #379                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     764: ifeq          772
+     767: aload         5
+     769: putstatic     #385                // Field FALLEN_HEART_FLAME:Lnet/minecraftforge/registries/RegistryObject;
+     772: goto          697
+     775: getstatic     #385                // Field FALLEN_HEART_FLAME:Lnet/minecraftforge/registries/RegistryObject;
+     778: ifnonnull     798
+     781: getstatic     #1                  // Field FLAMES:Ljava/util/Map;
+     784: ldc_w         #388                // String di_fire
+     787: invokeinterface #7,  2            // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     792: checkcast     #13                 // class net/minecraftforge/registries/RegistryObject
+     795: putstatic     #385                // Field FALLEN_HEART_FLAME:Lnet/minecraftforge/registries/RegistryObject;
+     798: invokestatic  #390                // Method com/fenjue/duti/DuBodyIntegration.init:()V
+     801: getstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+     804: aload_1
+     805: invokevirtual #395                // Method net/minecraftforge/registries/DeferredRegister.register:(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     808: getstatic     #398                // Field EFFECTS:Lnet/minecraftforge/registries/DeferredRegister;
+     811: aload_1
+     812: invokevirtual #395                // Method net/minecraftforge/registries/DeferredRegister.register:(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     815: getstatic     #332                // Field MENUS:Lnet/minecraftforge/registries/DeferredRegister;
+     818: aload_1
+     819: invokevirtual #395                // Method net/minecraftforge/registries/DeferredRegister.register:(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     822: getstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+     825: aload_1
+     826: invokevirtual #395                // Method net/minecraftforge/registries/DeferredRegister.register:(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     829: aload_1
+     830: invokedynamic #401,  0            // InvokeDynamic #30:accept:()Ljava/util/function/Consumer;
+     835: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+     840: getstatic     #402                // Field net/minecraftforge/api/distmarker/Dist.CLIENT:Lnet/minecraftforge/api/distmarker/Dist;
+     843: aload_1
+     844: invokedynamic #408,  0            // InvokeDynamic #31:get:(Lnet/minecraftforge/eventbus/api/IEventBus;)Ljava/util/function/Supplier;
+     849: invokestatic  #411                // Method net/minecraftforge/fml/DistExecutor.safeRunWhenOn:(Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+     852: getstatic     #402                // Field net/minecraftforge/api/distmarker/Dist.CLIENT:Lnet/minecraftforge/api/distmarker/Dist;
+     855: aload_1
+     856: invokedynamic #417,  0            // InvokeDynamic #32:get:(Lnet/minecraftforge/eventbus/api/IEventBus;)Ljava/util/function/Supplier;
+     861: invokestatic  #411                // Method net/minecraftforge/fml/DistExecutor.safeRunWhenOn:(Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+     864: getstatic     #402                // Field net/minecraftforge/api/distmarker/Dist.CLIENT:Lnet/minecraftforge/api/distmarker/Dist;
+     867: aload_1
+     868: invokedynamic #418,  0            // InvokeDynamic #33:get:(Lnet/minecraftforge/eventbus/api/IEventBus;)Ljava/util/function/Supplier;
+     873: invokestatic  #411                // Method net/minecraftforge/fml/DistExecutor.safeRunWhenOn:(Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+     876: getstatic     #402                // Field net/minecraftforge/api/distmarker/Dist.CLIENT:Lnet/minecraftforge/api/distmarker/Dist;
+     879: aload_1
+     880: invokedynamic #419,  0            // InvokeDynamic #34:get:(Lnet/minecraftforge/eventbus/api/IEventBus;)Ljava/util/function/Supplier;
+     885: invokestatic  #411                // Method net/minecraftforge/fml/DistExecutor.safeRunWhenOn:(Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+     888: aload_1
+     889: invokedynamic #420,  0            // InvokeDynamic #35:accept:()Ljava/util/function/Consumer;
+     894: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+     899: ldc_w         #421                // class net/minecraft/world/item/CreativeModeTab
+     902: ldc_w         #423                // String builder
+     905: iconst_0
+     906: anewarray     #425                // class java/lang/Class
+     909: invokevirtual #427                // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+     912: pop
+     913: getstatic     #431                // Field CREATIVE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+     916: ldc_w         #434                // String doupo
+     919: invokedynamic #436,  0            // InvokeDynamic #36:get:()Ljava/util/function/Supplier;
+     924: invokevirtual #158                // Method net/minecraftforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/registries/RegistryObject;
+     927: putstatic     #437                // Field TAB:Lnet/minecraftforge/registries/RegistryObject;
+     930: getstatic     #431                // Field CREATIVE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+     933: aload_1
+     934: invokevirtual #395                // Method net/minecraftforge/registries/DeferredRegister.register:(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     937: goto          953
+     940: astore_3
+     941: getstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+     944: ldc_w         #440                // String [fenjue] 无法创建独立创造页签，本模组物品将不会出现在创造模式物品栏中
+     947: aload_3
+     948: invokeinterface #55,  3           // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+     953: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+     956: ldc_w         #448                // class com/fenjue/FenjueRefineService
+     959: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+     964: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+     967: ldc_w         #453                // class com/fenjue/FenjueFlameTooltipHandler
+     970: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+     975: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+     978: ldc_w         #455                // class com/fenjue/FenjueEssenceTooltip
+     981: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+     986: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+     989: ldc_w         #457                // class com/fenjue/FenjueTechniqueTooltipHandler
+     992: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+     997: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1000: ldc_w         #459                // class com/fenjue/FenjueJinglianFlameHandler
+    1003: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1008: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1011: ldc_w         #461                // class com/fenjue/FenjueLoot
+    1014: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1019: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1022: ldc_w         #463                // class com/fenjue/XuwuBossSpawner
+    1025: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1030: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1033: ldc_w         #465                // class com/fenjue/XuwuBossHandler
+    1036: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1041: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1044: ldc_w         #467                // class com/fenjue/FenTowerHostilityHandler
+    1047: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1052: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1055: ldc_w         #469                // class com/fenjue/FenjueFlameMigration
+    1058: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1063: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1066: ldc_w         #471                // class com/fenjue/photon/YunshaCommand
+    1069: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1074: invokestatic  #473                // Method com/fenjue/photon/YunshaPhotonNetwork.init:()V
+    1077: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1080: ldc_w         #476                // class com/fenjue/SoulHallHostilityHandler
+    1083: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1088: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1091: ldc_w         #478                // class com/fenjue/FenjueCommand
+    1094: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1099: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1102: ldc_w         #480                // class com/fenjue/tiandi/TiandiWeiluEvents
+    1105: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1110: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1113: ldc_w         #482                // class com/fenjue/spell/WindSpellHandler
+    1116: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1121: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1124: ldc_w         #484                // class com/fenjue/spell/BajiSpellHandler
+    1127: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1132: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1135: ldc_w         #486                // class com/fenjue/medusa/MedusaSpawner
+    1138: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1143: getstatic     #442                // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/eventbus/api/IEventBus;
+    1146: ldc_w         #488                // class com/fenjue/xiaoyan/XiaoYanSpawner
+    1149: invokeinterface #450,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.register:(Ljava/lang/Object;)V
+    1154: getstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+    1157: ldc_w         #490                // String [fenjue] 焚诀已注入：id={} ordinal={} 初始品阶={} 元素={} switch 表修补 {} 张
+    1160: iconst_5
+    1161: anewarray     #25                 // class java/lang/Object
+    1164: dup
+    1165: iconst_0
+    1166: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+    1169: invokevirtual #492                // Method com/xiaoxiang/cultivation/cultivation/technique/Technique.id:()Ljava/lang/String;
+    1172: aastore
+    1173: dup
+    1174: iconst_1
+    1175: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+    1178: invokevirtual #495                // Method com/xiaoxiang/cultivation/cultivation/technique/Technique.ordinal:()I
+    1181: invokestatic  #499                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+    1184: aastore
+    1185: dup
+    1186: iconst_2
+    1187: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+    1190: invokevirtual #505                // Method com/xiaoxiang/cultivation/cultivation/technique/Technique.tier:()Lcom/xiaoxiang/cultivation/cultivation/ItemTier;
+    1193: aastore
+    1194: dup
+    1195: iconst_3
+    1196: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+    1199: invokevirtual #509                // Method com/xiaoxiang/cultivation/cultivation/technique/Technique.primaryElement:()Lcom/xiaoxiang/cultivation/cultivation/QiElement;
+    1202: aastore
+    1203: dup
+    1204: iconst_4
+    1205: iload_2
+    1206: invokestatic  #499                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+    1209: aastore
+    1210: invokeinterface #513,  3          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;[Ljava/lang/Object;)V
+    1215: return
+    Exception table:
+       from    to  target type
+          11    16    19   Class java/lang/Throwable
+          31    40    43   Class java/lang/Throwable
+          55    61    64   Class java/lang/Throwable
+          76    93    96   Class java/lang/Throwable
+         108   127   130   Class java/lang/Throwable
+         142   164   167   Class java/lang/Throwable
+         899   937   940   Class java/lang/Throwable
+
+  private static net.minecraft.world.item.CreativeModeTab createTab();
+    Code:
+       0: ldc_w         #421                // class net/minecraft/world/item/CreativeModeTab
+       3: ldc_w         #423                // String builder
+       6: iconst_0
+       7: anewarray     #425                // class java/lang/Class
+      10: invokevirtual #427                // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      13: aconst_null
+      14: iconst_0
+      15: anewarray     #25                 // class java/lang/Object
+      18: invokevirtual #517                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      21: astore_0
+      22: aload_0
+      23: checkcast     #523                // class net/minecraft/world/item/CreativeModeTab$Builder
+      26: astore_1
+      27: aload_1
+      28: ldc_w         #525                // String itemGroup.fenjue
+      31: invokestatic  #527                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      34: invokevirtual #533                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257941_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      37: invokedynamic #537,  0            // InvokeDynamic #37:get:()Ljava/util/function/Supplier;
+      42: invokevirtual #538                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257737_:(Ljava/util/function/Supplier;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      45: invokedynamic #542,  0            // InvokeDynamic #38:m_257865_:()Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;
+      50: invokevirtual #546                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257501_:(Lnet/minecraft/world/item/CreativeModeTab$DisplayItemsGenerator;)Lnet/minecraft/world/item/CreativeModeTab$Builder;
+      53: invokevirtual #550                // Method net/minecraft/world/item/CreativeModeTab$Builder.m_257652_:()Lnet/minecraft/world/item/CreativeModeTab;
+      56: areturn
+      57: astore_0
+      58: new           #72                 // class java/lang/IllegalStateException
+      61: dup
+      62: ldc_w         #554                // String [fenjue] 创造页签构建失败
+      65: aload_0
+      66: invokespecial #76                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      69: athrow
+    Exception table:
+       from    to  target type
+           0    56    57   Class java/lang/Throwable
+
+  private static void onEntityAttributes(net.minecraftforge.event.entity.EntityAttributeCreationEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #269                // Field MEDUSA_QUEEN:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #556                // class net/minecraft/world/entity/EntityType
+      10: invokestatic  #558                // Method com/xiaoxiang/cultivation/entity/npc/WanderingCultivatorEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      13: getstatic     #564                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22276_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      16: ldc2_w        #570                // double 600.0d
+      19: invokevirtual #572                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      22: getstatic     #578                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22281_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      25: ldc2_w        #581                // double 40.0d
+      28: invokevirtual #572                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      31: getstatic     #583                // Field net/minecraft/world/entity/ai/attributes/Attributes.f_22280_:Lnet/minecraft/world/entity/ai/attributes/Attribute;
+      34: ldc2_w        #586                // double 0.35d
+      37: invokevirtual #572                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22268_:(Lnet/minecraft/world/entity/ai/attributes/Attribute;D)Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      40: invokevirtual #588                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      43: invokevirtual #592                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      46: aload_0
+      47: getstatic     #281                // Field XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+      50: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      53: checkcast     #556                // class net/minecraft/world/entity/EntityType
+      56: invokestatic  #558                // Method com/xiaoxiang/cultivation/entity/npc/WanderingCultivatorEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      59: invokevirtual #588                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      62: invokevirtual #592                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      65: return
+
+  private static void commonSetup(net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent);
+    Code:
+       0: aload_0
+       1: invokedynamic #597,  0            // InvokeDynamic #39:run:()Ljava/lang/Runnable;
+       6: invokevirtual #601                // Method net/minecraftforge/fml/event/lifecycle/FMLCommonSetupEvent.enqueueWork:(Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+       9: pop
+      10: return
+
+  private static java.lang.Object $deserializeLambda$(java.lang.invoke.SerializedLambda);
+    Code:
+       0: aload_0
+       1: invokevirtual #607                // Method java/lang/invoke/SerializedLambda.getImplMethodName:()Ljava/lang/String;
+       4: astore_1
+       5: iconst_m1
+       6: istore_2
+       7: aload_1
+       8: invokevirtual #612                // Method java/lang/String.hashCode:()I
+      11: tableswitch   { // -1388181530 to -1388181527
+           -1388181530: 40
+           -1388181529: 55
+           -1388181528: 70
+           -1388181527: 85
+               default: 97
+          }
+      40: aload_1
+      41: ldc_w         #615                // String lambda$new$957420ab$1
+      44: invokevirtual #379                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      47: ifeq          97
+      50: iconst_0
+      51: istore_2
+      52: goto          97
+      55: aload_1
+      56: ldc_w         #617                // String lambda$new$957420ab$2
+      59: invokevirtual #379                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      62: ifeq          97
+      65: iconst_1
+      66: istore_2
+      67: goto          97
+      70: aload_1
+      71: ldc_w         #619                // String lambda$new$957420ab$3
+      74: invokevirtual #379                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      77: ifeq          97
+      80: iconst_2
+      81: istore_2
+      82: goto          97
+      85: aload_1
+      86: ldc_w         #621                // String lambda$new$957420ab$4
+      89: invokevirtual #379                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      92: ifeq          97
+      95: iconst_3
+      96: istore_2
+      97: iload_2
+      98: tableswitch   { // 0 to 3
+                     0: 128
+                     1: 216
+                     2: 304
+                     3: 392
+               default: 480
+          }
+     128: aload_0
+     129: invokevirtual #623                // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+     132: bipush        6
+     134: if_icmpne     480
+     137: aload_0
+     138: invokevirtual #626                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+     141: ldc_w         #629                // String net/minecraftforge/fml/DistExecutor$SafeRunnable
+     144: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     147: ifeq          480
+     150: aload_0
+     151: invokevirtual #632                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+     154: ldc_w         #635                // String run
+     157: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     160: ifeq          480
+     163: aload_0
+     164: invokevirtual #636                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+     167: ldc_w         #639                // String ()V
+     170: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     173: ifeq          480
+     176: aload_0
+     177: invokevirtual #640                // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     180: ldc_w         #643                // String com/fenjue/FenjueMod
+     183: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     186: ifeq          480
+     189: aload_0
+     190: invokevirtual #644                // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     193: ldc_w         #647                // String (Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     196: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     199: ifeq          480
+     202: aload_0
+     203: iconst_0
+     204: invokevirtual #648                // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     207: checkcast     #313                // class net/minecraftforge/eventbus/api/IEventBus
+     210: invokedynamic #652,  0            // InvokeDynamic #40:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+     215: areturn
+     216: aload_0
+     217: invokevirtual #623                // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+     220: bipush        6
+     222: if_icmpne     480
+     225: aload_0
+     226: invokevirtual #626                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+     229: ldc_w         #629                // String net/minecraftforge/fml/DistExecutor$SafeRunnable
+     232: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     235: ifeq          480
+     238: aload_0
+     239: invokevirtual #632                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+     242: ldc_w         #635                // String run
+     245: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     248: ifeq          480
+     251: aload_0
+     252: invokevirtual #636                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+     255: ldc_w         #639                // String ()V
+     258: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     261: ifeq          480
+     264: aload_0
+     265: invokevirtual #640                // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     268: ldc_w         #643                // String com/fenjue/FenjueMod
+     271: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     274: ifeq          480
+     277: aload_0
+     278: invokevirtual #644                // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     281: ldc_w         #647                // String (Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     284: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     287: ifeq          480
+     290: aload_0
+     291: iconst_0
+     292: invokevirtual #648                // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     295: checkcast     #313                // class net/minecraftforge/eventbus/api/IEventBus
+     298: invokedynamic #655,  0            // InvokeDynamic #41:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+     303: areturn
+     304: aload_0
+     305: invokevirtual #623                // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+     308: bipush        6
+     310: if_icmpne     480
+     313: aload_0
+     314: invokevirtual #626                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+     317: ldc_w         #629                // String net/minecraftforge/fml/DistExecutor$SafeRunnable
+     320: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     323: ifeq          480
+     326: aload_0
+     327: invokevirtual #632                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+     330: ldc_w         #635                // String run
+     333: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     336: ifeq          480
+     339: aload_0
+     340: invokevirtual #636                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+     343: ldc_w         #639                // String ()V
+     346: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     349: ifeq          480
+     352: aload_0
+     353: invokevirtual #640                // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     356: ldc_w         #643                // String com/fenjue/FenjueMod
+     359: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     362: ifeq          480
+     365: aload_0
+     366: invokevirtual #644                // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     369: ldc_w         #647                // String (Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     372: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     375: ifeq          480
+     378: aload_0
+     379: iconst_0
+     380: invokevirtual #648                // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     383: checkcast     #313                // class net/minecraftforge/eventbus/api/IEventBus
+     386: invokedynamic #656,  0            // InvokeDynamic #42:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+     391: areturn
+     392: aload_0
+     393: invokevirtual #623                // Method java/lang/invoke/SerializedLambda.getImplMethodKind:()I
+     396: bipush        6
+     398: if_icmpne     480
+     401: aload_0
+     402: invokevirtual #626                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceClass:()Ljava/lang/String;
+     405: ldc_w         #629                // String net/minecraftforge/fml/DistExecutor$SafeRunnable
+     408: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     411: ifeq          480
+     414: aload_0
+     415: invokevirtual #632                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodName:()Ljava/lang/String;
+     418: ldc_w         #635                // String run
+     421: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     424: ifeq          480
+     427: aload_0
+     428: invokevirtual #636                // Method java/lang/invoke/SerializedLambda.getFunctionalInterfaceMethodSignature:()Ljava/lang/String;
+     431: ldc_w         #639                // String ()V
+     434: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     437: ifeq          480
+     440: aload_0
+     441: invokevirtual #640                // Method java/lang/invoke/SerializedLambda.getImplClass:()Ljava/lang/String;
+     444: ldc_w         #643                // String com/fenjue/FenjueMod
+     447: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     450: ifeq          480
+     453: aload_0
+     454: invokevirtual #644                // Method java/lang/invoke/SerializedLambda.getImplMethodSignature:()Ljava/lang/String;
+     457: ldc_w         #647                // String (Lnet/minecraftforge/eventbus/api/IEventBus;)V
+     460: invokevirtual #631                // Method java/lang/Object.equals:(Ljava/lang/Object;)Z
+     463: ifeq          480
+     466: aload_0
+     467: iconst_0
+     468: invokevirtual #648                // Method java/lang/invoke/SerializedLambda.getCapturedArg:(I)Ljava/lang/Object;
+     471: checkcast     #313                // class net/minecraftforge/eventbus/api/IEventBus
+     474: invokedynamic #657,  0            // InvokeDynamic #43:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+     479: areturn
+     480: new           #658                // class java/lang/IllegalArgumentException
+     483: dup
+     484: ldc_w         #660                // String Invalid lambda deserialization
+     487: invokespecial #662                // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     490: athrow
+
+  private static void lambda$commonSetup$37();
+    Code:
+       0: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+       3: getstatic     #163                // Field TECHNIQUE_BOOK_FIRE_BOOK:Lnet/minecraftforge/registries/RegistryObject;
+       6: invokestatic  #664                // Method com/fenjue/TechniqueTablePatcher.hookTechniqueBook:(Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;Lnet/minecraftforge/registries/RegistryObject;)V
+       9: getstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+      12: ldc_w         #668                // String [fenjue] 焚诀功法书已并入原模组功法书表（战利品 / NPC 售卖；创造页签仅「焚诀」）
+      15: invokeinterface #670,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      20: goto          36
+      23: astore_0
+      24: getstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+      27: ldc_w         #672                // String [fenjue] 焚诀功法书未能并入原模组功法书表（战利品与 NPC 售卖里可能看不到，但合成书仍然可用）
+      30: aload_0
+      31: invokeinterface #55,  3           // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+      36: return
+    Exception table:
+       from    to  target type
+           0    20    23   Class java/lang/Throwable
+
+  private static void lambda$createTab$36(net.minecraft.world.item.CreativeModeTab$ItemDisplayParameters, net.minecraft.world.item.CreativeModeTab$Output);
+    Code:
+       0: aload_1
+       1: getstatic     #674                // Field com/fenjue/FenjueEssence.ITEM:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      10: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      15: aload_1
+      16: getstatic     #163                // Field TECHNIQUE_BOOK_FIRE_BOOK:Lnet/minecraftforge/registries/RegistryObject;
+      19: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      22: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      25: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      30: aload_1
+      31: getstatic     #170                // Field SPELL_BOOK_TIANDI_WEILU:Lnet/minecraftforge/registries/RegistryObject;
+      34: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      37: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      40: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      45: aload_1
+      46: getstatic     #182                // Field SPELL_BOOK_FENG_ZHI_JI_YUN_SHA:Lnet/minecraftforge/registries/RegistryObject;
+      49: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      52: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      55: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      60: aload_1
+      61: getstatic     #188                // Field SPELL_BOOK_BAJI_BENG:Lnet/minecraftforge/registries/RegistryObject;
+      64: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      67: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      70: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      75: aload_1
+      76: getstatic     #236                // Field BLOOD_SPIRIT_PILL_LOW:Lnet/minecraftforge/registries/RegistryObject;
+      79: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      82: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      85: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+      90: aload_1
+      91: getstatic     #242                // Field BLOOD_SPIRIT_PILL_MID:Lnet/minecraftforge/registries/RegistryObject;
+      94: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      97: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     100: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     105: aload_1
+     106: getstatic     #248                // Field BLOOD_SPIRIT_PILL_HIGH:Lnet/minecraftforge/registries/RegistryObject;
+     109: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     112: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     115: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     120: aload_1
+     121: getstatic     #254                // Field BLOOD_SPIRIT_PILL_SUPREME:Lnet/minecraftforge/registries/RegistryObject;
+     124: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     127: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     130: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     135: aload_1
+     136: getstatic     #260                // Field BLOOD_SPIRIT_PILL_IMMORTAL:Lnet/minecraftforge/registries/RegistryObject;
+     139: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     142: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     145: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     150: aload_1
+     151: getstatic     #206                // Field SHUZHENG_PILL_LOW:Lnet/minecraftforge/registries/RegistryObject;
+     154: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     157: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     160: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     165: aload_1
+     166: getstatic     #212                // Field SHUZHENG_PILL_MID:Lnet/minecraftforge/registries/RegistryObject;
+     169: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     172: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     175: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     180: aload_1
+     181: getstatic     #218                // Field SHUZHENG_PILL_HIGH:Lnet/minecraftforge/registries/RegistryObject;
+     184: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     187: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     190: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     195: aload_1
+     196: getstatic     #224                // Field SHUZHENG_PILL_SUPREME:Lnet/minecraftforge/registries/RegistryObject;
+     199: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     202: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     205: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     210: aload_1
+     211: getstatic     #230                // Field SHUZHENG_PILL_IMMORTAL:Lnet/minecraftforge/registries/RegistryObject;
+     214: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     217: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     220: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     225: aload_1
+     226: getstatic     #200                // Field WUXIN_PILL:Lnet/minecraftforge/registries/RegistryObject;
+     229: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     232: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     235: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     240: aload_1
+     241: getstatic     #194                // Field HUONU_MARK:Lnet/minecraftforge/registries/RegistryObject;
+     244: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     247: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     250: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     255: aload_1
+     256: getstatic     #275                // Field MEDUSA_QUEEN_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     259: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     262: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     265: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     270: aload_1
+     271: getstatic     #287                // Field XIAO_YAN_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     274: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     277: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     280: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     285: aload_1
+     286: getstatic     #329                // Field SOUL_HALL_CULTIVATOR_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     289: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     292: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     295: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     300: aload_1
+     301: getstatic     #305                // Field XUWU_BOSS_SPAWN_EGG:Lnet/minecraftforge/registries/RegistryObject;
+     304: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     307: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     310: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     315: getstatic     #1                  // Field FLAMES:Ljava/util/Map;
+     318: invokeinterface #685,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+     323: invokeinterface #689,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     328: astore_2
+     329: aload_2
+     330: invokeinterface #356,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     335: ifeq          371
+     338: aload_2
+     339: invokeinterface #361,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     344: checkcast     #13                 // class net/minecraftforge/registries/RegistryObject
+     347: astore_3
+     348: aload_3
+     349: invokevirtual #15                 // Method net/minecraftforge/registries/RegistryObject.isPresent:()Z
+     352: ifeq          368
+     355: aload_1
+     356: aload_3
+     357: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+     360: checkcast     #677                // class net/minecraft/world/level/ItemLike
+     363: invokeinterface #679,  2          // InterfaceMethod net/minecraft/world/item/CreativeModeTab$Output.m_246326_:(Lnet/minecraft/world/level/ItemLike;)V
+     368: goto          329
+     371: return
+
+  private static net.minecraft.world.item.ItemStack lambda$createTab$35();
+    Code:
+       0: new           #692                // class net/minecraft/world/item/ItemStack
+       3: dup
+       4: getstatic     #385                // Field FALLEN_HEART_FLAME:Lnet/minecraftforge/registries/RegistryObject;
+       7: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+      10: checkcast     #677                // class net/minecraft/world/level/ItemLike
+      13: invokespecial #694                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;)V
+      16: areturn
+
+  private static net.minecraftforge.fml.DistExecutor$SafeRunnable lambda$new$34(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #657,  0            // InvokeDynamic #43:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+       6: areturn
+
+  private static void lambda$new$957420ab$4(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #696,  0            // InvokeDynamic #44:accept:()Ljava/util/function/Consumer;
+       6: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+      11: return
+
+  private static net.minecraftforge.fml.DistExecutor$SafeRunnable lambda$new$33(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #656,  0            // InvokeDynamic #42:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+       6: areturn
+
+  private static void lambda$new$957420ab$3(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #697,  0            // InvokeDynamic #45:accept:()Ljava/util/function/Consumer;
+       6: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+      11: return
+
+  private static net.minecraftforge.fml.DistExecutor$SafeRunnable lambda$new$32(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #655,  0            // InvokeDynamic #41:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+       6: areturn
+
+  private static void lambda$new$957420ab$2(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #698,  0            // InvokeDynamic #46:accept:()Ljava/util/function/Consumer;
+       6: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+      11: return
+
+  private static net.minecraftforge.fml.DistExecutor$SafeRunnable lambda$new$31(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #652,  0            // InvokeDynamic #40:run:(Lnet/minecraftforge/eventbus/api/IEventBus;)Lnet/minecraftforge/fml/DistExecutor$SafeRunnable;
+       6: areturn
+
+  private static void lambda$new$957420ab$1(net.minecraftforge.eventbus.api.IEventBus);
+    Code:
+       0: aload_0
+       1: invokedynamic #699,  0            // InvokeDynamic #47:accept:()Ljava/util/function/Consumer;
+       6: invokeinterface #312,  2          // InterfaceMethod net/minecraftforge/eventbus/api/IEventBus.addListener:(Ljava/util/function/Consumer;)V
+      11: return
+
+  private static com.fenjue.FenjueFlameItem lambda$new$30(com.fenjue.FlameSpec);
+    Code:
+       0: new           #700                // class com/fenjue/FenjueFlameItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: aload_0
+      12: invokevirtual #705                // Method com/fenjue/FlameSpec.stacksTo:()I
+      15: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      18: aload_0
+      19: invokevirtual #712                // Method com/fenjue/FlameSpec.rarity:()Lnet/minecraft/world/item/Rarity;
+      22: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      25: aload_0
+      26: invokevirtual #720                // Method com/fenjue/FlameSpec.refineChance:()D
+      29: aload_0
+      30: invokevirtual #724                // Method com/fenjue/FlameSpec.channelTicks:()I
+      33: aload_0
+      34: invokevirtual #727                // Method com/fenjue/FlameSpec.requiresCushion:()Z
+      37: aload_0
+      38: invokevirtual #730                // Method com/fenjue/FlameSpec.ranking:()I
+      41: aload_0
+      42: invokevirtual #733                // Method com/fenjue/FlameSpec.descKey:()Ljava/lang/String;
+      45: invokespecial #736                // Method com/fenjue/FenjueFlameItem."<init>":(Lnet/minecraft/world/item/Item$Properties;DIZILjava/lang/String;)V
+      48: areturn
+
+  private static net.minecraft.world.inventory.MenuType lambda$new$29();
+    Code:
+       0: invokedynamic #739,  0            // InvokeDynamic #48:create:()Lnet/minecraftforge/network/IContainerFactory;
+       5: invokestatic  #743                // InterfaceMethod net/minecraftforge/common/extensions/IForgeMenuType.create:(Lnet/minecraftforge/network/IContainerFactory;)Lnet/minecraft/world/inventory/MenuType;
+       8: areturn
+
+  private static com.fenjue.tiandi.TiandiAlchemyMenu lambda$new$28(int, net.minecraft.world.entity.player.Inventory, net.minecraft.network.FriendlyByteBuf);
+    Code:
+       0: new           #748                // class com/fenjue/tiandi/TiandiAlchemyMenu
+       3: dup
+       4: iload_0
+       5: aload_1
+       6: invokespecial #750                // Method com/fenjue/tiandi/TiandiAlchemyMenu."<init>":(ILnet/minecraft/world/entity/player/Inventory;)V
+       9: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$27();
+    Code:
+       0: new           #753                // class net/minecraftforge/common/ForgeSpawnEggItem
+       3: dup
+       4: getstatic     #293                // Field SOUL_HALL_CULTIVATOR:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #755                // int 2573350
+      10: ldc_w         #756                // int 11036190
+      13: new           #702                // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: invokespecial #757                // Method net/minecraftforge/common/ForgeSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static void lambda$new$26(net.minecraftforge.event.entity.EntityAttributeCreationEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #293                // Field SOUL_HALL_CULTIVATOR:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #556                // class net/minecraft/world/entity/EntityType
+      10: invokestatic  #558                // Method com/xiaoxiang/cultivation/entity/npc/WanderingCultivatorEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      13: invokevirtual #588                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      16: invokevirtual #592                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      19: return
+
+  private static void lambda$new$25(net.minecraftforge.event.entity.EntityAttributeCreationEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #321                // Field FEN_TOWER_CULTIVATOR:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #556                // class net/minecraft/world/entity/EntityType
+      10: invokestatic  #558                // Method com/xiaoxiang/cultivation/entity/npc/WanderingCultivatorEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      13: invokevirtual #588                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      16: invokevirtual #592                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      19: return
+
+  private static net.minecraft.world.entity.EntityType lambda$new$24();
+    Code:
+       0: invokedynamic #760,  0            // InvokeDynamic #49:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #764                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #770                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: ldc_w         #776                // float 0.7f
+      14: ldc_w         #777                // float 2.4f
+      17: invokevirtual #778                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      20: bipush        12
+      22: invokevirtual #782                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      25: ldc_w         #318                // String fen_tower_cultivator
+      28: invokevirtual #786                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      31: areturn
+
+  private static void lambda$new$23(net.minecraftforge.event.entity.EntityAttributeCreationEvent);
+    Code:
+       0: aload_0
+       1: getstatic     #299                // Field XUWU_BOSS:Lnet/minecraftforge/registries/RegistryObject;
+       4: invokevirtual #19                 // Method net/minecraftforge/registries/RegistryObject.get:()Ljava/lang/Object;
+       7: checkcast     #556                // class net/minecraft/world/entity/EntityType
+      10: invokestatic  #558                // Method com/xiaoxiang/cultivation/entity/npc/WanderingCultivatorEntity.createAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;
+      13: invokevirtual #588                // Method net/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder.m_22265_:()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;
+      16: invokevirtual #592                // Method net/minecraftforge/event/entity/EntityAttributeCreationEvent.put:(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier;)V
+      19: return
+
+  private static net.minecraft.world.item.Item lambda$new$22();
+    Code:
+       0: new           #753                // class net/minecraftforge/common/ForgeSpawnEggItem
+       3: dup
+       4: getstatic     #299                // Field XUWU_BOSS:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #790                // int 3355443
+      10: ldc_w         #791                // int 10428639
+      13: new           #702                // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: invokespecial #757                // Method net/minecraftforge/common/ForgeSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static net.minecraft.world.entity.EntityType lambda$new$21();
+    Code:
+       0: invokedynamic #792,  0            // InvokeDynamic #50:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #764                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #770                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: ldc_w         #793                // float 0.8f
+      14: ldc_w         #794                // float 2.6f
+      17: invokevirtual #778                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      20: bipush        16
+      22: invokevirtual #782                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      25: ldc_w         #296                // String xuwu_boss
+      28: invokevirtual #786                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      31: areturn
+
+  private static net.minecraft.world.entity.EntityType lambda$new$20();
+    Code:
+       0: invokedynamic #795,  0            // InvokeDynamic #51:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #764                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #770                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: bipush        12
+      13: invokevirtual #782                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      16: ldc_w         #290                // String hundian_cultivator
+      19: invokevirtual #786                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      22: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$19();
+    Code:
+       0: new           #753                // class net/minecraftforge/common/ForgeSpawnEggItem
+       3: dup
+       4: getstatic     #281                // Field XIAO_YAN:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #796                // int 6697728
+      10: ldc_w         #797                // int 15790320
+      13: new           #702                // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: invokespecial #757                // Method net/minecraftforge/common/ForgeSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static net.minecraft.world.entity.EntityType lambda$new$18();
+    Code:
+       0: invokedynamic #798,  0            // InvokeDynamic #52:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #764                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #770                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: ldc_w         #776                // float 0.7f
+      14: ldc_w         #777                // float 2.4f
+      17: invokevirtual #778                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      20: bipush        12
+      22: invokevirtual #782                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      25: ldc_w         #278                // String xiaoyan_sannianzhiyue
+      28: invokevirtual #786                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$17();
+    Code:
+       0: new           #753                // class net/minecraftforge/common/ForgeSpawnEggItem
+       3: dup
+       4: getstatic     #269                // Field MEDUSA_QUEEN:Lnet/minecraftforge/registries/RegistryObject;
+       7: ldc_w         #799                // int 7159852
+      10: ldc_w         #800                // int 15122778
+      13: new           #702                // class net/minecraft/world/item/Item$Properties
+      16: dup
+      17: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      20: invokespecial #757                // Method net/minecraftforge/common/ForgeSpawnEggItem."<init>":(Ljava/util/function/Supplier;IILnet/minecraft/world/item/Item$Properties;)V
+      23: areturn
+
+  private static net.minecraft.world.entity.EntityType lambda$new$16();
+    Code:
+       0: invokedynamic #801,  0            // InvokeDynamic #53:m_20721_:()Lnet/minecraft/world/entity/EntityType$EntityFactory;
+       5: getstatic     #764                // Field net/minecraft/world/entity/MobCategory.MONSTER:Lnet/minecraft/world/entity/MobCategory;
+       8: invokestatic  #770                // Method net/minecraft/world/entity/EntityType$Builder.m_20704_:(Lnet/minecraft/world/entity/EntityType$EntityFactory;Lnet/minecraft/world/entity/MobCategory;)Lnet/minecraft/world/entity/EntityType$Builder;
+      11: ldc_w         #776                // float 0.7f
+      14: ldc_w         #777                // float 2.4f
+      17: invokevirtual #778                // Method net/minecraft/world/entity/EntityType$Builder.m_20699_:(FF)Lnet/minecraft/world/entity/EntityType$Builder;
+      20: bipush        12
+      22: invokevirtual #782                // Method net/minecraft/world/entity/EntityType$Builder.m_20702_:(I)Lnet/minecraft/world/entity/EntityType$Builder;
+      25: ldc_w         #266                // String meidusa_jiama
+      28: invokevirtual #786                // Method net/minecraft/world/entity/EntityType$Builder.m_20712_:(Ljava/lang/String;)Lnet/minecraft/world/entity/EntityType;
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$15();
+    Code:
+       0: new           #802                // class com/fenjue/BloodSpiritPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #810                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.IMMORTAL:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: sipush        10000
+      28: invokespecial #816                // Method com/fenjue/BloodSpiritPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$14();
+    Code:
+       0: new           #802                // class com/fenjue/BloodSpiritPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #819                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.SUPREME:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: sipush        1000
+      28: invokespecial #816                // Method com/fenjue/BloodSpiritPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$13();
+    Code:
+       0: new           #802                // class com/fenjue/BloodSpiritPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #822                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #825                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.HIGH:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: bipush        100
+      27: invokespecial #816                // Method com/fenjue/BloodSpiritPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$12();
+    Code:
+       0: new           #802                // class com/fenjue/BloodSpiritPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #828                // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #831                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.MID:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: bipush        10
+      27: invokespecial #816                // Method com/fenjue/BloodSpiritPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$11();
+    Code:
+       0: new           #802                // class com/fenjue/BloodSpiritPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #834                // Field net/minecraft/world/item/Rarity.COMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #837                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.LOW:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: iconst_1
+      26: invokespecial #816                // Method com/fenjue/BloodSpiritPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      29: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$10();
+    Code:
+       0: new           #840                // class com/fenjue/RighteousPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #810                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.IMMORTAL:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: sipush        10000
+      28: invokespecial #842                // Method com/fenjue/RighteousPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$9();
+    Code:
+       0: new           #840                // class com/fenjue/RighteousPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #819                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.SUPREME:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: sipush        1000
+      28: invokespecial #842                // Method com/fenjue/RighteousPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      31: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$8();
+    Code:
+       0: new           #840                // class com/fenjue/RighteousPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #822                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #825                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.HIGH:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: bipush        100
+      27: invokespecial #842                // Method com/fenjue/RighteousPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$7();
+    Code:
+       0: new           #840                // class com/fenjue/RighteousPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #828                // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #831                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.MID:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: bipush        10
+      27: invokespecial #842                // Method com/fenjue/RighteousPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      30: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$6();
+    Code:
+       0: new           #840                // class com/fenjue/RighteousPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #834                // Field net/minecraft/world/item/Rarity.COMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #837                // Field com/xiaoxiang/cultivation/cultivation/alchemy/PillTier.LOW:Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;
+      25: iconst_1
+      26: invokespecial #842                // Method com/fenjue/RighteousPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/alchemy/PillTier;I)V
+      29: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$5();
+    Code:
+       0: new           #843                // class com/fenjue/WuxinPillItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: invokespecial #845                // Method com/fenjue/WuxinPillItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      25: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$4();
+    Code:
+       0: new           #848                // class com/fenjue/HuonuMarkItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #822                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: invokespecial #850                // Method com/fenjue/HuonuMarkItem."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+      25: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$3();
+    Code:
+       0: new           #851                // class com/xiaoxiang/cultivation/item/SpellBookItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #828                // Field net/minecraft/world/item/Rarity.UNCOMMON:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #122                // Field BAJI_BENG:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      24: invokespecial #853                // Method com/xiaoxiang/cultivation/item/SpellBookItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$2();
+    Code:
+       0: new           #851                // class com/xiaoxiang/cultivation/item/SpellBookItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: iconst_1
+      12: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      15: getstatic     #822                // Field net/minecraft/world/item/Rarity.RARE:Lnet/minecraft/world/item/Rarity;
+      18: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      21: getstatic     #114                // Field FENG_ZHI_JI_YUN_SHA:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      24: invokespecial #853                // Method com/xiaoxiang/cultivation/item/SpellBookItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+      27: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$1();
+    Code:
+       0: new           #856                // class com/fenjue/tiandi/TiandiWeiluBookItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #804                // Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #94                 // Field com/fenjue/spell/SpellInjector.TIANDI_WEILU:Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;
+      25: invokespecial #858                // Method com/fenjue/tiandi/TiandiWeiluBookItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/spell/Spell;)V
+      28: areturn
+
+  private static net.minecraft.world.item.Item lambda$new$0();
+    Code:
+       0: new           #859                // class com/xiaoxiang/cultivation/item/TechniqueBookItem
+       3: dup
+       4: new           #702                // class net/minecraft/world/item/Item$Properties
+       7: dup
+       8: invokespecial #704                // Method net/minecraft/world/item/Item$Properties."<init>":()V
+      11: bipush        16
+      13: invokevirtual #708                // Method net/minecraft/world/item/Item$Properties.m_41487_:(I)Lnet/minecraft/world/item/Item$Properties;
+      16: getstatic     #834                // Field net/minecraft/world/item/Rarity.COMMON:Lnet/minecraft/world/item/Rarity;
+      19: invokevirtual #716                // Method net/minecraft/world/item/Item$Properties.m_41497_:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;
+      22: getstatic     #83                 // Field FIRE_BOOK:Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;
+      25: invokespecial #861                // Method com/xiaoxiang/cultivation/item/TechniqueBookItem."<init>":(Lnet/minecraft/world/item/Item$Properties;Lcom/xiaoxiang/cultivation/cultivation/technique/Technique;)V
+      28: areturn
+
+  static {};
+    Code:
+       0: invokestatic  #864                // Method com/mojang/logging/LogUtils.getLogger:()Lorg/slf4j/Logger;
+       3: putstatic     #49                 // Field LOGGER:Lorg/slf4j/Logger;
+       6: getstatic     #870                // Field net/minecraftforge/registries/ForgeRegistries.ITEMS:Lnet/minecraftforge/registries/IForgeRegistry;
+       9: ldc_w         #434                // String doupo
+      12: invokestatic  #875                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+      15: putstatic     #149                // Field ITEMS:Lnet/minecraftforge/registries/DeferredRegister;
+      18: getstatic     #878                // Field net/minecraftforge/registries/ForgeRegistries.MOB_EFFECTS:Lnet/minecraftforge/registries/IForgeRegistry;
+      21: ldc_w         #434                // String doupo
+      24: invokestatic  #875                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+      27: putstatic     #398                // Field EFFECTS:Lnet/minecraftforge/registries/DeferredRegister;
+      30: getstatic     #881                // Field net/minecraftforge/registries/ForgeRegistries.MENU_TYPES:Lnet/minecraftforge/registries/IForgeRegistry;
+      33: ldc_w         #434                // String doupo
+      36: invokestatic  #875                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+      39: putstatic     #332                // Field MENUS:Lnet/minecraftforge/registries/DeferredRegister;
+      42: getstatic     #884                // Field net/minecraftforge/registries/ForgeRegistries.ENTITY_TYPES:Lnet/minecraftforge/registries/IForgeRegistry;
+      45: ldc_w         #434                // String doupo
+      48: invokestatic  #875                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+      51: putstatic     #263                // Field ENTITIES:Lnet/minecraftforge/registries/DeferredRegister;
+      54: getstatic     #887                // Field net/minecraft/core/registries/Registries.f_279569_:Lnet/minecraft/resources/ResourceKey;
+      57: ldc_w         #434                // String doupo
+      60: invokestatic  #893                // Method net/minecraftforge/registries/DeferredRegister.create:(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+      63: putstatic     #431                // Field CREATIVE_TABS:Lnet/minecraftforge/registries/DeferredRegister;
+      66: new           #896                // class java/util/LinkedHashMap
+      69: dup
+      70: invokespecial #898                // Method java/util/LinkedHashMap."<init>":()V
+      73: putstatic     #1                  // Field FLAMES:Ljava/util/Map;
+      76: return
+}

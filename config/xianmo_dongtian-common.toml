@@ -1,0 +1,20 @@
+
+[qi]
+	#Qi produced per game hour at tier 0.
+	#Range: 1 ~ 10000
+	qiPerHourBase = 30
+	#Extra qi per hour for each tier above 0.
+	#Range: 0 ~ 10000
+	qiPerHourPerTier = 30
+	#Base qi consumed per game hour.
+	#Range: 0 ~ 10000
+	qiDrainBase = 10
+	#Extra qi consumed per hour while the ward is running.
+	#Range: 0 ~ 10000
+	qiDrainWard = 20
+
+[ward]
+	#Tier required to run the mountain ward.
+	#Range: 0 ~ 9
+	wardUnlockTier = 3
+

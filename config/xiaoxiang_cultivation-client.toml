@@ -1,0 +1,22 @@
+
+[hud]
+	#Where the compact cultivation HUD is anchored on the client screen.
+	#TOP_LEFT keeps the original layout. TOP_RIGHT moves the same HUD to the upper-right corner.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT
+	hudPosition = "TOP_LEFT"
+
+[controls]
+	#Internal one-time key-layout migration marker. Do not edit manually.
+	#Range: 0 ~ 1
+	keyLayoutSchema = 1
+
+[effects]
+	#Blood Shadow Dash speed feel: subtle FOV stretch plus an edge-only radial motion blur while dashing.
+	#Also scales with the vanilla accessibility option 'Distortion Effects'. Set false to disable entirely.
+	bloodShadowDashSpeedFx = true
+
+[performance]
+	#Roofed lit campfires inside a city, farther than 48 blocks from the camera, emit smoke on one tick in eight.
+	#Open-sky, nearby and non-city campfires keep vanilla smoke. Set false for vanilla smoke everywhere.
+	citySmokeLod = true
+

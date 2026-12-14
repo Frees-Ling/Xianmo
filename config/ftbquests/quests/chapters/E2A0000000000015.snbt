@@ -1,0 +1,2700 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000015"
+	group: "4AEE09ADE17DA4C7"
+	icon: {
+		Count: 1
+		id: "primordial_xiaoxiang_bridge:peach_main_sword_chaos"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "6F301A443AB3F0C3"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】星穹征途"
+				"【推荐】化神＋"
+				"【产出】飞剑、剑匣"
+				"【提示】本章共 25 关，入口关「桃花剑神」；分支与收集关可后补，不阻断下一章。"
+				"选择「桃花剑神」身份。人族剑修，凭锻造与寻宝收集主剑、十二飞剑和小剑匣。"
+				"若已获得先天桃华剑体，也可走同一套桃花传承。"
+			]
+			icon: "minecraft:cherry_sapling"
+			id: "734A165DC19E658B"
+			rewards: [
+				{
+					count: 8
+					id: "00B22EA7D1F7EA7F"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F03278A80BA27B8"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "1B0B07A784CA3B49"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "选择专属命途"
+			tasks: [{
+				id: "31CA9CA324ACE51B"
+				stage: "taohua_identity_swordgod"
+				type: "gamestage"
+			}]
+			title: "桃花剑神"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"获得先天桃华剑体：生命+15%，剑术伤害+35%，木系伤害+20%，灵气上限+25%。"
+				"附带剑心通明、落英护体、春息归元与十二剑鸣。"
+			]
+			icon: "minecraft:apple"
+			id: "6226D8FEC3C766B3"
+			rewards: [
+				{
+					count: 8
+					id: "31191F2E2E4293DF"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4314D1501F9208B1"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "1C6689AE3F3B404E"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑骨藏春"
+			tasks: [{
+				id: "252909DF79A2B628"
+				stage: "taohua_body_sword"
+				type: "gamestage"
+			}]
+			title: "先天桃华剑体"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"获得并学习《桃华剑神经》。桃花剑神专属木属性成长剑道功法。"
+				"装备后击杀积累剑意，七阶升品，逐步领悟主剑、剑匣、桃花枝与三门遁术。"
+			]
+			icon: "xiaoxiang_cultivation:technique_book_primordial_peach_canon"
+			id: "10FB31C605264B19"
+			rewards: [
+				{
+					count: 12
+					id: "62139EF3188DB4B0"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "60F018ECBFA481CD"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6C7220C82B9F958E"
+					item: "xiaoxiang_cultivation:frost_wolf_fang"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "七阶成长功法"
+			tasks: [{
+				id: "0342A502A0CBD185"
+				item: "xiaoxiang_cultivation:technique_book_primordial_peach_canon"
+				type: "item"
+			}]
+			title: "桃华剑神经"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"锻造并持有下品·桃华主剑。剑气与桃华斩击随属性成长。"
+				"配方：铁剑+樱花木板+樱花树苗+紫水晶碎片。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_main_sword_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "26D21C9E147EF802"
+			rewards: [
+				{
+					count: 8
+					id: "71877CDF0D0DC1E7"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C31B60E8BE488E5"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "持有主剑"
+			tasks: [{
+				id: "7ED7E62E2D5B124F"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_main_sword_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "桃华主剑"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"锻造并持有下品·藏春剑匣。背匣收纳一柄桃华主剑，提供护身与主剑神通。"
+				"小剑匣左Alt，大剑匣右Alt，可在按键设置中修改。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_back_case_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2636461571C59D45"
+			rewards: [
+				{
+					count: 8
+					id: "239853F68A30ABE8"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7D464672FFFA59B1"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "持有背匣"
+			tasks: [{
+				id: "6404241E0FAA73A1"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_back_case_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "藏春剑匣"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"锻造并持有下品·十二桃华剑匣。十二个剑位分别收纳对应飞剑，品阶增强剑阵。"
+				"先打开御剑轮盘整理剑位，再确认出匣。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_case_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5A5FDD097F6919DD"
+			rewards: [
+				{
+					count: 6
+					id: "563BDDFAE89A21D5"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "42F09AA05FF3016E"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					id: "4F8DFB9D01FA0AD5"
+					item: "xiaoxiang_cultivation:abyss_pearl"
+					type: "item"
+				}
+				{
+					id: "20C288F771848DCE"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "开启十二剑位"
+			tasks: [{
+				id: "4DEF6321898E2384"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_case_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "十二桃华剑匣"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"26D21C9E147EF802"
+				"2636461571C59D45"
+			]
+			description: [
+				"装入主剑后出匣：单击左键锁敌，长按左键自由驭剑，长按右键护主。"
+				"Esc退回悬剑；受控、出窍或状态异常时暂时不能御剑。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1BAA6471D24D5E02"
+			rewards: [
+				{
+					count: 12
+					id: "1BC10BC51BB1F0FD"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "63D5ABBBCCB01A02"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08C212C04D168324"
+					item: "xiaoxiang_cultivation:frost_wolf_fang"
+					type: "item"
+				}
+				{
+					id: "176086579352C907"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "初试御剑"
+			tasks: [{
+				id: "31890874C838781E"
+				stage: "taohua_out"
+				type: "gamestage"
+			}]
+			title: "一念驭剑"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将十二柄下品飞剑全部收入背包：青梅、竹马、朝露、春水、蛾眉、朱雀、黄桐、蚍蜉、金缕、桃花、太阿、玄甲。"
+				"飞剑来源包括锻造、寻宝和炼器升品。全部装入十二剑匣后，每一柄已装飞剑还会提供1%桃华术法伤害。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_case_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "614223A9E765A1C9"
+			rewards: [
+				{
+					count: 8
+					id: "656771F6C944936F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2264304F98D99CDB"
+					item: "xiaoxiang_cultivation:jiedan_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D0D74582811386B"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "32E09D1B1ED314EC"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "集齐十二剑令"
+			tasks: [
+				{
+					id: "191B9CB990F80AD9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00FE8D6756A6AD06"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3FF2BD34F5C7315E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D016CDB0F8F7875"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F53FE31D8AB9321"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39AE54C1E9F4BC55"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A39BEEAB0964CD3"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "225540102419D68B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37C4E68C8FBE9DCC"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1F41FEB05B45CF04"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4D6D94BAF608F65A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "500E486835E70F17"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "十二飞剑"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"装备《桃华剑神经》后击杀积累剑意。先击杀10只魔物，完成一阶段剑意淬炼。"
+				"功法升阶后，会逐步解锁更高阶御剑术。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2F328E287F0746B0"
+			rewards: [
+				{
+					count: 8
+					id: "19D94E7535E50DC6"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "33C8D766427538BF"
+					item: "xiaoxiang_cultivation:jiedan_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C30936DC00A18E8"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "3883C2B5A0DB1109"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "以杀养剑"
+			tasks: [{
+				entity: "xiaoxiang_cultivation:mowu"
+				id: "35B2F34B8B84D607"
+				type: "kill"
+				value: 10L
+			}]
+			title: "剑意淬锋"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			description: ["将桃华主剑炼器升品至中品。升阶需要对应境界、炼器等级与专属传承条件。"]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_main_sword_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "774A9D0C3A20D386"
+			rewards: [
+				{
+					count: 12
+					id: "543B202B33678745"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "776194967FE687A9"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "645EB178E370D1BB"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "1EC7C9EA8EE6AC0E"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "主剑升品"
+			tasks: [{
+				id: "1405B0B05E0CC7F6"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_main_sword_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·桃华主剑"
+			x: 27.0d
+			y: 3.0d
+		}
+		{
+			description: ["将十二桃华剑匣炼器升品至中品，提高十二剑阵威能。"]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_case_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1AD934E0D297F98C"
+			rewards: [
+				{
+					count: 12
+					id: "43F357A89B445B15"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67D0DC6036342827"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F86654D9280E06F"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "3DD93DB516FFF39E"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑匣升品"
+			tasks: [{
+				id: "15893DA4311CA2CB"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_case_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·十二剑匣"
+			x: 30.0d
+			y: 3.0d
+		}
+		{
+			description: ["将藏春剑匣炼器升品至中品，强化护身与主剑神通。"]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_back_case_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0E6EE4FC9340331A"
+			rewards: [
+				{
+					count: 12
+					id: "126CD101BA2E80F4"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0FD1D4AC8FB1FEC6"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4E926EF54A868EF9"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "3B51A836111CFEA5"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "背匣升品"
+			tasks: [{
+				id: "0C3304CADA8739D7"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_back_case_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·藏春剑匣"
+			x: 33.0d
+			y: 3.0d
+		}
+		{
+			description: ["将桃花枝炼器升品至中品。桃花枝可催生桃林、牵制敌人并回春。"]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_branch_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "17AB349BF2759EA2"
+			rewards: [
+				{
+					count: 12
+					id: "5D96B26C101F2DC3"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3342A931A7B3B4A9"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3050F7642700EA53"
+					item: "xiaoxiang_cultivation:jiao_pearl"
+					type: "item"
+				}
+				{
+					id: "4D32084231DE57AB"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "桃枝升品"
+			tasks: [{
+				id: "3B50D8B01D57FD2D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_branch_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·桃花枝"
+			x: 36.0d
+			y: 3.0d
+		}
+		{
+			description: ["将十二桃华剑匣炼器升品至混沌。桃花剑器品阶最高为混沌，主剑、大小剑匣与飞剑皆需逐一温养。"]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_case_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4F7510E72585E552"
+			rewards: [
+				{
+					count: 6
+					id: "0D75F222167A4814"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "16AD4129952BBE8A"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					id: "573C5EFB77F32FB6"
+					item: "xiaoxiang_cultivation:abyss_pearl"
+					type: "item"
+				}
+				{
+					id: "443B8B77CBAA3B6B"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑阵近圆满"
+			tasks: [{
+				id: "490C94F7AE338CE5"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:peach_case_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·十二剑匣"
+			x: 39.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"取得并学习《十里桃林》。大范围桃林持续牵制敌人并造成属性缩放的小额伤害。"
+				"法术书可由桃花传承逐步解锁。"
+			]
+			icon: "xiaoxiang_cultivation:spell_book_primordial_peach_peach_forest"
+			id: "0D080CFB936B901D"
+			rewards: [
+				{
+					count: 6
+					id: "6DC68F70690C7336"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2F964B932A12438E"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					id: "0141AEC19AE0C3CA"
+					item: "xiaoxiang_cultivation:abyss_pearl"
+					type: "item"
+				}
+				{
+					id: "00FABD00081DA21D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "持大范围传承法术"
+			tasks: [{
+				id: "152A099210D2061A"
+				item: "xiaoxiang_cultivation:spell_book_primordial_peach_peach_forest"
+				type: "item"
+			}]
+			title: "十里桃林"
+			x: 42.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"取得并学习《桃华天倾》。花瓣聚成巨剑，碎瓣环绕，预警后贯落爆发。"
+				"这是桃华剑神经的高阶杀伤神通。"
+			]
+			icon: "xiaoxiang_cultivation:spell_book_primordial_peach_heaven_sword"
+			id: "4BFD5FC27445C4D5"
+			rewards: [
+				{
+					count: 6
+					id: "3AE41F3A7DEFD0ED"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "43FD51C2AABBE4FB"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					id: "725600EE3841A8DC"
+					item: "xiaoxiang_cultivation:abyss_pearl"
+					type: "item"
+				}
+				{
+					id: "1B7805ADBBF7146D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "持主剑大神通"
+			tasks: [{
+				id: "25D4D534156B5B8C"
+				item: "xiaoxiang_cultivation:spell_book_primordial_peach_heaven_sword"
+				type: "item"
+			}]
+			title: "桃华天倾"
+			x: 45.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BFD5FC27445C4D5"]
+			description: [
+				"将《桃华剑神经》修至第七阶。装备功法击杀生灵积累剑意，七阶后桃花传承完全展开。"
+				"完成后可继续收集更高品阶的十三柄桃花剑器。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "0CFE47EC261120F5"
+			rewards: [
+				{
+					count: 12
+					id: "666F8906E321E34E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "49F2555583F3FC6A"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					id: "160F8568505C0746"
+					item: "xiaoxiang_cultivation:phoenix_flame_crystal"
+					type: "item"
+				}
+				{
+					id: "12ABB94ACA3C19E6"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "4815B23C77F01A62"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "桃花剑道圆满"
+			tasks: [{
+				id: "094DAE41B6EF0E66"
+				stage: "taohua_stage7_m100000"
+				type: "gamestage"
+			}]
+			title: "桃华剑神经·七阶"
+			x: 48.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"下品可由工作台直接锻造：铁锭 + 铜锭 + 铁剑 + 绿宝石。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4CB0CA6A5492CCAC"
+			rewards: [
+				{
+					count: 16
+					id: "49FD5464C47E30AF"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "37761E968D3FE030"
+					item: "xiaoxiang_cultivation:xuan_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0191AF520EFD7F25"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "下品全收"
+			tasks: [
+				{
+					id: "7B21EF2ECB49A2B1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6027AC66895C63DD"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D0BB66EF9251A53"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "377C36C09C37D74B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7357AC78D56F0097"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "054B9495D84C3E79"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2E835772762DA836"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1214500E4DBF7E80"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CAA663B7191AA35"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E1EB892DCA2659D"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "08D647CC13DFDBC0"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53DA9871AA185C19"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2EA92ABDAA7C98AA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48728096B977A685"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23B71210951E8841"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "230F726E82E7C0D3"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "下品·十二飞剑与四器"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"中品需一品炼器师，用前一阶同件在炼器炉升阶。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B0F66E84D66137B"
+			rewards: [
+				{
+					count: 12
+					id: "49158BD4459832C0"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4667B3D4AEF8DDAC"
+					item: "xiaoxiang_cultivation:xuan_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38DB5D65DC83501B"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "中品全收"
+			tasks: [
+				{
+					id: "39CC8FCF3B50EC81"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FB1A0A57A682074"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72AF1BB558E94B33"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50EAF92A2ABF4715"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00CB989363332D07"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50A737FEE06964FC"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E5F6DB1CD783274"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59717ABC22128A5A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50619E6F88F9A423"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "34F40D483630871B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "368321C3CB9D64BA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "169008724392873A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E36E3CADCDAFA57"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "70A1FB41D7A518DA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "778A3FBDDA7FE19D"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2603E89267F85573"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "中品·十二飞剑与四器"
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"上品需三品炼器师。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "68F53E07FC366481"
+			rewards: [
+				{
+					count: 16
+					id: "6E27C66039571111"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "28FF11E97F0C08C9"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7B28B0DBC8FEDCBB"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "上品全收"
+			tasks: [
+				{
+					id: "4755A18FE8EBE170"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "15F20FD7060931A9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18E6E58AE9698F1B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D42242677FCBFF9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1EE59D4213CC14A6"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D599F98671D5D8D"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "28676EAE5CDD0769"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F92EE9C936774AF"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F042814104A00EC"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4151172BCB9A6BA1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12D858EB45921C42"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3E871966964F6876"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4157FC2D146989A4"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "119844309AA9F6E5"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "17B35FC18EFF0F37"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "771DDDB17B19660E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_high"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "上品·十二飞剑与四器"
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"极品需五品炼器师。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "76D0D3FC6DA6C9B7"
+			rewards: [
+				{
+					count: 8
+					id: "7B319D00B61E5D44"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "7E91F8AF4C6898C8"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5242D5589B607A4A"
+					item: "xiaoxiang_cultivation:demon_core_tier_3"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "极品全收"
+			tasks: [
+				{
+					id: "570EDFC4035D4DF7"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55BD261A3BCCF865"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "20B42E017B9B06BD"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37A7489343FF8B65"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73E768FFDCA0D699"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B121E9E27D011F7"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E0227549E1F5F7E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "282F7670949337A1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C5C71B4402A1DE4"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EDCFCDFCB86E048"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7D264A39E0CA3F1B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "43689CAB6915EAB9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A87099C72B5E114"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3EFE24621A5A5904"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "274B8AD302B8DB25"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E0A996018F33B1B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_supreme"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "极品·十二飞剑与四器"
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"仙品需七品炼器师。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73FCD3D68E1280FE"
+			rewards: [
+				{
+					count: 12
+					id: "62A05BE86D0002DE"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "17EF995D289F2AAD"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "13663080E10D513A"
+					item: "xiaoxiang_cultivation:demon_core_tier_4"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "仙品全收"
+			tasks: [
+				{
+					id: "6857BB16511F98A9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C9AEC8446A1F857"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3A1AF80483EDEDFC"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3AA1AFEEC1E57E8A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "650E31F2DECDAB5B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1FDB9409803AE613"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42003B4E637EFA6A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F5BCC9EAB013098"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0EF6AC255025D8EA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "74AFC4415820996E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F62F4937FFADEDB"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "49FD0A6048B0B101"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0ED4373DEADFF333"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A2CF0EDDA4DBC67"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E246B63BC75861E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2ED4D8400F3E0739"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_immortal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "仙品·十二飞剑与四器"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"神品需八品炼器师。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0DFAE4D9D9B5B432"
+			rewards: [
+				{
+					count: 4
+					id: "646E22518FE56024"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "2D34963BE96D02ED"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2E13321BA0A992D6"
+					item: "xiaoxiang_cultivation:demon_core_tier_5"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "神品全收"
+			tasks: [
+				{
+					id: "491FD37C9C9A5677"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "235A17DF07129803"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7FBE62DB23661923"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19933BE7C2A770C8"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "595CC2B18AE7897E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6182952357802FF1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00BFFF38E33EC77E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "199A24273CD5206D"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "74D5A0C712497B4C"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0DEEADFC4CCEC3C8"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "598711A472F59094"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C7C4C8FADDE8A83"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64A1E250610B26EB"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B2B6360B7914BEA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1E48B26B52CF3880"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72B0337936BF41F2"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_divine"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "神品·十二飞剑与四器"
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"先天需九品炼器师。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2B51BE43DF012774"
+			rewards: [
+				{
+					count: 6
+					id: "2A51ADA2E914841F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1CBA4E40D0C657A8"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33C3A9A84D8D3393"
+					item: "xiaoxiang_cultivation:demon_core_tier_6"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "先天全收"
+			tasks: [
+				{
+					id: "6598DBAF537D0AF7"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D9D79F6BFBB2557"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D5AA046AF792AA8"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7BB99BC4AFB84BEF"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56E0D05DF7B064A8"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A7D60741AA5EFF7"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "27DCC7200CAA965C"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "56A702DDEABCD2DB"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DFFD58C6D3F6AE9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35B9BC2F47D65720"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "74669205E8E56EE1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3A0E4F1A505014AC"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "631D7ED04E719B9A"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06E9DF95B975DFC1"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4CA226CC1C1074AF"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4E2C6D221D45B173"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_innate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "先天·十二飞剑与四器"
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"混沌需造化器尊。"
+				"共 16 件：十二柄飞剑 + 主剑、十二剑匣、藏春剑匣、桃花枝。图鉴只检测持有，不消耗物品。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:peach_qingmei_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "33B38E3162441EE4"
+			rewards: [
+				{
+					count: 10
+					id: "0EE66CAC7737A63B"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3BC1F448DF56DBAA"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "28FA84164179653F"
+					item: "xiaoxiang_cultivation:dao_trace"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌全收"
+			tasks: [
+				{
+					id: "0F4629467C38AA7E"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_qingmei_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "09CDF77E4DB44525"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuma_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72BE401F2429DA75"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhaolu_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CD8686FAA765AFA"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_chunshui_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7AEED579A4102359"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_emei_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B28C49A5C3AD003"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_zhuque_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0A4D9FACC32609A9"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_huangtong_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D2A1B25A82D8391"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_pifu_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5749E620C4F8C41F"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_jinlv_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6CBDDE8F63A94694"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taohua_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F9B8647DC8D6316"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_taia_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "179EA7A30D73DD05"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_xuanjia_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "132F504905B4D2BE"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_main_sword_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3E546C8B3F2FC075"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_case_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "720B1B00807137D3"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_back_case_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FB403765390492B"
+					item: {
+						Count: 1
+						id: "primordial_xiaoxiang_bridge:peach_branch_chaos"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "混沌·十二飞剑与四器"
+			x: 21.0d
+			y: 9.0d
+		}
+	]
+	title: "§b桃华剑藏"
+}

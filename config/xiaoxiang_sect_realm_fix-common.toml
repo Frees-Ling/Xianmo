@@ -1,0 +1,15 @@
+
+[general]
+	#总开关。关掉后本附属模组完全不改动任何生成结果，可用于对照验证。
+	enabled = true
+	#每次调整境界时输出一条调试日志，默认关闭。
+	logAdjustments = false
+	#野外散修「炼气+筑基」权重（主要档）。必须大于金丹权重。
+	wildLowWeight = 88
+	#野外散修「金丹」权重（小概率）。必须大于元婴、小于炼气+筑基。
+	wildGoldenCoreWeight = 10
+	#野外散修「元婴」权重（极低概率）。必须小于金丹权重。
+	wildNascentSoulWeight = 2
+	#灵界无护宗大阵的最大档宗门，唯一名额允许的最高散仙劫数（1..9）。
+	lingjieLooseImmortalCap = 3
+

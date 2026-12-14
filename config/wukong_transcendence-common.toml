@@ -1,0 +1,23 @@
+
+[world_collapse]
+	#Enable the Heavenly Dao Collapse.
+	enabled = true
+	#First collapse day.
+	#Range: 1 ~ 1000
+	base_days = 5
+	#Added days per collapse.
+	#Range: 1 ~ 1000
+	step_days = 2
+	#Max hostile buff stacks (50 = 1000%).
+	#Range: 1 ~ 1000
+	max_stacks = 50
+	#Attack/armor/health multiplier per stack.
+	#Range: 0.0 ~ 10.0
+	buff_per_stack = 0.2
+
+[transcendence]
+	#Allow the Supreme Immortal Saint to attack players.
+	allow_pvp = true
+	#Allow the Supreme Immortal Saint to kill creative players.
+	allow_creative_kill = true
+

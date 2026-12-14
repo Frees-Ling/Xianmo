@@ -1,0 +1,14 @@
+{
+  "_comment": "改完存盘即可，游戏内约 1 秒生效；正数/负数方向不对就把值取反或加减 90/180",
+  "iron_extra_z": 45.0,
+  "iron_extra_y": -90.0,
+  "iron_scale": 2.6,
+  "iron_swing_from": -50.0,
+  "iron_swing_to": 70.0,
+  "diamond_extra_z": 0.0,
+  "diamond_scale": 1.9,
+  "fusang_arc_from": 115.0,
+  "fusang_arc_to": -90.0,
+  "fusang_blade_flat": -90.0,
+  "fusang_blade_size": 3.0
+}

@@ -1,0 +1,194 @@
+
+#Better Spirit Vein - general settings
+[general]
+	#Master switch for the mod
+	enabled = true
+	#Log compatibility probe on startup
+	logCompat = true
+
+#Large spirit-stone vein world generation
+[worldgen]
+	#Enable spirit vein world generation
+	enabled = true
+	#Behaviour when xiaoxiang_cultivation is absent:
+	#DISABLE          - do not generate veins (default)
+	#FALLBACK_VANILLA - use vanilla ore palette instead of spirit stone ores
+	#Allowed Values: DISABLE, FALLBACK_VANILLA
+	cultMissingPolicy = "DISABLE"
+	#Tier 1-5 weights inside mountains (comma separated, single element list)
+	tierWeightsMountain = ["55,28,12,4,1"]
+	#Tier 1-5 weights outside mountains (single element list)
+	tierWeightsOther = ["80,18,2,0,0"]
+	#Ore block count range by tier, e.g. "500-700" (5 elements; P10.3: T1 starts at 500)
+	oreCountByTier = ["500-700", "800-1100", "1300-1700", "2000-2600", "3000-3800"]
+	#Ore grade composition by tier, e.g. "low:70,mid:30" (5 elements)
+	oreComposition = ["low:100", "low:70,mid:30", "mid:60,high:40", "high:55,supreme:45", "supreme:80,high:20"]
+	#Only generate veins inside mountains
+	mountainOnly = false
+	#Minimum sampled mountain height; continuous compact cores and ridges qualify above this height
+	#Range: 0 ~ 320
+	mountainSurfaceMin = 90
+	#Minimum depth below surface for mountain veins
+	#Range: 4 ~ 128
+	depthMinMountain = 24
+	#Minimum depth below surface for non-mountain veins
+	#Range: 4 ~ 128
+	depthMinOther = 32
+	#Deterministic chance factor for non-mountain veins
+	#Range: 0.0 ~ 1.0
+	nonMountainChanceFactor = 0.25
+	#Minimum core Y for generated veins
+	#Range: -64 ~ 320
+	yMin = -64
+	#Maximum core Y for generated veins
+	#Range: -64 ~ 320
+	yMax = 80
+	#DEPRECATED P10: no chamber/core anymore; kept only for old config compatibility (unused)
+	roomEnabled = false
+
+#Debug helpers
+[debug]
+	#Enable /vein debug output
+	commands = true
+
+#Mining, downgrade, depletion and slow regeneration
+[mining]
+	#Enable mining qi accounting
+	enabled = true
+	#Qi deducted per ore block for low/mid/high/supreme (4 elements)
+	qiPerTier = ["1", "2", "4", "8"]
+	#Downgrade one tier when qi drops below maxQi * ratio
+	#Range: 0.0 ~ 1.0
+	downgradeRatio = 0.2
+	#Only regenerate while qi > maxQi * ratio
+	#Range: 0.0 ~ 1.0
+	regenPercent = 0.5
+	#Regeneration check interval in ticks (6000 = 5 minutes)
+	#Range: 20 ~ 72000
+	regenIntervalTicks = 6000
+	#Ore blocks restored per regeneration cycle
+	#Range: 1 ~ 64
+	regenAmount = 1
+
+#Spirit aura field (P4)
+[aura]
+	#Enable the chunk-based spirit aura field
+	enabled = true
+	#Aura batch update interval in ticks (100 = 5 seconds)
+	#Range: 20 ~ 1200
+	updateIntervalTicks = 100
+	#Active chunk radius around each online player
+	#Range: 1 ~ 16
+	playerChunkRadius = 8
+	#Legacy setting, retained for old configs; concentration now follows the live vein immediately
+	#Range: 0.0 ~ 50.0
+	decayPer5s = 0.5
+	#Legacy setting, retained for old configs; no arrival warm-up is applied
+	#Range: 0.0 ~ 50.0
+	recoverPer10s = 0.5
+	#Horizontal aura radii for tiers 1-5; inner half is stable, outer half fades (old 32/48/64/80/96 defaults migrate)
+	radiusByTier = ["128", "192", "256", "384", "512"]
+	#Maximum active aura chunks kept per dimension
+	#Range: 64 ~ 65536
+	maxActiveChunks = 4096
+	#Let regional veins control native compass readings, natural qi fields and native qi-orb supply
+	nativeQiEnabled = true
+	#Native qi units per second at 100% environmental concentration; drawn from the shared renewable atmosphere, never charged to mineral reserves
+	#Range: 0.0 ~ 20.0
+	nativeQiOrbsPerSecond = 8.0
+
+#Vein compass (P4)
+[compass]
+	#Enable the vein compass item
+	enabled = true
+	#Horizontal compass scan range in blocks; old default 96 migrates to 1024
+	#Range: 16 ~ 2048
+	range = 1024
+	#Compass cooldown in ticks (100 = 5 seconds)
+	#Range: 0 ~ 1200
+	cooldownTicks = 100
+
+#Guardian beasts (P6, see plan §13)
+[guardian]
+	#Enable guardian beasts for spirit veins (P10.6.10 default false: user wants no guardians)
+	enabled = false
+	#Player distance (blocks) that starts the awakening alert
+	#Range: 8 ~ 64
+	awakenRadius = 24
+	#Guardian leash radius around the vein core (blocks)
+	#Range: 8 ~ 64
+	leashRadius = 24
+	#Alert delay before guardians spawn (20 ticks = 1 second; 0 = instant)
+	#Range: 0 ~ 200
+	alertTicks = 40
+	#Respawn interval in Minecraft days after all guardians are defeated (0 = never)
+	#Range: 0 ~ 30
+	respawnDays = 0
+	#Write xiaoxiang_tm_rank / xiaoxiang_forced_realm so xiaoxiang_sects applies its
+	#12-realm HP/attack scaling and spell AI to our guardians (recommended).
+	#Disable to use this mod's own attribute scaling.
+	reuseMainModScaling = true
+	#When threateningly_mobs is missing (or a tm id is gone), fall back to vanilla hostile mobs
+	#(zombie/skeleton/spider/creeper, ravager for leaders). false = spawn nothing.
+	vanillaFallback = true
+	#Maximum guardians spawned per vein (roster size is clamped to this)
+	#Range: 1 ~ 8
+	maxPerVein = 4
+	#P10: minimum horizontal distance from vein center to guardian spawn
+	#Range: 2 ~ 64
+	spawnRadiusMin = 8
+	#P10: maximum horizontal distance from vein center to guardian spawn
+	#Range: 8 ~ 96
+	spawnRadiusMax = 24
+
+#Companion treasure (P7, plan §14)
+[treasure]
+	#Enable the companion treasure chest / herbs / marrow for generated veins
+	enabled = true
+	#Lock the treasure chest until all guardians of that vein are defeated.
+	#Set false to allow opening the chest at any time.
+	lockUntilDefeated = true
+	#Vein marrow dropped when guardians are defeated, by tier 1-5 (e.g. "0-1","1","1-2")
+	marrowByTier = ["0-1", "1", "1-2", "2-3", "3-5"]
+	#Plant 1-3 cult spirit herb blocks around the vein core
+	herbPatch = true
+	#P10: minimum horizontal distance from vein center to the treasure chest
+	#Range: 8 ~ 128
+	distanceMin = 16
+	#P10: maximum horizontal distance from vein center to the treasure chest
+	#Range: 16 ~ 256
+	distanceMax = 40
+
+#Vein claim ownership (P7, plan §15)
+[claim]
+	#Enable the vein claim stele / 60s channel system
+	enabled = true
+	#Require all guardians of the vein to be defeated before claiming
+	requireGuardiansDefeated = true
+	#Require the player to belong to a xiaoxiang_sects player sect.
+	#If sects is missing/reflection is unavailable the claim falls back to PERSONAL ownership.
+	requireSect = true
+	#Claim channel duration in ticks (1200 = 60 seconds)
+	#Range: 20 ~ 12000
+	channelTicks = 1200
+	#Maximum distance (blocks) from the vein center to place the claim stele
+	#Range: 2 ~ 64
+	radius = 16
+	#Reserved for xiuxian_realmsect sect level requirement (1 = no restriction)
+	#Range: 1 ~ 10
+	minSectLevel = 1
+	#Protection period after a successful claim in Minecraft days
+	#Range: 0 ~ 365
+	protectDays = 1
+	#Cooldown before the vein can be claimed again after losing ownership
+	#Range: 0 ~ 86400
+	cooldownSeconds = 300
+	#Default access mode for new claims: OPEN or SECT_ONLY
+	accessModeDefault = "OPEN"
+
+#Compatibility / data-pack override layer (P5)
+[compat]
+	#Log whether the sects spirit-mine / cult spirit-spring placed_feature override resources
+	#are present in this jar (same resources override the main mods while our jar loads after them).
+	checkOverrides = true
+

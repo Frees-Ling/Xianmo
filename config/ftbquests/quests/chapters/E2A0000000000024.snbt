@@ -1,0 +1,549 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000024"
+	group: "4AEE09ADE17DA4C7"
+	icon: "primordial_xiaoxiang_bridge:sealed_market_relic"
+	id: "0D293A64EE5925C4"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】星穹三宝"
+				"【推荐】渡劫＋"
+				"【产出】三图卷、洪荒宝具"
+				"【提示】本章共 15 关，入口关「万宝行·鉴宝」；分支与收集关可后补，不阻断下一章。"
+				"在万宝行或宝箱中获得「封泥古匣」。"
+				"开启后可得到青纹玉刃、镇息玉印等鉴宝物品。"
+				"万宝行结构可用结构罗盘搜索「auction」定位。"
+			]
+			icon: "primordial_xiaoxiang_bridge:sealed_market_relic"
+			id: "69891CBE0A124996"
+			rewards: [
+				{
+					count: 16
+					id: "144544CA50E17581"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "273630118156D307"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·鉴宝"
+			tasks: [{
+				id: "59B135FB3AD9FA5E"
+				item: "primordial_xiaoxiang_bridge:sealed_market_relic"
+				type: "item"
+			}]
+			title: "万宝行·鉴宝"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69891CBE0A124996"]
+			description: [
+				"【目标】到主世界「问道山居」找到霜蕙植株，采集一次（收获霜蕙果或采下霜蕙）。"
+				"【判定】采集后手动点完成（自证关）；当前版本霜蕙无独立掉落表，故用自证判定。"
+				"【种植】若已拿到霜蕙种，可种出霜蕙，成熟后收获霜蕙果。"
+				"【山居】山居书案可放在家中读书。"
+			]
+			icon: "primordial_xiaoxiang_bridge:frost_orchid_fruit"
+			id: "101B679030FB2256"
+			rewards: [
+				{
+					count: 16
+					id: "1C4E4D8A555FFB4C"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "53A5E7B601B5BD4F"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·山居"
+			tasks: [{
+				id: "0B63F0CD008F1FA2"
+				type: "checkmark"
+			}]
+			title: "山居·霜蕙"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["101B679030FB2256"]
+			description: [
+				"四阶护山阵心：圣品、道尊品、太上品、归一品。"
+				"通过天命系统的道途/道场守关者获取。"
+				"这是天命/道途的四阶护山阵心，不是「仙魔·洞天」的阵心方块（xianmo_dongtian:ward_core），两者互不替代。"
+				"放入宗门/道场后作为高阶护山核心。"
+			]
+			icon: "primordial_xiaoxiang_bridge:ward_core_0"
+			id: "7BD57A97C54F8D4F"
+			rewards: [
+				{
+					count: 24
+					id: "57EE5C8B789C8D70"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "01910E38D3DC5534"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5620ECDDEAA0E144"
+					item: "xiaoxiang_cultivation:dao_trace"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·阵心"
+			tasks: [{
+				id: "559B843964778403"
+				stage: "xmq_ward_core"
+				type: "gamestage"
+			}]
+			title: "道途·护山阵心"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BD57A97C54F8D4F"]
+			description: [
+				"秘境、地牢、灵界遗迹宝箱约 0.9% 概率开出。"
+				"用于解锁盘古斧的铸造图；斧体本身在炼器炉升阶。"
+			]
+			icon: "primordial_xiaoxiang_bridge:pangu_axe_scroll"
+			id: "35B5DFCCA4F180E6"
+			rewards: [
+				{
+					count: 32
+					id: "4447398825B52B31"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B204A5A66BA0E3B"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0080419531B602F9"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·图卷"
+			tasks: [{
+				id: "5C094E89CCE644B7"
+				item: "primordial_xiaoxiang_bridge:pangu_axe_scroll"
+				type: "item"
+			}]
+			title: "盘古斧图卷"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BD57A97C54F8D4F"]
+			description: [
+				"秘境、地牢、灵界遗迹宝箱约 0.9% 概率开出。"
+				"用于解锁弑神枪的铸造图。"
+			]
+			icon: "primordial_xiaoxiang_bridge:godslayer_spear_scroll"
+			id: "4CBCF9D7188542A4"
+			rewards: [
+				{
+					count: 32
+					id: "1E823F45096C2E08"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "07CF43545D93D3D6"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5142E9977A1F05FE"
+					item: "xiaoxiang_cultivation:dao_trace"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·图卷"
+			tasks: [{
+				id: "47FA5D887B38DAE5"
+				item: "primordial_xiaoxiang_bridge:godslayer_spear_scroll"
+				type: "item"
+			}]
+			title: "弑神枪图卷"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7BD57A97C54F8D4F"]
+			description: [
+				"秘境、地牢、灵界遗迹宝箱约 0.9% 概率开出。"
+				"用于解锁时间轮的铸造图。"
+			]
+			icon: "primordial_xiaoxiang_bridge:time_wheel_scroll"
+			id: "5142B69420FA28DD"
+			rewards: [
+				{
+					count: 32
+					id: "314A6F6FDF4084B1"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2036247BC703D755"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "3558A780991E751D"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·图卷"
+			tasks: [{
+				id: "0D8289DC88DF6E3A"
+				item: "primordial_xiaoxiang_bridge:time_wheel_scroll"
+				type: "item"
+			}]
+			title: "时间轮图卷"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5142B69420FA28DD"]
+			description: [
+				"天品晶石 ×3 + 仙品·农收阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_farm_harvest_flag"
+			id: "2C5D535061EE591D"
+			rewards: [
+				{
+					count: 3
+					id: "3E62348E4539E0C8"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4AFAFD4B274D89F9"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "201CA857613BBECA"
+				item: "primordial_xiaoxiang_bridge:celestial_farm_harvest_flag"
+				type: "item"
+			}]
+			title: "天品·农收阵旗"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2C5D535061EE591D"]
+			description: [
+				"天品晶石 ×3 + 仙品·储物阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_storage_flag"
+			id: "3C17C87C009077F6"
+			rewards: [
+				{
+					count: 3
+					id: "7411C6CCB3188B75"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B7CE7BC4CF7D9DE"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "4E265ED0DD5A5D99"
+				item: "primordial_xiaoxiang_bridge:celestial_storage_flag"
+				type: "item"
+			}]
+			title: "天品·储物阵旗"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3C17C87C009077F6"]
+			description: [
+				"天品晶石 ×3 + 仙品·合成阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_crafting_flag"
+			id: "54425EE9FF1DC4A7"
+			rewards: [
+				{
+					count: 3
+					id: "75DF0B3BF248D6D5"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					id: "6763BBA64FEDEB57"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "7E8CDE4D32671C14"
+				item: "primordial_xiaoxiang_bridge:celestial_crafting_flag"
+				type: "item"
+			}]
+			title: "天品·合成阵旗"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["54425EE9FF1DC4A7"]
+			description: [
+				"天品晶石 ×3 + 仙品·升降阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_lift_flag"
+			id: "5BEE810CEC3B62EF"
+			rewards: [
+				{
+					count: 3
+					id: "2024B7FF1E2C38BD"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "18BAD52833285566"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "4642343E3CADA6AF"
+				item: "primordial_xiaoxiang_bridge:celestial_lift_flag"
+				type: "item"
+			}]
+			title: "天品·升降阵旗"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5BEE810CEC3B62EF"]
+			description: [
+				"天品晶石 ×3 + 仙品·传送阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_teleport_flag"
+			id: "7CC7811418498118"
+			rewards: [
+				{
+					count: 3
+					id: "52B5FF120F8E7D08"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "48D10389C9C8F21C"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "5727A0222F0A2BF1"
+				item: "primordial_xiaoxiang_bridge:celestial_teleport_flag"
+				type: "item"
+			}]
+			title: "天品·传送阵旗"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7CC7811418498118"]
+			description: [
+				"天品晶石 ×3 + 仙品·禁空阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_flight_ban_flag"
+			id: "4B128CF955DAF246"
+			rewards: [
+				{
+					count: 3
+					id: "0342256BD46E4C81"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					id: "7371FC315964B689"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "2907F4ED92B57C0E"
+				item: "primordial_xiaoxiang_bridge:celestial_flight_ban_flag"
+				type: "item"
+			}]
+			title: "天品·禁空阵旗"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B128CF955DAF246"]
+			description: [
+				"天品晶石 ×3 + 仙品·迷踪阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_maze_flag"
+			id: "590D82DCD7572976"
+			rewards: [
+				{
+					count: 3
+					id: "0FAC4478AC462EAA"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "004B147DC5B62F3F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "36E7D502101DB32A"
+				item: "primordial_xiaoxiang_bridge:celestial_maze_flag"
+				type: "item"
+			}]
+			title: "天品·迷踪阵旗"
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["590D82DCD7572976"]
+			description: [
+				"天品晶石 ×3 + 仙品·枯荣阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_wither_growth_flag"
+			id: "7B68C1D9671D4754"
+			rewards: [
+				{
+					count: 3
+					id: "136F90D07B2CDBF0"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "74B3CA06D93C10A3"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "64D7687AF212EA55"
+				item: "primordial_xiaoxiang_bridge:celestial_wither_growth_flag"
+				type: "item"
+			}]
+			title: "天品·枯荣阵旗"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7B68C1D9671D4754"]
+			description: [
+				"天品晶石 ×3 + 仙品·回春阵旗 ×1 + 金块 ×1 合成。"
+				"更高五阶（神品/太初/混元/鸿蒙/无极）按上一阶阵旗 + 晶石继续升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_rejuvenation_flag"
+			id: "661E9CA341049F54"
+			rewards: [
+				{
+					count: 3
+					id: "5BF38A845234CF9C"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+				{
+					id: "1B4C4F8D18189457"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "支线·六阶阵旗"
+			tasks: [{
+				id: "11EA1378428857CF"
+				item: "primordial_xiaoxiang_bridge:celestial_rejuvenation_flag"
+				type: "item"
+			}]
+			title: "天品·回春阵旗"
+			x: 24.0d
+			y: 3.5d
+		}
+	]
+	title: "§b洪荒支线"
+}

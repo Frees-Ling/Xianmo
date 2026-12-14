@@ -1,0 +1,594 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000006"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:paper"
+	id: "52BE4433DBC488BD"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】筑基"
+				"【推荐】筑基—金丹"
+				"【产出】符箓、法术"
+				"【提示】本章共 14 关，入口关「符纸与符笔」；分支与收集关可后补，不阻断下一章。"
+				"符纸是符箓的载体，朱砂矿可炼朱砂。"
+				"下品符笔起步，符笔分下/中/上/极品/仙品五阶。"
+				"身份为道士者自带符纸，省一笔起步钱。"
+				"【提交】背包内含 1 张纸即可交付，交付后发符纸与墨。"
+			]
+			icon: "minecraft:paper"
+			id: "315E2B36C59FEFD2"
+			rewards: [
+				{
+					count: 8
+					id: "567D82039C9881B7"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1987C23CF3CC9C49"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "符箓之基"
+			tasks: [{
+				consume_items: true
+				id: "3C7B941276B5DCD6"
+				item: "minecraft:paper"
+				type: "item"
+			}]
+			title: "符纸与符笔"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["315E2B36C59FEFD2"]
+			description: [
+				"符笔品阶决定可绘制符箓的复杂程度。"
+				"一路升到仙品符笔，方称符道大家。"
+			]
+			icon: "minecraft:feather"
+			id: "1CC9C9734C33B0E7"
+			rewards: [
+				{
+					count: 8
+					id: "112DB3C74F0F482A"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1CC9C9734C339001"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					id: "6A9C2FBB8A939F22"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "工欲善其事"
+			tasks: [{
+				id: "449BC1D6B0042B57"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:talisman_brush_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "符笔进阶"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["315E2B36C59FEFD2"]
+			description: [
+				"以符纸绘制第一枚符箓，可为它命名。"
+				"符箓用途多样，多试多悟。"
+				"【提交】画好第一枚符箓后作为凭证提交。"
+			]
+			icon: "minecraft:glowstone_dust"
+			id: "45C17567E8F3062D"
+			rewards: [
+				{
+					count: 16
+					id: "503184EA11CB3B63"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "78C88E4587FDF00E"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7EDA07CFBA9EA0A1"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "落笔成真"
+			tasks: [{
+				consume_items: true
+				id: "00F1D49675B15DDD"
+				item: "xiaoxiang_cultivation:inscribed_talisman"
+				type: "item"
+			}]
+			title: "第一枚符箓"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45C17567E8F3062D"]
+			description: [
+				"御兽符可收服灵兽为己所用。"
+				"灵兽也能修炼成长，养灵兽丹助它恢复。"
+			]
+			icon: "minecraft:lead"
+			id: "5696D0167A84B12E"
+			rewards: [
+				{
+					count: 2
+					id: "4E34F46DAF91EFC5"
+					item: "xiaoxiang_cultivation:beast_recovery_pill"
+					type: "item"
+				}
+				{
+					id: "46BDD3A0B1E57104"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "收服灵兽"
+			tasks: [{
+				id: "2F124A288F737E96"
+				item: "xiaoxiang_cultivation:beast_talisman"
+				type: "item"
+			}]
+			title: "御兽符"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"45C17567E8F3062D"
+				"20A9BF5FB06AD39D"
+			]
+			description: [
+				"化血神符：非血道根基尝试血煞结丹时自动消耗，强行牵引向血煞之路。"
+				"血道修士的结丹保险，正道修士慎用。"
+			]
+			icon: "minecraft:redstone"
+			id: "645C90B3E615ECB9"
+			rewards: [
+				{
+					id: "0DCEE90A613B58B4"
+					item: "xiaoxiang_cultivation:blood_spirit_pill"
+					type: "item"
+				}
+				{
+					id: "08288580E9B6A0DA"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "血道之引"
+			tasks: [{
+				id: "32697BE89E554A7F"
+				item: "xiaoxiang_cultivation:blood_transformation_talisman"
+				type: "item"
+			}]
+			title: "化血神符"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5696D0167A84B12E"
+				"5F6231B8FCC3C540"
+			]
+			description: [
+				"洞天通行符是小世界的通行凭证。"
+				"给信得过的人发一张，组队建设更方便。"
+			]
+			icon: "minecraft:ender_pearl"
+			id: "5C512933A9A98C86"
+			rewards: [
+				{
+					count: 8
+					id: "50DC5625E231151D"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5C512933A9A99001"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					id: "03F08A9CAA22852A"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "出入洞天"
+			tasks: [{
+				id: "640560D21F762471"
+				item: "xiaoxiang_cultivation:dongtian_pass"
+				type: "item"
+			}]
+			title: "洞天通行符"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["45C17567E8F3062D"]
+			description: [
+				"学会法术书「符雷伏阵」：准星地面埋设贴地符雷。"
+				"6 格内同主人符雷由近到远，每隔 0.3 秒连锁引爆一张。"
+				"阵地战与守宗神器。"
+			]
+			icon: "minecraft:tnt"
+			id: "057F978124AAB9BF"
+			rewards: [
+				{
+					count: 8
+					id: "3D98641AB1730F99"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "057F978124AA9001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					id: "2B95E2624B585067"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法术书·雷"
+			tasks: [{
+				id: "79BCD02E22EC1383"
+				stage: "xmq_spell_rune_thunder_trap"
+				type: "gamestage"
+			}]
+			title: "符雷伏阵"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["057F978124AAB9BF"]
+			description: [
+				"墨锁符：墨影锁敌，控制系法术。"
+				"配合队友输出，单挑也能争取喘息。"
+			]
+			icon: "minecraft:ink_sac"
+			id: "2400C3A614BA3ABC"
+			rewards: [
+				{
+					count: 8
+					id: "521F240BC1B0CD20"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2400C3A614BA9001"
+					item: "xiaoxiang_cultivation:inscribed_talisman"
+					type: "item"
+				}
+				{
+					id: "3F0240D98D0492D3"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法术书·锁"
+			tasks: [{
+				id: "5616B7613DDA158A"
+				stage: "xmq_spell_ink_seal"
+				type: "gamestage"
+			}]
+			title: "墨锁符"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400C3A614BA3ABC"]
+			description: [
+				"双掌玄蓝符盾：展开符盾抵挡正面伤害。"
+				"面对弹幕型 Boss 有奇效。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "618CDD767C0C6414"
+			rewards: [
+				{
+					id: "2EDD417E905DC1B7"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "26B3E9FDABD26920"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法术书·盾"
+			tasks: [{
+				id: "4C51EC3C53C34912"
+				stage: "xmq_spell_qingyuan_twin_ward"
+				type: "gamestage"
+			}]
+			title: "双掌玄蓝符盾"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["618CDD767C0C6414"]
+			description: [
+				"按住施法键展开捕弹符幕，守候并反弹首枚敌弹。"
+				"时停冻结符幕与持弹无效；自身、同宗、陨石等也无效。"
+				"以彼之道，还施彼身。"
+			]
+			icon: "minecraft:spyglass"
+			id: "58AF7B6F89FB0815"
+			rewards: [
+				{
+					count: 8
+					id: "6FB22B2A6D554FF2"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58AF7B6F89FB9001"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					id: "726758F6A8D50DFE"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法术书·反"
+			tasks: [{
+				id: "3418C1AFA2C1BAAA"
+				stage: "xmq_spell_spell_reflection"
+				type: "gamestage"
+			}]
+			title: "借法还施符幕"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["315E2B36C59FEFD2"]
+			description: ["【目标】获得下品符笔。"]
+			icon: {
+				Count: 1
+				id: "xiaoxiang_cultivation:talisman_brush_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "67C0A130DC74BDE5"
+			rewards: [
+				{
+					count: 8
+					id: "03F3F5D3F7A8FCD6"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5CA3C3FC57A1DDAC"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0BB2BC1FC5F52529"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:talisman_brush_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "符笔·下品"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			description: ["【目标】获得中品符笔。"]
+			icon: {
+				Count: 1
+				id: "xiaoxiang_cultivation:talisman_brush_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0F3FD2145E8A8FD5"
+			rewards: [
+				{
+					count: 4
+					id: "3495ADAEC0671B0C"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "74A6B9E65A286AEC"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "222286E8890D2702"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "70556DD691CB93F9"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:talisman_brush_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "符笔·中品"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			description: ["【目标】获得上品符笔。"]
+			icon: {
+				Count: 1
+				id: "xiaoxiang_cultivation:talisman_brush_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4D9C4905C96505AE"
+			rewards: [
+				{
+					count: 2
+					id: "2EB0D1FC3AC84121"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7361DB68E46FFDA5"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "296A54AC640613A5"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "70A5CCC623ACFC37"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:talisman_brush_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "符笔·上品"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			description: ["【目标】获得极品符笔。"]
+			icon: {
+				Count: 1
+				id: "xiaoxiang_cultivation:talisman_brush_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2306169A1E431C92"
+			rewards: [
+				{
+					id: "4095015FCFC78809"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "345291A9A285169A"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "0F22A9BB4B9F541A"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "77B1A6182B5C9E5D"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6A713957787361E0"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:talisman_brush_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "符笔·极品"
+			x: 4.5d
+			y: 2.5d
+		}
+	]
+	title: "§6制符与法术"
+}

@@ -1,0 +1,36 @@
+
+#杀人夺宝相关
+[treasure_seizing]
+	#是否解除「杀人夺宝」法术书的学习境界限制。默认 true。
+	removeRealmLimit = false
+	#是否启用附属的范围/速度/黑白名单夺取逻辑。关闭后恢复主线硬编码逻辑。
+	enableCustomLogic = true
+	#检索尸体半径（格）。
+	#Range: 1.0 ~ 64.0
+	radius = 20.0
+	#触发间隔（tick）。主线默认 20。
+	#Range: 1 ~ 200
+	intervalTicks = 20
+	#每次触发最多夺取的物品组数。主线默认 3。
+	#Range: 1 ~ 64
+	maxStacksPerCycle = 3
+	#每夺取一组物品消耗的灵气。主线默认 3。
+	#Range: 0 ~ 1000
+	qiPerStack = 3
+	#是否跳过玩家已经学会的法术书/功法书。默认保持主线行为。
+	skipKnownBooks = true
+	#智能排除对玩家无用的知识类物品：已研读符文真解、已会功法/法术、未达条件的功法书/法术书、已学炼器图纸、已用筑基秘法、已满格的法术轮扩展符等。
+	smartExclusions = true
+	#是否允许从非 NPC 尸体夺取。默认 false。
+	allowNonNpcCorpses = false
+
+#低境界 NPC 学识扩展
+[npc_knowledge]
+	#是否让低境界修士 NPC 有小概率学会「杀人夺宝」。
+	enabled = true
+	#低境界 NPC 成为知晓者的概率（0~1）。
+	#Range: 0.0 ~ 1.0
+	chance = 0.2
+	#低境界 NPC 学识扩展的最高法术档位：LOW / MID / HIGH。HIGH 等同原版。
+	maxSpellTier = "MID"
+

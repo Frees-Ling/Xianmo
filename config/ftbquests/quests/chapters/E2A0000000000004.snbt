@@ -1,0 +1,1387 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000004"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:brewing_stand"
+	id: "4D38465641355DC8"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】炼气"
+				"【推荐】炼气—元婴"
+				"【产出】丹炉、丹方、丹药"
+				"【提示】本章共 39 关，入口关「一品炼丹师」；分支与收集关可后补，不阻断下一章。"
+				"【提示】配方忘了就按 JEI 查：R 看怎么做、U 看能做什么。"
+				"做出丹炉核心并搭建丹炉，踏入丹道。"
+				"炼丹需要灵气：用蕴灵蓄能匣或学习灵气传输。"
+				"每次炼丹都累计经验，品级越高成功率越高。"
+				"【判定】持有「炼丹核心」即通过（系统判定）。【奖励】下品灵石 ×8 + 下品乾坤蕴灵匣 ×1。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "0270F388EBEA3F57"
+			rewards: [
+				{
+					count: 4
+					id: "0270F388EBEA0000"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0270F388EBEA0001"
+					item: "xiaoxiang_cultivation:low_qiankun_reservoir"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "丹道之始"
+			tasks: [{
+				id: "2C5E2CA335D2D19B"
+				item: "xiaoxiang_cultivation:alchemy_core"
+				type: "item"
+			}]
+			title: "一品炼丹师"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0270F388EBEA3F57"]
+			description: [
+				"从回春丹、聚气丹等基础丹方练手。"
+				"丹方熟练度单独计算，专精一丹最划算。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "3DF9C3A3668A5C28"
+			rewards: [
+				{
+					count: 8
+					id: "6288EF17673D9574"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3DF9C3A3668A9001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "357176028BFFF893"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "初窥门径"
+			tasks: [{
+				id: "6AAC35E1DE6A35C6"
+				stage: "alchemy_rank_2"
+				type: "gamestage"
+			}]
+			title: "二品炼丹师"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DF9C3A3668A5C28"]
+			description: [
+				"三品炼丹师可稳定炼制中品丹药。"
+				"草药不够就去灵田种，种子从野外草药分解而来。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "6E2DE1B000BFC6AC"
+			rewards: [
+				{
+					count: 8
+					id: "59C3241A056DEAD9"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6E2DE1B000BF9001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2C4E1A2690E6837E"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "小有所成"
+			tasks: [{
+				id: "58E7C2D49BB431B3"
+				stage: "alchemy_rank_3"
+				type: "gamestage"
+			}]
+			title: "三品炼丹师"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E2DE1B000BFC6AC"]
+			description: [
+				"四品是金丹期丹师的分水岭，突破丹药可自炼。"
+				"筑基丹、结丹丸的丹方都在初卷。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "6A1915DEA0FD258B"
+			rewards: [
+				{
+					id: "2AF41612F84E6473"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5391FE3342083371"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4213A51B57828A2B"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "金丹之丹师"
+			tasks: [{
+				id: "660ACEA3F3AC9BF4"
+				stage: "alchemy_rank_4"
+				type: "gamestage"
+			}]
+			title: "四品炼丹师"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A1915DEA0FD258B"]
+			description: [
+				"五品丹师开始冲击上品丹药。"
+				"常用丹药各备一组，出远门心不慌。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "0886F8FA5F4C681B"
+			rewards: [
+				{
+					count: 12
+					id: "00D0B3FE695A4F38"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0886F8FA5F4C9001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "炉火渐纯"
+			tasks: [{
+				id: "2C949CB739B2EA66"
+				stage: "alchemy_rank_5"
+				type: "gamestage"
+			}]
+			title: "五品炼丹师"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0886F8FA5F4C681B"]
+			description: [
+				"六品丹师可炼极品丹药。"
+				"极品回春丹是渡劫期的保命刚需。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "566C32514C727178"
+			rewards: [
+				{
+					count: 12
+					id: "354DBA3210FA9A1F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "566C32514C729001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "42356AD8AFCECCAF"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "元婴之丹师"
+			tasks: [{
+				id: "40CB84B89E267F04"
+				stage: "alchemy_rank_6"
+				type: "gamestage"
+			}]
+			title: "六品炼丹师"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["566C32514C727178"]
+			description: [
+				"七品丹师是仙品丹药的前提。"
+				"仙品丹药材料稀有，丹方卷研读别落下。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "228A0AFD77CB1204"
+			rewards: [
+				{
+					count: 8
+					id: "0B042D6FA56639E1"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "228A0AFD77CB9001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "32C0C18955E210B8"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "化神之丹师"
+			tasks: [{
+				id: "4856C58F58F82E7C"
+				stage: "alchemy_rank_7"
+				type: "gamestage"
+			}]
+			title: "七品炼丹师"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["228A0AFD77CB1204"]
+			description: ["八品丹师已近乎宗师。"]
+			icon: "minecraft:brewing_stand"
+			id: "08CE92824E790B21"
+			rewards: [
+				{
+					count: 12
+					id: "46B572C70EEB3CE6"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08CE92824E799001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "537D7B0081F20B84"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "炼虚之丹师"
+			tasks: [{
+				id: "02F771C8E2B31538"
+				stage: "alchemy_rank_8"
+				type: "gamestage"
+			}]
+			title: "八品炼丹师"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08CE92824E790B21"]
+			description: [
+				"九品炼丹师，丹道圆满。"
+				"飞升丹出自你手，仙途自续。"
+			]
+			icon: "minecraft:netherite_ingot"
+			id: "15F88BCAEAD1C79A"
+			rewards: [
+				{
+					id: "76A63FBF02BEA188"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0B13CE2F989932FC"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6622E8C7C79EDDDA"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "丹道宗师"
+			tasks: [{
+				id: "19D9A9DA4A7C62FA"
+				stage: "alchemy_rank_9"
+				type: "gamestage"
+			}]
+			title: "九品炼丹师"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0270F388EBEA3F57"]
+			description: [
+				"丹方分五卷：初（练气-筑基）、中（金丹-元婴）、高（化神-炼虚）、极（合体-渡劫）、仙（仙人）。"
+				"右键研读丹方卷才能解锁对应丹方。"
+				"未掌握对应卷，丹炉里看不到该丹方。"
+			]
+			icon: "minecraft:book"
+			id: "77675948EBCA687C"
+			rewards: [{
+				count: 16
+				id: "0679B9AFB65C2A48"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "初·中·高·极·仙"
+			tasks: [{
+				id: "61232300A628C5CD"
+				type: "checkmark"
+			}]
+			title: "丹方卷研读"
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["77675948EBCA687C"]
+			description: [
+				"丹方熟练度提升升品率、补救率与成品率。"
+				"草药可分解为种子，种在灵田上可持续收获。"
+				"聚灵花种子与灵草种子是丹道根基。"
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "471390572BCF5E36"
+			rewards: [{
+				count: 16
+				id: "4DEBBF819CCE03A3"
+				item: "xiaoxiang_cultivation:spirit_gathering_flower"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "升品与补救"
+			tasks: [
+				{
+					id: "171B40B7C6D97AA6"
+					item: "xiaoxiang_cultivation:spirit_gathering_flower_seeds"
+					type: "item"
+				}
+				{
+					id: "541F63E4C80211E7"
+					item: "xiaoxiang_cultivation:herb_seeds"
+					type: "item"
+				}
+			]
+			title: "丹方熟练与灵田"
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3DF9C3A3668A5C28"]
+			description: [
+				"筑基丹：练气圆满冲击筑基的第一助力。"
+				"材料易得，建议自炼多备。"
+			]
+			icon: "minecraft:sugar"
+			id: "4373028318533D85"
+			rewards: [{
+				count: 4
+				id: "3B793D659F050F61"
+				item: "xiaoxiang_cultivation:qi_gathering_pill"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·第一炉"
+			tasks: [{
+				id: "36778B4D348B584C"
+				item: "xiaoxiang_cultivation:zhuji_dan"
+				type: "item"
+			}]
+			title: "筑基丹"
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4373028318533D85"]
+			description: ["结丹丸：筑基圆满冲击金丹的主药。"]
+			icon: "minecraft:glowstone_dust"
+			id: "76543EFB0033F83F"
+			rewards: [
+				{
+					count: 12
+					id: "06190B58A348EFEE"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "76543EFB00339001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·碎液成丹"
+			tasks: [{
+				id: "3F4C78B2B4ACDBF0"
+				item: "xiaoxiang_cultivation:jiedan_pill"
+				type: "item"
+			}]
+			title: "结丹丸"
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["76543EFB0033F83F"]
+			description: ["化婴丹：金丹圆满孕育元婴的护道之丹。"]
+			icon: "minecraft:egg"
+			id: "35DC99E10FC102F4"
+			rewards: [{
+				count: 2
+				id: "7FF717111F05056E"
+				item: "xiaoxiang_cultivation:pill_cultivation_high"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·丹中育婴"
+			tasks: [{
+				id: "1F37DB1946785E99"
+				item: "xiaoxiang_cultivation:nascent_transformation_pill"
+				type: "item"
+			}]
+			title: "化婴丹"
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["76543EFB0033F83F"]
+			description: [
+				"血煞结丹丸：血道修士结丹专用，与化血神符联动。"
+				"非血道根基别碰。"
+			]
+			icon: "minecraft:redstone"
+			id: "20A9BF5FB06AD39D"
+			rewards: [{
+				count: 2
+				id: "1316B5C1E17A2E52"
+				item: "xiaoxiang_cultivation:blood_spirit_pill"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·血道专属"
+			tasks: [{
+				id: "25D050C05CE9E553"
+				item: "xiaoxiang_cultivation:blood_jiedan_pill"
+				type: "item"
+			}]
+			title: "血煞结丹丸"
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["35DC99E10FC102F4"]
+			description: ["破婴破境丹：元婴突破的关键助推。"]
+			icon: "minecraft:slime_ball"
+			id: "15DEF2E95BAD46A7"
+			rewards: [
+				{
+					count: 16
+					id: "0D81FE759DFD60CF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15DEF2E95BAD9001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·临门一脚"
+			tasks: [{
+				id: "1BED3782836A8DF4"
+				item: "xiaoxiang_cultivation:nascent_breakthrough_pill"
+				type: "item"
+			}]
+			title: "破婴破境丹"
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15DEF2E95BAD46A7"]
+			description: ["化神丹：元婴圆满冲击化神，心魔对决前的必备。"]
+			icon: "minecraft:ender_pearl"
+			id: "3CDFB5747CF3A8CE"
+			rewards: [{
+				count: 2
+				id: "7414699DDFFFCD37"
+				item: "xiaoxiang_cultivation:pill_clear_mind_high"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·神魂出窍"
+			tasks: [{
+				id: "162479B84E9B886D"
+				item: "xiaoxiang_cultivation:soul_transformation_pill"
+				type: "item"
+			}]
+			title: "化神丹"
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3CDFB5747CF3A8CE"]
+			description: ["返虚丹：化神圆满感悟虚空的主药。"]
+			icon: "minecraft:chorus_fruit"
+			id: "48CFA0DE400AF1D4"
+			rewards: [
+				{
+					count: 24
+					id: "0C6BBAEAA3A214C4"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "48CFA0DE400A9001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·炼虚之门"
+			tasks: [{
+				id: "2E8C7EBF961CE0AA"
+				item: "xiaoxiang_cultivation:void_return_pill"
+				type: "item"
+			}]
+			title: "返虚丹"
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["48CFA0DE400AF1D4"]
+			description: ["合体丹：炼虚圆满合体之用，材料需早备。"]
+			icon: "minecraft:magma_cream"
+			id: "7802BC282BE4808D"
+			rewards: [{
+				id: "73E096D626B5A5A3"
+				item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·合体大成"
+			tasks: [{
+				id: "50A12CE2BB70A281"
+				item: "xiaoxiang_cultivation:body_integration_pill"
+				type: "item"
+			}]
+			title: "合体丹"
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7802BC282BE4808D"]
+			description: ["大乘丹：合体圆满入大乘的主药。"]
+			icon: "minecraft:blaze_powder"
+			id: "36B258BE518A26B1"
+			rewards: [
+				{
+					count: 16
+					id: "02F305F93EE047BF"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "36B258BE518A9001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·大乘之路"
+			tasks: [{
+				id: "0359A3CC079A16A6"
+				item: "xiaoxiang_cultivation:mahayana_pill"
+				type: "item"
+			}]
+			title: "大乘丹"
+			x: 30.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["36B258BE518A26B1"]
+			description: [
+				"飞升丹：渡劫期冲击飞升的终极丹药。"
+				"能炼出此丹，丹道已臻圆满。"
+			]
+			icon: "minecraft:dragon_breath"
+			id: "5949BCBA9DAD22E5"
+			rewards: [{
+				id: "22860D8D845BEB30"
+				item: "xiaoxiang_cultivation:pill_cultivation_immortal"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "突破线·丹道大圆满"
+			tasks: [{
+				id: "7DE260C1EB0462F5"
+				item: "xiaoxiang_cultivation:ascension_pill"
+				type: "item"
+			}]
+			title: "飞升丹"
+			x: 33.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0270F388EBEA3F57"]
+			description: ["回春丹五阶：下/中/上/极品固定炼制，仙品生生造化丹只能靠升品爆出。"]
+			icon: "minecraft:glistering_melon_slice"
+			id: "508C6AE20C5D2352"
+			rewards: [{
+				count: 4
+				id: "7A42E3C2C3438A73"
+				item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "恢复主力"
+			tasks: [{
+				consume_items: true
+				id: "1FD05BCD86EFCBA6"
+				item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+				type: "item"
+			}]
+			title: "回春丹"
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["508C6AE20C5D2352"]
+			description: ["修为丹直接增加修为，炼丹师自用首选。"]
+			icon: "minecraft:experience_bottle"
+			id: "18DE2CC815849E5D"
+			rewards: [{
+				count: 4
+				id: "3F92C7E7451953A3"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修为加速"
+			tasks: [{
+				consume_items: true
+				id: "5487ADFFC0E4367D"
+				item: "xiaoxiang_cultivation:pill_cultivation_mid"
+				type: "item"
+			}]
+			title: "修为丹"
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["18DE2CC815849E5D"]
+			description: ["回灵丹快速回复灵气，灵泉丹持续回灵，施法续航双保险。"]
+			icon: "minecraft:lapis_lazuli"
+			id: "2337B2A2C5B87E7B"
+			rewards: [
+				{
+					count: 4
+					id: "5040C9F81DF162DF"
+					item: "xiaoxiang_cultivation:pill_qi_recovery_mid"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23FBBFA3737BA10A"
+					item: "xiaoxiang_cultivation:pill_qi_spring_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灵气续航"
+			tasks: [
+				{
+					consume_items: true
+					id: "2B8FF72A1DFDAFA2"
+					item: "xiaoxiang_cultivation:pill_qi_recovery_mid"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "67B90F3BB4480BA2"
+					item: "xiaoxiang_cultivation:pill_qi_spring_mid"
+					type: "item"
+				}
+			]
+			title: "回灵丹与灵泉丹"
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2337B2A2C5B87E7B"]
+			description: ["轻身丹提速，神行丹缩地——追击与逃命的神器。"]
+			icon: "minecraft:sugar"
+			id: "233A3A1FDD159F26"
+			rewards: [
+				{
+					count: 4
+					id: "15C52D8BD48ED361"
+					item: "xiaoxiang_cultivation:pill_lightness_mid"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39127581C353FAEE"
+					item: "xiaoxiang_cultivation:pill_divine_stride_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "机动至上"
+			tasks: [
+				{
+					consume_items: true
+					id: "0F4E84B806EAA45E"
+					item: "xiaoxiang_cultivation:pill_lightness_mid"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4B3417D565F02D4E"
+					item: "xiaoxiang_cultivation:pill_divine_stride_mid"
+					type: "item"
+				}
+			]
+			title: "轻身丹与神行丹"
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["233A3A1FDD159F26"]
+			description: ["铸体丹强体魄，强筋丹壮筋骨，体修常备。"]
+			icon: "minecraft:beef"
+			id: "509D8308E18F667C"
+			rewards: [
+				{
+					count: 4
+					id: "09B29B2DB4DF1FD4"
+					item: "xiaoxiang_cultivation:pill_body_forging_mid"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7AA8C61338DEEA28"
+					item: "xiaoxiang_cultivation:pill_sinew_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "体修之路"
+			tasks: [
+				{
+					consume_items: true
+					id: "7D3323A885921896"
+					item: "xiaoxiang_cultivation:pill_body_forging_mid"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "13260D0A0494ACF5"
+					item: "xiaoxiang_cultivation:pill_sinew_mid"
+					type: "item"
+				}
+			]
+			title: "铸体丹与强筋丹"
+			x: 21.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["509D8308E18F667C"]
+			description: ["拓海丹拓宽气海容量，灵气上限直接提升。"]
+			icon: "minecraft:glass_bottle"
+			id: "755105CFF1158AD9"
+			rewards: [{
+				count: 4
+				id: "354C1849EBCDA26C"
+				item: "xiaoxiang_cultivation:pill_sea_expansion_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "气海拓展"
+			tasks: [{
+				consume_items: true
+				id: "2F039287BF6588D3"
+				item: "xiaoxiang_cultivation:pill_sea_expansion_mid"
+				type: "item"
+			}]
+			title: "拓海丹"
+			x: 24.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["755105CFF1158AD9"]
+			description: ["清心丹压制心魔，化神突破前必囤。"]
+			icon: "minecraft:blue_orchid"
+			id: "2E4CDB846FF00166"
+			rewards: [{
+				count: 4
+				id: "37FC4C139ECE9177"
+				item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "心魔抗性"
+			tasks: [{
+				consume_items: true
+				id: "3AC5B1FD2215377D"
+				item: "xiaoxiang_cultivation:pill_clear_mind_mid"
+				type: "item"
+			}]
+			title: "清心丹"
+			x: 27.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2E4CDB846FF00166"]
+			description: ["蕴法丹提升法术伤害，法修输出核心。"]
+			icon: "minecraft:blaze_rod"
+			id: "395CDE3CA0FA2A78"
+			rewards: [{
+				count: 4
+				id: "30FF6AB8BD1F5C23"
+				item: "xiaoxiang_cultivation:pill_spell_nurture_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法术增幅"
+			tasks: [{
+				consume_items: true
+				id: "590E95377A5FF6CC"
+				item: "xiaoxiang_cultivation:pill_spell_nurture_mid"
+				type: "item"
+			}]
+			title: "蕴法丹"
+			x: 30.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["395CDE3CA0FA2A78"]
+			description: ["燃血丹燃烧精血换爆发，绝境翻盘用，别当糖吃。"]
+			icon: "minecraft:redstone"
+			id: "27DDEE861F5FA669"
+			rewards: [{
+				count: 2
+				id: "01D8C0F480F78F3A"
+				item: "xiaoxiang_cultivation:pill_blood_burn_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "爆发与代价"
+			tasks: [{
+				consume_items: true
+				id: "197B159D8ACEE25C"
+				item: "xiaoxiang_cultivation:pill_blood_burn_mid"
+				type: "item"
+			}]
+			title: "燃血丹"
+			x: 33.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["27DDEE861F5FA669"]
+			description: ["增寿丹加寿元，逆龄丹降骨龄，长生路上少不了。"]
+			icon: "minecraft:clock"
+			id: "6E53FEE40275ADA9"
+			rewards: [
+				{
+					count: 2
+					id: "5B3435B79033A6C6"
+					item: "xiaoxiang_cultivation:pill_longevity_mid"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6A47F5C8562134ED"
+					item: "xiaoxiang_cultivation:youth_pill_mid"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "寿元管理"
+			tasks: [
+				{
+					consume_items: true
+					id: "7AB3F91A2B461E26"
+					item: "xiaoxiang_cultivation:pill_longevity_mid"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "629CB31A03D6FAAC"
+					item: "xiaoxiang_cultivation:youth_pill_mid"
+					type: "item"
+				}
+			]
+			title: "增寿丹与逆龄丹"
+			x: 36.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6E53FEE40275ADA9"]
+			description: [
+				"洗髓丹：洗炼灵根，改变资质。"
+				"无灵根或隐灵根无可洗，丹药不损。"
+				"多灵根玩家逆天改命的机会。"
+			]
+			icon: "minecraft:fermented_spider_eye"
+			id: "5D289A300E0EC8C0"
+			rewards: [
+				{
+					count: 24
+					id: "4130EE6A890659AD"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D289A300E0E9001"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "特殊·洗炼灵根"
+			tasks: [{
+				id: "4982EFCEE5E6D1B6"
+				item: "xiaoxiang_cultivation:spirit_root_cleansing_pill"
+				type: "item"
+			}]
+			title: "洗髓丹"
+			x: 36.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5D289A300E0EC8C0"]
+			description: [
+				"补天丹：隐灵根专属，转天灵根。"
+				"材料极稀有，炼成即是质变。"
+			]
+			icon: "minecraft:nether_star"
+			id: "553CA9262FFE5DFA"
+			rewards: [
+				{
+					count: 16
+					id: "2A91B33F5E4B70D0"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "553CA9262FFE9001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "特殊·隐灵根转正"
+			tasks: [{
+				id: "3D20A16688ABA264"
+				item: "xiaoxiang_cultivation:heaven_mending_pill"
+				type: "item"
+			}]
+			title: "补天丹"
+			x: 39.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["553CA9262FFE5DFA"]
+			description: [
+				"换血丹、换骨丹、洗脉丹、脱胎换骨丹，四丹重塑根基。"
+				"体修与根基不佳者的重生之路。"
+			]
+			icon: "minecraft:golden_apple"
+			id: "567D4814CA1FF0EC"
+			rewards: [{
+				count: 2
+				id: "05E16949BE794E90"
+				item: "xiaoxiang_cultivation:pill_cultivation_high"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "特殊·四丹连修"
+			tasks: [
+				{
+					id: "260E6E6FE52EAD87"
+					item: "xiaoxiang_cultivation:blood_changing_pill"
+					type: "item"
+				}
+				{
+					id: "2E5165A3F450ECE0"
+					item: "xiaoxiang_cultivation:bone_changing_pill"
+					type: "item"
+				}
+				{
+					id: "4CDDC7D1FCDF44E4"
+					item: "xiaoxiang_cultivation:marrow_cleansing_pill"
+					type: "item"
+				}
+				{
+					id: "3BD5D5266860E131"
+					item: "xiaoxiang_cultivation:rebirth_bone_pill"
+					type: "item"
+				}
+			]
+			title: "脱胎换骨"
+			x: 42.0d
+			y: -2.5d
+		}
+		{
+			description: [
+				"应劫丹可完全抵消一道雷劫伤害，最多累积挡下五十道。"
+				"下阶、中阶、上阶、极品、混元渡劫五个品阶，抵挡效果依次递增。"
+				"在炼丹台炼制；品阶只看炼丹师等阶，与服用者境界无关。"
+			]
+			icon: "xiaoye_more_pills:yingjie_immortal"
+			id: "2E460A9618949A23"
+			rewards: [
+				{
+					count: 10
+					id: "4EA9877AF376BC25"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "310A853EEC9A72F2"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "01F72B0A43C20F56"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "渡劫保命"
+			tasks: [
+				{
+					id: "134B8DB4B18FBDB1"
+					item: "xiaoye_more_pills:yingjie_low"
+					type: "item"
+				}
+				{
+					id: "1E2ED6CB6470FF1F"
+					item: "xiaoye_more_pills:yingjie_mid"
+					type: "item"
+				}
+				{
+					id: "57E485B6761978DD"
+					item: "xiaoye_more_pills:yingjie_high"
+					type: "item"
+				}
+				{
+					id: "4F859933FDF0A45F"
+					item: "xiaoye_more_pills:yingjie_supreme"
+					type: "item"
+				}
+				{
+					id: "7A491992AC78F130"
+					item: "xiaoye_more_pills:yingjie_immortal"
+					type: "item"
+				}
+			]
+			title: "应劫丹"
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"长按右键服下，获得伤害减免，持续三十秒。"
+				"不可叠加，低品阶无法覆盖高品阶——先用低阶试手，留高阶救急。"
+				"下品、中品、上品、极品、不灭金身五个品阶。"
+			]
+			icon: "xiaoye_more_pills:jingang_immortal"
+			id: "1AEE5633031A50C4"
+			rewards: [
+				{
+					count: 8
+					id: "046260B730835A5D"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "69FA541C228A3129"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "158D010169FA0C18"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "三十息不坏"
+			tasks: [
+				{
+					id: "64E752CC93A9B8B6"
+					item: "xiaoye_more_pills:jingang_low"
+					type: "item"
+				}
+				{
+					id: "7A674D0A5FD11A32"
+					item: "xiaoye_more_pills:jingang_mid"
+					type: "item"
+				}
+				{
+					id: "3312422E1724CD23"
+					item: "xiaoye_more_pills:jingang_high"
+					type: "item"
+				}
+				{
+					id: "505BDD8F4ED3D99E"
+					item: "xiaoye_more_pills:jingang_supreme"
+					type: "item"
+				}
+				{
+					id: "79DED9F207D3B36C"
+					item: "xiaoye_more_pills:jingang_immortal"
+					type: "item"
+				}
+			]
+			title: "金刚护体丹"
+			x: 3.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"长按右键服下，持续获得修为，期间突破概率 +5%。"
+				"药效结束后会虚弱 II 并灵气枯竭十五秒，宜在安全处服用。"
+				"成品、上品、极品三档；中品产出成品，仙品产出极品。"
+			]
+			icon: "xiaoye_more_pills:taiqing_supreme"
+			id: "5384277DF115C50B"
+			rewards: [
+				{
+					count: 16
+					id: "5B0E142B86543B81"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "38BF8CC279B58A73"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7DF3BAE7D3F28783"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "悟道有险"
+			tasks: [
+				{
+					id: "0519CC60AF889325"
+					item: "xiaoye_more_pills:taiqing_low"
+					type: "item"
+				}
+				{
+					id: "20B81D7F8E9E7BB8"
+					item: "xiaoye_more_pills:taiqing_high"
+					type: "item"
+				}
+				{
+					id: "4718BFC22104237A"
+					item: "xiaoye_more_pills:taiqing_supreme"
+					type: "item"
+				}
+			]
+			title: "太清悟道丹"
+			x: 6.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"长按右键服下，增加正邪值。"
+				"正邪值影响正道与魔道的取舍，与血道、魔道路线互为参照。"
+				"正品、上品、极品三档；中品产出正品，仙品产出极品。"
+			]
+			icon: "xiaoye_more_pills:zhengdao_supreme"
+			id: "3F28BBFA4DEE94F9"
+			rewards: [
+				{
+					count: 12
+					id: "73F4A1FCFBABB9CE"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "56044763FE91DB4F"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "495209BDC2EE0C2F"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "正邪之间"
+			tasks: [
+				{
+					id: "1E2F7747DB924E81"
+					item: "xiaoye_more_pills:zhengdao_low"
+					type: "item"
+				}
+				{
+					id: "5804ABBEC2B8C1C5"
+					item: "xiaoye_more_pills:zhengdao_high"
+					type: "item"
+				}
+				{
+					id: "61796AC41055AB62"
+					item: "xiaoye_more_pills:zhengdao_supreme"
+					type: "item"
+				}
+			]
+			title: "正道丹"
+			x: 9.0d
+			y: -10.0d
+		}
+		{
+			description: [
+				"仙级换骨丹：五秒脱胎换骨后随机升阶体质，仅限人族。"
+				"天道重塑丹：八秒后随机重塑体质，仅限人族，炼气境承受不住。"
+				"生生不息丹：每秒回复一千点生命，持续十秒。"
+				"气运塑体丹只能靠灵界行商交易，升仙丹为创造限定，二者不作要求。"
+			]
+			icon: "xiaoye_more_pills:huangu"
+			id: "0286736A41F3E552"
+			rewards: [
+				{
+					count: 4
+					id: "4895959AADFE001C"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "75B178D6D6FFB893"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "76D4D9B1CAC733F4"
+					item: "xiaoxiang_cultivation:dao_trace"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "脱胎换骨"
+			tasks: [
+				{
+					id: "1314C9941BD8251E"
+					item: "xiaoye_more_pills:huangu"
+					type: "item"
+				}
+				{
+					id: "3C0EEA6699181B1D"
+					item: "xiaoye_more_pills:tiandao"
+					type: "item"
+				}
+				{
+					id: "71F01D9F97E90B27"
+					item: "xiaoye_more_pills:shengsheng"
+					type: "item"
+				}
+			]
+			title: "仙品丹药"
+			x: 12.0d
+			y: -10.0d
+		}
+	]
+	title: "§6丹道"
+}

@@ -1,0 +1,542 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000021"
+	group: "4AEE09ADE17DA4C7"
+	icon: "xiaoxiang_cultivation:technique_book_primordial_taixu_sword"
+	id: "717EA39C53AD07E6"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】桃华剑藏"
+				"【推荐】合体＋"
+				"【产出】剑术、剑意"
+				"【提示】本章共 12 关，入口关「听剑人」；分支与收集关可后补，不阻断下一章。"
+				"出生身份选择「听剑人」：不问山门来处，只以一剑问天。"
+				"携铁剑与《御霄剑经》入世，初始领悟并装备下品功法；由一线寒芒，逐阶衍化凌天剑海。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "48444E2E8F283DE2"
+			rewards: [
+				{
+					count: 16
+					id: "0788AC129198DEB3"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7933A517A8F9B5DA"
+					item: "xiaoxiang_cultivation:technique_book_fragment"
+					type: "item"
+				}
+				{
+					id: "4FB48BB32FB0480C"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "六道命途之一"
+			tasks: [{
+				id: "4DAD3C8E6DB7067E"
+				stage: "sword_identity_taixu"
+				type: "gamestage"
+			}]
+			title: "听剑人"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"听剑人专属体质：剑系法术伤害 +50%，修炼效率 +50%，最大灵气／仙力 +20%。"
+				"初始领悟下品《御霄剑经》，不跳过功法进阶；进阶熟练度独立保存。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:amethyst_shard"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1F1940D3AAAFBC15"
+			rewards: [
+				{
+					count: 16
+					id: "7DFB29923F0D7217"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "345C0D45BBD4E0A4"
+					item: "xiaoxiang_cultivation:technique_book_fragment"
+					type: "item"
+				}
+				{
+					id: "4DD36B518712DD25"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑胎天成"
+			tasks: [{
+				id: "6317B2832D15F485"
+				stage: "sword_body_taixu"
+				type: "gamestage"
+			}]
+			title: "无相剑胎"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"功法书在工作台合成：书 + 铁剑 + 紫水晶碎片。"
+				"装备后击杀生物获得剑意，沿七阶升品并自动领悟二十五式剑术。"
+			]
+			icon: {
+				Count: 1
+				id: "xiaoxiang_cultivation:technique_book_primordial_taixu_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "608041BB4A6A16F0"
+			rewards: [
+				{
+					count: 8
+					id: "48EA90D579391C35"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6DAEF2CCBC9E4478"
+					item: "xiaoxiang_cultivation:technique_book_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "七阶成长剑道"
+			tasks: [{
+				id: "518374D23E3D4174"
+				item: "xiaoxiang_cultivation:technique_book_primordial_taixu_sword"
+				type: "item"
+			}]
+			title: "御霄剑经"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["608041BB4A6A16F0"]
+			description: [
+				"一阶剑意：出剑已有锋芒，可支撑最初几式。"
+				"御霄剑经的进阶熟练度达到对应阶位后确认。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:nether_star"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "79C748F9B3D83EAC"
+			rewards: [
+				{
+					count: 8
+					id: "09ACF9CBD1E4751E"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7080AA513C68ADCA"
+					item: "xiaoxiang_cultivation:xuan_iron"
+					type: "item"
+				}
+				{
+					id: "314C5440536FBE84"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 1 阶"
+			tasks: [{
+				id: "04083244CE918989"
+				stage: "sword_taixu_stage1_m0"
+				type: "gamestage"
+			}]
+			title: "剑意·初凝"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79C748F9B3D83EAC"]
+			description: [
+				"三阶剑意：剑势连绵，可驾驭中段剑术。"
+				"御霄剑经的进阶熟练度达到对应阶位后确认。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:nether_star"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4DF2415DB86F7017"
+			rewards: [
+				{
+					count: 6
+					id: "15785BBE7E803FD1"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "00700048BE194993"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					id: "4575D705B101613A"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 3 阶"
+			tasks: [{
+				id: "76A5A01A92D3D497"
+				stage: "sword_taixu_stage3_m400"
+				type: "gamestage"
+			}]
+			title: "剑意·渐深"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DF2415DB86F7017"]
+			description: [
+				"五阶剑意：剑意入玄，高阶剑术渐次解锁。"
+				"御霄剑经的进阶熟练度达到对应阶位后确认。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:nether_star"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4C0B3F164FADECF2"
+			rewards: [
+				{
+					count: 10
+					id: "60AA469F9112F2A3"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B25D20EF679A5D6"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "3558258EC73863EA"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 5 阶"
+			tasks: [{
+				id: "2FE0283ED30DBB04"
+				stage: "sword_taixu_stage5_m6400"
+				type: "gamestage"
+			}]
+			title: "剑意·通玄"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C0B3F164FADECF2"]
+			description: [
+				"七阶剑意：二十五式尽数领悟，剑海自成。"
+				"御霄剑经的进阶熟练度达到对应阶位后确认。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:nether_star"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7BB95E2437899258"
+			rewards: [
+				{
+					count: 4
+					id: "7370DF65F63EDF71"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0BC06654C116F833"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "4B33E330DBE0FA29"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 7 阶"
+			tasks: [{
+				id: "305ACD5FFDCE6657"
+				stage: "sword_taixu_stage7_m100000"
+				type: "gamestage"
+			}]
+			title: "剑意·圆满"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"已领悟：惊鸿过隙、回雪千锋、青萍起浪、流光折锋、叠影连斩、雷霆剑域、大江奔剑、十方追命。"
+				"御霄剑经随阶位自动领悟剑术，无需额外法术书。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1B924E908601BFF0"
+			rewards: [
+				{
+					count: 12
+					id: "28417B9AFE767388"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7E2CCA38E1D0C246"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					id: "1CEE74F8149A0C5E"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 1~8 式"
+			tasks: [{
+				id: "587914A545E4008E"
+				stage: "sword_taixu_arts_8"
+				type: "gamestage"
+			}]
+			title: "剑术·前八式"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B924E908601BFF0"]
+			description: [
+				"已领悟：千山递锋、天翎纵剑、七曜追日、云裂千重、天枢归一、垂天落瀑、两仪分天、横天一线。"
+				"御霄剑经随阶位自动领悟剑术，无需额外法术书。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1F2D35849E2D6F29"
+			rewards: [
+				{
+					count: 8
+					id: "51773C9293E4C16A"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55458D764CBF92BD"
+					item: "xiaoxiang_cultivation:demon_core_tier_4"
+					type: "item"
+				}
+				{
+					id: "749C94D98986E474"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 9~16 式"
+			tasks: [{
+				id: "14361AA3055C961E"
+				stage: "sword_taixu_arts_16"
+				type: "gamestage"
+			}]
+			title: "剑术·中八式"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1F2D35849E2D6F29"]
+			description: [
+				"已领悟：诛天问道、星沉剑海、剑开万象、太虚剑胎、群岳镇世、一剑开天门、万剑归宗、九天倒悬、御剑巡霄。"
+				"御霄剑经随阶位自动领悟剑术，无需额外法术书。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "54DC182F43BF4EB8"
+			rewards: [
+				{
+					count: 4
+					id: "66869E6EF7045A0F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "276FBC84D845A12F"
+					item: "xiaoxiang_cultivation:demon_core_tier_5"
+					type: "item"
+				}
+				{
+					id: "1A88096A7EC1F913"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "第 17~25 式"
+			tasks: [{
+				id: "5B19888E1D67EFA8"
+				stage: "sword_taixu_arts_25"
+				type: "gamestage"
+			}]
+			title: "剑术·后九式"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["54DC182F43BF4EB8"]
+			description: [
+				"在玄辰星域（外太空）中御剑行走。"
+				"外太空由任意世界向上飞至 Y=4096 进入。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2B54067E4C07A65B"
+			rewards: [
+				{
+					count: 6
+					id: "759716428B1AA644"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6A960C622CF2CBEA"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑出天外"
+			tasks: [{
+				dimension: "primordial_xiaoxiang_bridge:outer_space"
+				id: "68AC6CC528E8EA94"
+				type: "dimension"
+			}]
+			title: "御剑巡霄"
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B54067E4C07A65B"]
+			description: [
+				"听剑人路线达成：无相剑胎 + 御霄剑经七阶 + 二十五式剑术尽数领悟。"
+				"从此一念之间，剑海随行。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:dragon_breath"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6FC10747B85B11CF"
+			rewards: [
+				{
+					count: 10
+					id: "2FCC70E5BE115FEA"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "75DA671D25589040"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "28609720478B1F71"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑道大成"
+			tasks: [{
+				id: "550F8A5AEC4D81C5"
+				stage: "sword_taixu_complete"
+				type: "gamestage"
+			}]
+			title: "剑海无量"
+			x: 12.0d
+			y: 6.0d
+		}
+	]
+	title: "§b听剑问道"
+}

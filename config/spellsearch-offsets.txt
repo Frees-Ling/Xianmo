@@ -1,0 +1,6 @@
+# v2
+# 搜索栏位置偏移（left/right=x, up/down=y）
+SPELLS.x=155
+SPELLS.y=74
+TECHNIQUES.x=152
+TECHNIQUES.y=-19

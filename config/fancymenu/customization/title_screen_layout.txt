@@ -1,0 +1,538 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1795251011391
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:219e7887-2d48-4614-b83b-59dfc2773151-1795251011391] = [groups:][instances:]
+}
+
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/xianmo_home_bg.apng
+  slide = false
+  repeat_texture = false
+  background_type = image
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_panel_buttons3.apng
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_panel_buttons
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 20
+  y = -190
+  width = 300
+  height = 150
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = efb48781-71f8-4f14-9cab-6a8b5ccd96ce-1795251011391
+  [loading_requirement_container_meta:efb48781-71f8-4f14-9cab-6a8b5ccd96ce-1795251011391] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_title.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_title
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 20
+  y = 8
+  width = 320
+  height = 98
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 855982a9-dcc6-4d80-b056-2c726b13a2ea-1795251011391
+  [loading_requirement_container_meta:855982a9-dcc6-4d80-b056-2c726b13a2ea-1795251011391] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_subtitle.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_subtitle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 30
+  y = 112
+  width = 230
+  height = 38
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 1c8d3970-4f4b-40a3-a4e0-ae91d448fdcc-1795251011391
+  [loading_requirement_container_meta:1c8d3970-4f4b-40a3-a4e0-ae91d448fdcc-1795251011391] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_slogan.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_slogan
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 20
+  y = 158
+  width = 300
+  height = 70
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 87add6ce-d70e-4675-9894-8b41b83ea6f4-1795251011391
+  [loading_requirement_container_meta:87add6ce-d70e-4675-9894-8b41b83ea6f4-1795251011391] = [groups:][instances:]
+}
+
+
+
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_panel_poem.apng
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_panel_poem
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-right
+  x = -240
+  y = 10
+  width = 225
+  height = 83
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 0e292e1c-d2ab-4a04-b236-62f84a448496-1795251011391
+  [loading_requirement_container_meta:0e292e1c-d2ab-4a04-b236-62f84a448496-1795251011391] = [groups:][instances:]
+}
+
+element {
+  source = [source:local]/config/fancymenu/assets/xianmo_poem.png
+  repeat_texture = false
+  nine_slice_texture = false
+  element_type = image
+  instance_identifier = xianmo_poem_text
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-right
+  x = -236
+  y = 14
+  width = 217
+  height = 76
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = e78f829c-e8f9-4cb4-880f-f0d431ea54eb-1795251011391
+  [loading_requirement_container_meta:e78f829c-e8f9-4cb4-880f-f0d431ea54eb-1795251011391] = [groups:][instances:]
+}
+
+
+vanilla_button {
+  button_element_executable_block_identifier = db5ad7af-74c9-4f94-9309-5e38cc621220
+  [executable_block:db5ad7af-74c9-4f94-9309-5e38cc621220][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 50
+  y = -187
+  width = 240
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 11520bc4-251d-4c06-8cfd-860deb689488-1795251011391
+  [loading_requirement_container_meta:11520bc4-251d-4c06-8cfd-860deb689488-1795251011391] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  label = 
+  hoverlabel = 
+  label_base_color = #00000000
+  label_hover_color = #00000000
+  backgroundnormal = [source:local]/config/fancymenu/assets/xianmo_btn_single.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/xianmo_btn_single_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/xianmo_btn_single_inactive.png
+  transparent_background = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 410c68bd-3c80-4789-999d-a94f421f7321
+  [executable_block:410c68bd-3c80-4789-999d-a94f421f7321][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 50
+  y = -157
+  width = 240
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = e4f1e9ab-d859-407c-94aa-b3a2cdeecf14-1795251011391
+  [loading_requirement_container_meta:e4f1e9ab-d859-407c-94aa-b3a2cdeecf14-1795251011391] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  label = 
+  hoverlabel = 
+  label_base_color = #00000000
+  label_hover_color = #00000000
+  backgroundnormal = [source:local]/config/fancymenu/assets/xianmo_btn_multi.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/xianmo_btn_multi_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/xianmo_btn_multi_inactive.png
+  transparent_background = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 2eaf14d4-7a38-4ed8-b28f-f0e4910bed56
+  [executable_block:2eaf14d4-7a38-4ed8-b28f-f0e4910bed56][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 50
+  y = -127
+  width = 240
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 47e8c1a9-6133-48d8-b2da-d04e86363ab5-1795251011391
+  [loading_requirement_container_meta:47e8c1a9-6133-48d8-b2da-d04e86363ab5-1795251011391] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  label = 
+  hoverlabel = 
+  label_base_color = #00000000
+  label_hover_color = #00000000
+  backgroundnormal = [source:local]/config/fancymenu/assets/xianmo_btn_mods.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/xianmo_btn_mods_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/xianmo_btn_mods_inactive.png
+  transparent_background = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = 5c578982-5038-4393-bfe0-ad815f68ff6a
+  [executable_block:5c578982-5038-4393-bfe0-ad815f68ff6a][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 50
+  y = -97
+  width = 240
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 0124c506-c2c1-4026-a969-0c415f32bc9d-1795251011391
+  [loading_requirement_container_meta:0124c506-c2c1-4026-a969-0c415f32bc9d-1795251011391] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  label = 
+  hoverlabel = 
+  label_base_color = #00000000
+  label_hover_color = #00000000
+  backgroundnormal = [source:local]/config/fancymenu/assets/xianmo_btn_options.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/xianmo_btn_options_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/xianmo_btn_options_inactive.png
+  transparent_background = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = b81f78c7-2f5f-4660-8659-4137530397f5
+  [executable_block:b81f78c7-2f5f-4660-8659-4137530397f5][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = true
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-left
+  x = 50
+  y = -67
+  width = 240
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 03fe54ca-03d2-423b-bc4d-6a929fb14ab5-1795251011391
+  [loading_requirement_container_meta:03fe54ca-03d2-423b-bc4d-6a929fb14ab5-1795251011391] = [groups:][instances:]
+  is_hidden = false
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+  label = 
+  hoverlabel = 
+  label_base_color = #00000000
+  label_hover_color = #00000000
+  backgroundnormal = [source:local]/config/fancymenu/assets/xianmo_btn_quit.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/xianmo_btn_quit_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/xianmo_btn_quit_inactive.png
+  transparent_background = false
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = fc7b9d1a-0467-4239-85ac-ece20bda4928
+  [executable_block:fc7b9d1a-0467-4239-85ac-ece20bda4928][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 1d9bb5ed-c887-40ca-bac4-86c3f038c573-1795251011391
+  [loading_requirement_container_meta:1d9bb5ed-c887-40ca-bac4-86c3f038c573-1795251011391] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = afe8c158-dfd4-47f7-8e63-a4675e99a9fc
+  [executable_block:afe8c158-dfd4-47f7-8e63-a4675e99a9fc][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = a3bd1f9c-c64f-427f-b057-831db8db5ea3-1795251011391
+  [loading_requirement_container_meta:a3bd1f9c-c64f-427f-b057-831db8db5ea3-1795251011391] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+vanilla_button {
+  button_element_executable_block_identifier = bdd3e4df-ef9a-4084-b805-895892986c6a
+  [executable_block:bdd3e4df-ef9a-4084-b805-895892986c6a][type:generic] = [executables:]
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  nine_slice_custom_background = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  navigatable = false
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 2551dd7e-2877-4a13-be5c-6dc24b1dac31-1795251011391
+  [loading_requirement_container_meta:2551dd7e-2877-4a13-be5c-6dc24b1dac31-1795251011391] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = -1
+  nine_slice_slider_handle = false
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+deep_element {
+  element_type = title_screen_logo
+  instance_identifier = deep:title_screen_logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 0
+  y = 0
+  width = 100
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = b017ece2-d7a3-4ea5-9feb-9fe12a32ec06-1795251011391
+  [loading_requirement_container_meta:b017ece2-d7a3-4ea5-9feb-9fe12a32ec06-1795251011391] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_splash
+  instance_identifier = deep:title_screen_splash
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 0
+  y = 0
+  width = 100
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 7c863319-2c07-48ce-b0b5-ca5d62ed7088-1795251011391
+  [loading_requirement_container_meta:7c863319-2c07-48ce-b0b5-ca5d62ed7088-1795251011391] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_branding
+  instance_identifier = deep:title_screen_branding
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 0
+  y = 0
+  width = 100
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = b3dc69e6-1ecc-4b07-bcc1-7af75c49cb14-1795251373837
+  [loading_requirement_container_meta:b3dc69e6-1ecc-4b07-bcc1-7af75c49cb14-1795251373837] = [groups:][instances:]
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_realms_notification
+  instance_identifier = deep:title_screen_realms_notification
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 0
+  y = 0
+  width = 100
+  height = 30
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 2a116b56-e96d-497a-b3c8-007adb0014a0-1795251373837
+  [loading_requirement_container_meta:2a116b56-e96d-497a-b3c8-007adb0014a0-1795251373837] = [groups:][instances:]
+  is_hidden = true
+}

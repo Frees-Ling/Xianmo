@@ -1,0 +1,184 @@
+Compiled from "StageTask.java"
+public class dev.ftb.mods.ftbquests.quest.task.StageTask extends dev.ftb.mods.ftbquests.quest.task.AbstractBooleanTask {
+  private java.lang.String stage;
+
+  public dev.ftb.mods.ftbquests.quest.task.StageTask(long, dev.ftb.mods.ftbquests.quest.Quest);
+    Code:
+       0: aload_0
+       1: lload_1
+       2: aload_3
+       3: invokespecial #18                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask."<init>":(JLdev/ftb/mods/ftbquests/quest/Quest;)V
+       6: aload_0
+       7: ldc           #20                 // String
+       9: putfield      #22                 // Field stage:Ljava/lang/String;
+      12: return
+
+  public dev.ftb.mods.ftbquests.quest.task.TaskType getType();
+    Code:
+       0: getstatic     #34                 // Field dev/ftb/mods/ftbquests/quest/task/TaskTypes.STAGE:Ldev/ftb/mods/ftbquests/quest/task/TaskType;
+       3: areturn
+
+  public void writeData(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #39                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask.writeData:(Lnet/minecraft/nbt/CompoundTag;)V
+       5: aload_1
+       6: ldc           #40                 // String stage
+       8: aload_0
+       9: getfield      #22                 // Field stage:Ljava/lang/String;
+      12: invokevirtual #46                 // Method net/minecraft/nbt/CompoundTag.m_128359_:(Ljava/lang/String;Ljava/lang/String;)V
+      15: return
+
+  public void readData(net.minecraft.nbt.CompoundTag);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #50                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask.readData:(Lnet/minecraft/nbt/CompoundTag;)V
+       5: aload_0
+       6: aload_1
+       7: ldc           #40                 // String stage
+       9: invokevirtual #54                 // Method net/minecraft/nbt/CompoundTag.m_128461_:(Ljava/lang/String;)Ljava/lang/String;
+      12: putfield      #22                 // Field stage:Ljava/lang/String;
+      15: return
+
+  public void writeNetData(net.minecraft.network.FriendlyByteBuf);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #59                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask.writeNetData:(Lnet/minecraft/network/FriendlyByteBuf;)V
+       5: aload_1
+       6: aload_0
+       7: getfield      #22                 // Field stage:Ljava/lang/String;
+      10: sipush        32767
+      13: invokevirtual #65                 // Method net/minecraft/network/FriendlyByteBuf.m_130072_:(Ljava/lang/String;I)Lnet/minecraft/network/FriendlyByteBuf;
+      16: pop
+      17: return
+
+  public void readNetData(net.minecraft.network.FriendlyByteBuf);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #69                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask.readNetData:(Lnet/minecraft/network/FriendlyByteBuf;)V
+       5: aload_0
+       6: aload_1
+       7: sipush        32767
+      10: invokevirtual #73                 // Method net/minecraft/network/FriendlyByteBuf.m_130136_:(I)Ljava/lang/String;
+      13: putfield      #22                 // Field stage:Ljava/lang/String;
+      16: return
+
+  public void fillConfigGroup(dev.ftb.mods.ftblibrary.config.ConfigGroup);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokespecial #82                 // Method dev/ftb/mods/ftbquests/quest/task/AbstractBooleanTask.fillConfigGroup:(Ldev/ftb/mods/ftblibrary/config/ConfigGroup;)V
+       5: aload_1
+       6: ldc           #40                 // String stage
+       8: aload_0
+       9: getfield      #22                 // Field stage:Ljava/lang/String;
+      12: aload_0
+      13: invokedynamic #101,  0            // InvokeDynamic #0:accept:(Ldev/ftb/mods/ftbquests/quest/task/StageTask;)Ljava/util/function/Consumer;
+      18: ldc           #20                 // String
+      20: invokevirtual #107                // Method dev/ftb/mods/ftblibrary/config/ConfigGroup.addString:(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Consumer;Ljava/lang/String;)Ldev/ftb/mods/ftblibrary/config/StringConfig;
+      23: ldc           #109                // String ftbquests.task.ftbquests.gamestage
+      25: invokevirtual #115                // Method dev/ftb/mods/ftblibrary/config/StringConfig.setNameKey:(Ljava/lang/String;)Ldev/ftb/mods/ftblibrary/config/ConfigValue;
+      28: pop
+      29: return
+
+  public net.minecraft.network.chat.MutableComponent getAltTitle();
+    Code:
+       0: ldc           #109                // String ftbquests.task.ftbquests.gamestage
+       2: invokestatic  #124                // InterfaceMethod net/minecraft/network/chat/Component.m_237115_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+       5: ldc           #126                // String :
+       7: invokevirtual #131                // Method net/minecraft/network/chat/MutableComponent.m_130946_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      10: aload_0
+      11: getfield      #22                 // Field stage:Ljava/lang/String;
+      14: invokestatic  #134                // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      17: getstatic     #140                // Field net/minecraft/ChatFormatting.YELLOW:Lnet/minecraft/ChatFormatting;
+      20: invokevirtual #144                // Method net/minecraft/network/chat/MutableComponent.m_130940_:(Lnet/minecraft/ChatFormatting;)Lnet/minecraft/network/chat/MutableComponent;
+      23: invokevirtual #148                // Method net/minecraft/network/chat/MutableComponent.m_7220_:(Lnet/minecraft/network/chat/Component;)Lnet/minecraft/network/chat/MutableComponent;
+      26: areturn
+
+  public int autoSubmitOnPlayerTick();
+    Code:
+       0: bipush        20
+       2: ireturn
+
+  public boolean canSubmit(dev.ftb.mods.ftbquests.quest.TeamData, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: getstatic     #160                // Field dev/ftb/mods/ftblibrary/integration/stages/StageHelper.INSTANCE:Ldev/ftb/mods/ftblibrary/integration/stages/StageHelper;
+       3: invokevirtual #164                // Method dev/ftb/mods/ftblibrary/integration/stages/StageHelper.getProvider:()Ldev/ftb/mods/ftblibrary/integration/stages/StageProvider;
+       6: aload_2
+       7: aload_0
+       8: getfield      #22                 // Field stage:Ljava/lang/String;
+      11: invokeinterface #170,  3          // InterfaceMethod dev/ftb/mods/ftblibrary/integration/stages/StageProvider.has:(Lnet/minecraft/world/entity/player/Player;Ljava/lang/String;)Z
+      16: ireturn
+
+  public static void checkStages(net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: getstatic     #179                // Field dev/ftb/mods/ftbquests/quest/ServerQuestFile.INSTANCE:Ldev/ftb/mods/ftbquests/quest/ServerQuestFile;
+       3: ifnull        13
+       6: aload_0
+       7: invokestatic  #185                // Method dev/architectury/hooks/level/entity/PlayerHooks.isFake:(Lnet/minecraft/world/entity/player/Player;)Z
+      10: ifeq          17
+      13: aconst_null
+      14: goto          24
+      17: getstatic     #179                // Field dev/ftb/mods/ftbquests/quest/ServerQuestFile.INSTANCE:Ldev/ftb/mods/ftbquests/quest/ServerQuestFile;
+      20: aload_0
+      21: invokevirtual #189                // Method dev/ftb/mods/ftbquests/quest/ServerQuestFile.getOrCreateTeamData:(Lnet/minecraft/world/entity/Entity;)Ldev/ftb/mods/ftbquests/quest/TeamData;
+      24: astore_1
+      25: aload_1
+      26: ifnull        36
+      29: aload_1
+      30: invokevirtual #195                // Method dev/ftb/mods/ftbquests/quest/TeamData.isLocked:()Z
+      33: ifeq          37
+      36: return
+      37: getstatic     #179                // Field dev/ftb/mods/ftbquests/quest/ServerQuestFile.INSTANCE:Ldev/ftb/mods/ftbquests/quest/ServerQuestFile;
+      40: aload_0
+      41: aload_1
+      42: aload_0
+      43: invokedynamic #206,  0            // InvokeDynamic #1:run:(Ldev/ftb/mods/ftbquests/quest/TeamData;Lnet/minecraft/server/level/ServerPlayer;)Ljava/lang/Runnable;
+      48: invokevirtual #210                // Method dev/ftb/mods/ftbquests/quest/ServerQuestFile.withPlayerContext:(Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/Runnable;)V
+      51: return
+
+  public net.minecraft.network.chat.Component getAltTitle();
+    Code:
+       0: aload_0
+       1: invokevirtual #214                // Method getAltTitle:()Lnet/minecraft/network/chat/MutableComponent;
+       4: areturn
+
+  private static void lambda$checkStages$1(dev.ftb.mods.ftbquests.quest.TeamData, net.minecraft.server.level.ServerPlayer);
+    Code:
+       0: getstatic     #179                // Field dev/ftb/mods/ftbquests/quest/ServerQuestFile.INSTANCE:Ldev/ftb/mods/ftbquests/quest/ServerQuestFile;
+       3: invokevirtual #218                // Method dev/ftb/mods/ftbquests/quest/ServerQuestFile.getAllTasks:()Ljava/util/List;
+       6: invokeinterface #224,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      11: astore_2
+      12: aload_2
+      13: invokeinterface #229,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      18: ifeq          58
+      21: aload_2
+      22: invokeinterface #233,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      27: checkcast     #235                // class dev/ftb/mods/ftbquests/quest/task/Task
+      30: astore_3
+      31: aload_3
+      32: instanceof    #2                  // class dev/ftb/mods/ftbquests/quest/task/StageTask
+      35: ifeq          55
+      38: aload_0
+      39: aload_3
+      40: invokevirtual #239                // Method dev/ftb/mods/ftbquests/quest/task/Task.getQuest:()Ldev/ftb/mods/ftbquests/quest/Quest;
+      43: invokevirtual #243                // Method dev/ftb/mods/ftbquests/quest/TeamData.canStartTasks:(Ldev/ftb/mods/ftbquests/quest/Quest;)Z
+      46: ifeq          55
+      49: aload_3
+      50: aload_0
+      51: aload_1
+      52: invokevirtual #246                // Method dev/ftb/mods/ftbquests/quest/task/Task.submitTask:(Ldev/ftb/mods/ftbquests/quest/TeamData;Lnet/minecraft/server/level/ServerPlayer;)V
+      55: goto          12
+      58: return
+
+  private void lambda$fillConfigGroup$0(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #22                 // Field stage:Ljava/lang/String;
+       5: return
+}

@@ -1,0 +1,14 @@
+
+[tribulation]
+	#Warning phase length in ticks before the first bolt lands.
+	#200 = 10 seconds.
+	#Range: 0 ~ 72000
+	warningTicks = 200
+	#Percent of max qi kept while the dao foundation is cracked.
+	#Range: 10 ~ 100
+	crackQiPercent = 70
+	#How many game days the dao foundation crack lasts.
+	#24000 ticks == 1 game day.
+	#Range: 1 ~ 30
+	crackDays = 3
+

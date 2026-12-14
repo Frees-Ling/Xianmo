@@ -1,0 +1,43 @@
+
+[general]
+	#总开关。关掉后本附属模组完全不介入，可用于实机对照。
+	enabled = true
+	#每次实际清理时输出一条日志（NPC 名 / 旧好感度 / 触发来源）。
+	logActions = false
+	#同时清掉 NPC 的 MoralityTarget252 记忆（主模组记住「该打这个人」的键）。
+	#主模组自己的 clearHostilityTowardPlayer 不清这个键，所以默认清。
+	clearMoralityTargetMemory = true
+
+[creative]
+	#玩家处于创造模式时，清空周围修士 NPC 对他的交战状态。
+	enabled = true
+	#是否回抬好感度。创造模式下 NPC 本来就不会新索敌，真正卡住交易的是好感度 < -10；
+	#关掉本项后创造模式只能清 10 秒的挨打窗口，基本没有效果。
+	raiseFavorability = true
+	#好感度回抬到的下限。判据是「< -10 才算敌对」，所以 -10 就够；默认 -9 留 1 点余量。
+	favorabilityFloor = -9
+	#清理半径（格），只处理该范围内的修士 NPC。
+	radius = 64.0
+	#巡检间隔（刻）。20 刻 = 1 秒。
+	intervalTicks = 10
+	#是否连「宗门敌对（通缉 / 攻山 / 偷仓库）」一起清。默认关闭：那是合法玩法债，清了等于洗白。
+	clearSectEnemy = false
+
+[death]
+	#玩家死亡后清空死亡地点周围修士 NPC 对他的交战状态。
+	enabled = true
+	#死亡后是否同样回抬好感度（不抬的话主模组已清过临时交战，本附属等于空转）。
+	raiseFavorability = true
+	#好感度回抬到的下限，口径同 creative.favorabilityFloor。
+	favorabilityFloor = -9
+	#以死亡坐标为圆心的清理半径（格）。
+	radius = 96.0
+	#死亡后是否清宗门敌对。默认关闭，理由同 creative.clearSectEnemy。
+	clearSectEnemy = false
+	#死亡后是否让原版 / 其它模组的敌对生物也放弃目标（它们不参与交易，只是会继续追）。
+	clearVanillaMonsters = true
+	#重生后再兜一次（只对走原版真死路线的玩家有意义）。
+	respawnRebound = true
+	#重生后延迟多少刻再兜一次。
+	respawnReboundDelayTicks = 100
+

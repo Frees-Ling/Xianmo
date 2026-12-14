@@ -1,0 +1,22 @@
+
+#妖兽图鉴 配置
+[yaoshou]
+	#是否允许妖兽自然刷新
+	spawnEnabled = true
+	#自然刷新权重倍率（1.0 = 默认，0.5 = 减半，2.0 = 翻倍）
+	#Range: 0.1 ~ 10.0
+	spawnWeightMultiplier = 1.0
+	#是否启用「高阶物种比玩家境界高时降权」
+	tierRarityEnabled = true
+	#是否启用兽潮
+	beastTideEnabled = true
+	#精英妖兽出现概率（0~1，默认 0.12）；装了 Infernal Mobs 时会自动再乘 0.35
+	#Range: 0.0 ~ 1.0
+	eliteChance = 0.12
+	#主世界自然刷新妖兽的修为上限（小阶，1~20；默认 16 = 元婴大圆满）。召唤/刷怪蛋生成的 BOSS 不受此限制
+	#Range: 1 ~ 20
+	overworldRealmCap = 16
+	#妖兽在世界里能达到的最高小阶（默认 20 = 化神大圆满）
+	#Range: 1 ~ 20
+	worldRealmCap = 20
+

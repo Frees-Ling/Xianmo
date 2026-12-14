@@ -1,0 +1,66 @@
+
+#境界差伤害修正 / Realm-gap damage modifier.
+#低境界打高境界 = 减伤；高境界打低境界 = 增伤；减伤永远不会到 100%。
+#Attacking upwards reduces damage, attacking downwards increases it.
+[realm_damage]
+	#总开关 / master switch.
+	enabled = true
+	#玩家作为攻击者或受击者时生效 / applies when either side is a player.
+	affect_players = true
+	#所有带修为的生物都生效：修仙 NPC、游方修士、妖兽/灵兽（白蛇、饕餮、猫妖、蛟人、
+	#青龙、玄龟、雷兽等）、兵俑召唤物、女仆（需核心模组的女仆兼容）等。
+	#关闭后只有玩家之间生效。
+	#Every realm-bearing creature, not just NPCs: beasts, summons and maids included.
+	affect_cultivator_npcs = true
+	#true = 攻击者在自己境界里越靠前（如练气初期），实际差距越大，减伤更多；
+	#      例：练气初期打筑基初期 = 99%（练气大圆满打筑基初期才是 50%）。
+	#false = 只看对方境界：跨 1 个大境界 50%，再按对方小境界 +10%。
+	#true = the attacker's own sub-stage depth widens the gap.
+	count_attacker_sub_stage = true
+	#仙人之境(primordial_xiaoxiang_bridge)自带的指数级境界压制是否关闭，避免两套规则叠加。
+	#true = 由本附属接管减伤（推荐）；false = 两套规则同时生效。
+	#Disable the bridge mod's exponential realm suppression so both rules do not stack.
+	replace_bridge_realm_suppression = true
+	#调试用：每次应用减伤/增伤都写一行日志到 latest.log，格式 [RealmGap] 攻击者 -> 受击者 : 数值。
+	#开了就能确认妖兽、NPC、女仆是否真的吃到了这套规则。
+	#Debug: log one line per applied modifier.
+	log_applied_modifier = false
+
+	#--- 减伤（低打高）/ reduction, attacking upwards ---
+	[realm_damage.reduction]
+		#每高出一个大境界增加多少减伤（百分点）/ percent per higher major realm.
+		#Range: 0.0 ~ 1000.0
+		major_realm_reduction_percent = 50.0
+		#每高出一个小境界增加多少减伤（百分点）/ percent per higher minor stage.
+		#Range: 0.0 ~ 1000.0
+		minor_stage_reduction_percent = 10.0
+		#常规减伤上限（百分点）。默认 99：一个大境界差最多 99%，两个大境界差最高也是 99%。
+		#代码硬性把上限压在 99.99，填 100 也不会变成完全免伤。
+		#Normal cap. 99 = two realms above still leaves 1% damage.
+		#Range: 0.0 ~ 100.0
+		reduction_cap_percent = 99.0
+		#差距达到几个大境界时启用下面“深层”上限 / how many major realms count as a deep gap.
+		#Range: 1 ~ 20
+		deep_gap_threshold_realms = 3
+		#深层减伤上限（百分点）。默认 99.9：高出 3 个及以上大境界时几乎打不动，但仍会掉血。
+		#Deep-gap cap: 99.9% at three or more major realms.
+		#Range: 0.0 ~ 100.0
+		deep_gap_reduction_cap_percent = 99.9
+
+	#--- 增伤（高打低）/ bonus, attacking downwards ---
+	[realm_damage.bonus]
+		#每高出一个大境界增加多少伤害（百分点）。默认 30。
+		#例：筑基初期打练气大圆满 = +30%。
+		#Percent per higher major realm when hitting downwards.
+		#Range: 0.0 ~ 1000.0
+		major_realm_bonus_percent = 30.0
+		#每高出一个小境界再增加多少伤害（百分点）。默认 5。
+		#例：练气中期打练气初期 = +5%，筑基大圆满打练气初期 = +60%。
+		#Percent per higher minor stage.
+		#Range: 0.0 ~ 1000.0
+		minor_stage_bonus_percent = 5.0
+		#增伤总上限（百分点）。默认 300 = 最多 4 倍伤害；设 0 可彻底关闭增伤，设 99999 基本等于不限。
+		#Cap for the downward bonus. 300 = up to x4.
+		#Range: 0.0 ~ 100000.0
+		max_bonus_percent = 300.0
+

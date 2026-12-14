@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "xiaoxiang_cultivation:item/spell_book_magical_armor"
+  }
+}

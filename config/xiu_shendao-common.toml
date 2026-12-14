@@ -1,0 +1,28 @@
+
+#神道扩展 · 与本体（天命/洪荒 DLC）的境界兼容
+[bridge]
+	#总开关：关闭后本体会把神道玩家当作普通大道圣人（等效 majorRank 21）。
+	enabled = true
+	#每几个神道阶折算 +1 大境界。4 = 每序 +1（标准）；1 = 每阶 +1（激进）；0 = 不提升。
+	#Range: 0 ~ 32
+	tiersPerMajorRank = 4
+	#境界压制：影响伤害倍率、秒杀判定与免疫判定。
+	affectSuppression = true
+	#遁术速度上限（按境界给的速度）。
+	affectFlight = true
+	#每高出大道圣人 1 个等效大境界，遁速上限 +多少格/秒（本体 21 阶封顶 136）。
+	#Range: 0.0 ~ 256.0
+	flightBlocksPerRank = 16.0
+	#天命/洪荒星球系统的境界门槛。
+	affectNativeRealms = true
+
+#兼容修正（只影响其它附属的行为，不改本体数值）
+[compat]
+	#十一月的修仙附属 1.3.5：手持「始源」时会取消近战伤害。
+	#开启后，仅当主手不是始源、始源在副手时放行近战；主手持始源仍保持原样。
+	wandMeleePassthrough = true
+	#十一月的修仙附属 1.3.5：它的客户端每 tick 无条件 consumeClick()，把左键点击整个吃掉
+	#（空手/不拿始源也会导致打不到生物，但挖方块正常）。
+	#开启后，未手持始源时把点击还给原版；手持始源时保持原行为。
+	wandClickFix = true
+

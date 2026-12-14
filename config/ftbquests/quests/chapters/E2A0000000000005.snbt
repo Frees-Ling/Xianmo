@@ -1,0 +1,698 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000005"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:lodestone"
+	id: "04A89DA7972057FE"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】筑基"
+				"【推荐】筑基—元婴"
+				"【产出】宗门身份、宗门征伐、小夜宗门支线"
+				"【提示】本章共 20 关，入口关「寻宗访道」；分支与收集关可后补，不阻断下一章。"
+				"野外生成的宗门各有传承与特产。"
+				"宗门令牌可让你被下一座生成的宗门承认外门弟子身份。"
+				"先逛一圈，选好心仪的宗门再拜师。"
+				"【判定】持有任意宗门令牌并交宗门核验（系统判定，令牌会被收取）。"
+			]
+			icon: "minecraft:paper"
+			id: "062D96DBCDF383BE"
+			rewards: [
+				{
+					count: 8
+					id: "4C968124BAD906F7"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "062D96DBCDF39001"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "仙门何处"
+			tasks: [{
+				consume_items: true
+				id: "10E8808D0F74FAF3"
+				item: "xiaoxiang_cultivation:sect_token"
+				type: "item"
+			}]
+			title: "寻宗访道"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["062D96DBCDF383BE"]
+			description: [
+				"找到宗门后，面见宗主或长老申请入宗。"
+				"成功后从杂役做起，别嫌起点低。"
+				"拿取宗门与隐居小屋的箱子会扣好感，扣多了会被打。"
+				"【判定】入宗后宗主发放个人宗门通行玉牌，持有即为已入宗门（系统判定）。"
+			]
+			icon: "minecraft:bell"
+			id: "28911DFB03470ADB"
+			rewards: [{
+				count: 8
+				id: "0AC853C3AEE1AA4B"
+				item: "farmersdelight:cooked_rice"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "从杂役做起"
+			tasks: [{
+				id: "29C75CB8A1545076"
+				stage: "sect_role_servant"
+				type: "gamestage"
+			}]
+			title: "拜见宗主"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28911DFB03470ADB"]
+			description: [
+				"承接宗门贡献任务，积累贡献与好感。"
+				"任务类型多样：采集、讨伐、送信皆有。"
+				"【判定】宗门委托以中品灵石结算，持有中品灵石 ×4 即视为完成过一次宗门贡献（系统判定）。"
+			]
+			icon: "minecraft:book"
+			id: "3C838A4346EBD02A"
+			rewards: [
+				{
+					count: 12
+					id: "2D9B9D40CA2E2A74"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3C838A4346EB9001"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "厚积才能薄发"
+			tasks: [{
+				id: "3B42A6B370099588"
+				stage: "sect_contribution_25"
+				type: "gamestage"
+			}]
+			title: "宗门贡献"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C838A4346EBD02A"]
+			description: [
+				"宗门职位：老祖→宗主→长老→真传→内门→外门→守山→杂役。"
+				"依贡献与好感逐级晋升，真传已是弟子顶点。"
+			]
+			icon: "minecraft:emerald"
+			id: "40D6A11C1077FBD9"
+			rewards: [
+				{
+					count: 2
+					id: "5FAA9EDA32800EF4"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "58AA21A988E0F10B"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "杂役到真传"
+			tasks: [{
+				id: "394CA4CBDDDBCDF0"
+				stage: "sect_role_direct_disciple"
+				type: "gamestage"
+			}]
+			title: "晋升之路"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40D6A11C1077FBD9"]
+			description: [
+				"成为 NPC 宗门的长老，一人之下。"
+				"再往上就得自己开宗立派了。"
+			]
+			icon: "minecraft:beacon"
+			id: "575F0623D96F6BDA"
+			rewards: [
+				{
+					id: "249DE5C59F8FA7A3"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "4F32BDDE462FE825"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "NPC宗门顶点"
+			tasks: [{
+				id: "08BD8F2CBBECBC96"
+				stage: "sect_role_elder"
+				type: "gamestage"
+			}]
+			title: "长老之位"
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["40D6A11C1077FBD9"]
+			description: [
+				"获得宗门核心，右键命名建宗、划定领地。"
+				"无宗门者可直接建宗，有宗门者需先退出。"
+				"宗主必须先传位或解散才能退出，规划好再动手。"
+				"【判定】系统自动检测背包内的对应物品，无需手动确认。"
+			]
+			icon: "minecraft:lodestone"
+			id: "1E1EF9A4ADB03583"
+			rewards: [
+				{
+					count: 16
+					id: "4C8D9CFCE7F9E6C0"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E1EF9A4ADB09001"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "宗主线·开宗立派"
+			tasks: [{
+				id: "1E1EF9A40000C001"
+				item: "xiaoxiang_cultivation:sect_core"
+				type: "item"
+			}]
+			title: "自立门户"
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E1EF9A4ADB03583"]
+			description: [
+				"宗门升级需要领地、人口与建筑。"
+				"每蒲团一位弟子：须在领地内，有地板、封闭墙顶和可通行的完整木门。"
+				"核心至少保留一位，宗主也计入人口。"
+			]
+			icon: "minecraft:bricks"
+			id: "595590431BCE6454"
+			rewards: [
+				{
+					count: 4
+					id: "28B7B4375723EFFE"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "1FAEE0352FD7BFF9"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "人丁兴旺"
+			tasks: [{
+				id: "235739C4E192C429"
+				stage: "sect_scale_3"
+				type: "gamestage"
+			}]
+			title: "宗门升级"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["595590431BCE6454"]
+			description: [
+				"收徒有门槛：弟子的种族须符合宗门收徒条件。"
+				"嫡传弟子须先交接原宗门宗主之位。"
+			]
+			icon: "minecraft:name_tag"
+			id: "04B22C2C9FC1085D"
+			rewards: [
+				{
+					count: 16
+					id: "6B54B912CCC637DF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "04B22C2C9FC19001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "广收门徒"
+			tasks: [{
+				id: "56A01C962586AC00"
+				stage: "sect_members_2"
+				type: "gamestage"
+			}]
+			title: "门人招募"
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["04B22C2C9FC1085D"]
+			description: [
+				"只有宗主（或老祖）可以任命宗门 NPC 的职位。"
+				"合理安排职位让宗门运转：守山、传功、杂役各司其职。"
+				"宗主/老祖保留建造权，禁建成员仍可用容器与功能方块。"
+			]
+			icon: "minecraft:armor_stand"
+			id: "43B8AFC0F6513845"
+			rewards: [
+				{
+					count: 2
+					id: "3E5935326D574915"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "13EFAAD10249F87C"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "前提：本人为宗主"
+			tasks: [{
+				id: "284A1DCED015C689"
+				stage: "sect_scale_3"
+				type: "gamestage"
+			}]
+			title: "任命宗门NPC"
+			x: 20.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["04B22C2C9FC1085D"]
+			description: [
+				"宗门仓库只有宗主可以操作。"
+				"调配物资、奖励弟子，皆出于此。"
+			]
+			icon: "minecraft:chest"
+			id: "50CD2459EF7A84BE"
+			rewards: [
+				{
+					count: 8
+					id: "132654EC81485E23"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "62600BC17DCA17E0"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "宗主专属"
+			tasks: [{
+				id: "752EF38070D8BA45"
+				stage: "sect_scale_4"
+				type: "gamestage"
+			}]
+			title: "宗门仓库"
+			x: 17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["595590431BCE6454"]
+			description: [
+				"护宗大阵阵旗分品阶：上品 → 仙品 → 天品 → 神品 → 太初 → 混元 → 鸿蒙 → 无极；天品以上见「六品阵道」章。"
+				"阵纹需定期修复，大阵还能为弟子分担雷劫伤害。"
+				"宗门令牌与阵纹的联动修复见宗门令牌模组。"
+			]
+			icon: "minecraft:end_rod"
+			id: "4DC7CC64298D0FEA"
+			rewards: [
+				{
+					count: 4
+					id: "264D35FA8315899D"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6B660C9EC5B41FAE"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵纹与阵旗"
+			tasks: [{
+				consume_items: true
+				id: "1F1DB45ABCCC80C9"
+				item: "xiaoxiang_cultivation:high_sect_protection_flag"
+				type: "item"
+			}]
+			title: "护宗大阵"
+			x: 17.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40D6A11C1077FBD9"]
+			description: [
+				"好感达到 50 可与 NPC 宗门结盟。"
+				"最多选 16 名跟随成员协助出征。"
+				"停战后由战胜方宗主裁决。"
+			]
+			icon: "minecraft:flower_banner_pattern"
+			id: "1F03D3D0AF65ED7E"
+			rewards: [
+				{
+					count: 8
+					id: "0E645EA57DE6F587"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F03D3D0AF659001"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+				{
+					id: "2C65244018F37F0A"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "合纵连横"
+			tasks: [{
+				id: "43BD0C44B5F67DB9"
+				stage: "sect_reputation_50"
+				type: "gamestage"
+			}]
+			title: "宗门外交"
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["04B22C2C9FC1085D"]
+			description: [
+				"职位权限只有宗主/老祖可变更。"
+				"遭宗主伤害好感-10，送礼可提升。"
+				"经营宗门也是修行。"
+			]
+			icon: "minecraft:apple"
+			id: "42BB326F81B98394"
+			rewards: [
+				{
+					count: 16
+					id: "28690E814E85F1F2"
+					item: "farmersdelight:barbecue_stick"
+					type: "item"
+				}
+				{
+					id: "6C54C65ED81717BF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "恩威并施"
+			tasks: [{
+				id: "62F30DB8F32460D4"
+				stage: "sect_role_master"
+				type: "gamestage"
+			}]
+			title: "御下之道"
+			x: 23.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4DC7CC64298D0FEA"
+				"42BB326F81B98394"
+			]
+			description: [
+				"最多 16 名成员跟随宗主出征。"
+				"宗门战是检验经营成果的最佳方式。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2AABE9FFCF4E7C52"
+			rewards: [
+				{
+					count: 2
+					id: "21EB33ACC990E6C1"
+					item: "xiaoxiang_cultivation:pill_blood_burn_supreme"
+					type: "item"
+				}
+				{
+					id: "4C4ACA940DBF93FA"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "跟随宗主出征"
+			tasks: [{
+				dimension: "xiaoxiang_cultivation:sect_arena"
+				id: "2E2838A91541AFE6"
+				type: "dimension"
+			}]
+			title: "宗门征伐"
+			x: 20.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"以「仙品护宗阵旗」×1 + 天品晶石 ×3 + 金块 ×1 合成。"
+				"天品晶石 = 极品灵石 ×9。"
+				"仙品阵旗可由上品阵旗在炼器台逐级升级；天品之上还有神品、太初品、混元品、鸿蒙品、无极品五阶。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_sect_protection_flag"
+			id: "7C5A000000000001"
+			rewards: [
+				{
+					count: 4
+					id: "7C5A100000000001"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C5A000000009001"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第一阶"
+			tasks: [{
+				id: "7C5A200000000001"
+				item: "primordial_xiaoxiang_bridge:celestial_sect_protection_flag"
+				type: "item"
+			}]
+			title: "天品护宗阵旗"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C5A000000000001"]
+			description: [
+				"以天品阵旗 + 神品晶石 ×3 + 钻石块 ×1 合成。"
+				"神品晶石 = 天品晶石 ×9。"
+			]
+			icon: "primordial_xiaoxiang_bridge:divine_sect_protection_flag"
+			id: "7C5A000000000002"
+			rewards: [
+				{
+					count: 6
+					id: "7C5A100000000002"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7C5A00000000A001"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第二阶"
+			tasks: [{
+				id: "7C5A200000000002"
+				item: "primordial_xiaoxiang_bridge:divine_sect_protection_flag"
+				type: "item"
+			}]
+			title: "神品护宗阵旗"
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C5A000000000002"]
+			description: [
+				"以神品阵旗 + 太初晶石 ×3 + 下界合金锭 ×1 合成。"
+				"太初晶石 = 神品晶石 ×9。"
+			]
+			icon: "primordial_xiaoxiang_bridge:primordial_sect_protection_flag"
+			id: "7C5A000000000003"
+			rewards: [
+				{
+					count: 8
+					id: "7C5A100000000003"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7C5A00000000A002"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第三阶"
+			tasks: [{
+				id: "7C5A200000000003"
+				item: "primordial_xiaoxiang_bridge:primordial_sect_protection_flag"
+				type: "item"
+			}]
+			title: "太初品护宗阵旗"
+			x: 15.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C5A000000000003"]
+			description: ["以太初阵旗 + 太初晶石 ×3 + 下界之星 ×1 合成。"]
+			icon: "primordial_xiaoxiang_bridge:hunyuan_sect_protection_flag"
+			id: "7C5A000000000004"
+			rewards: [
+				{
+					count: 10
+					id: "7C5A100000000004"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C5A00000000A003"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第四阶"
+			tasks: [{
+				id: "7C5A200000000004"
+				item: "primordial_xiaoxiang_bridge:hunyuan_sect_protection_flag"
+				type: "item"
+			}]
+			title: "混元品护宗阵旗"
+			x: 17.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C5A000000000004"]
+			description: ["以混元阵旗 + 太初晶石 ×3 + 下界合金块 ×1 合成。"]
+			icon: "primordial_xiaoxiang_bridge:hongmeng_sect_protection_flag"
+			id: "7C5A000000000005"
+			rewards: [
+				{
+					count: 12
+					id: "7C5A100000000005"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7C5A00000000A004"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第五阶"
+			tasks: [{
+				id: "7C5A200000000005"
+				item: "primordial_xiaoxiang_bridge:hongmeng_sect_protection_flag"
+				type: "item"
+			}]
+			title: "鸿蒙品护宗阵旗"
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C5A000000000005"]
+			description: [
+				"以鸿蒙阵旗 + 太初晶石 ×3 + 信标 ×1 合成。"
+				"六阶护宗阵旗完成，宗门大阵至此圆满。"
+			]
+			icon: "primordial_xiaoxiang_bridge:wuji_sect_protection_flag"
+			id: "7C5A000000000006"
+			rewards: [
+				{
+					count: 14
+					id: "7C5A100000000006"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7C5A00000000A005"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "阵道·第六阶"
+			tasks: [{
+				id: "7C5A200000000006"
+				item: "primordial_xiaoxiang_bridge:wuji_sect_protection_flag"
+				type: "item"
+			}]
+			title: "无极品护宗阵旗"
+			x: 22.5d
+			y: 4.5d
+		}
+	]
+	title: "§6宗门"
+}

@@ -1,0 +1,289 @@
+
+#小狐雷劫 1.0 —— 修仙本体雷劫数值重做
+#
+#单发伤害 = min(固伤 + 最大生命 x health_add_percent, 最大生命 x health_cap_percent)
+#固伤 = ceil(权重 x 原版单发基础)
+#权重：炼气→筑基取筑基权重；筑基→金丹取结丹权重；金丹→元婴及以后取两者乘积
+#波数：min(最高波数, max(最低波数, floor(权重x2+1)) + (权重 > 额外波数阈值 ? 额外波数 : 0))
+#散仙雷劫不归本模组管。
+[general]
+	#总开关，false = 完全走本体原版
+	enabled = true
+	#单发附加：最大生命的百分比（0.03 = 3%）
+	#Range: 0.0 ~ 10.0
+	health_add_percent = 0.03
+	#单发上限：最大生命的百分比（0.85 = 85%）
+	#Range: 0.0 ~ 10.0
+	health_cap_percent = 0.85
+	#权重超过该值时，额外加波数
+	#Range: 0.0 ~ 100.0
+	extra_wave_weight_threshold = 3.0
+	#雷灵根（变异雷灵根）单发伤害减半，本体原版特性
+	mutant_lightning_halves = true
+	#负数正邪值的雷劫增伤从该境界起才生效（大境界序号：3=金丹，4=元婴，5=化神…）
+	#默认 4：练气→筑基、筑基→金丹、金丹→元婴不吃邪值增伤；元婴及以上正常吃
+	#填 0 = 所有境界都吃（等于本体原版）
+	#Range: 0 ~ 30
+	morality_min_realm_rank = 4
+
+#心魔劫（元婴冲化神时的问心劫）
+[heart_demon]
+	#大邪心魔（正邪值 < -100）的境界加成：本体默认 +2，这里默认 +1
+	#心魔境界 = 玩家境界 + 本值（会被夹在 练气 ~ 渡劫 之间）
+	#Range: -5 ~ 5
+	great_evil_realm_offset = 1
+
+#妖族：道途枚举与人族共用（route1~4 = 人/血/地/天，对应 凡兽基/凶兽基/地兽基/天兽基、凡妖丹/凶妖丹/地妖丹/天妖丹），
+#所以前两劫的权重与波数自动跟随 foundation_*/core_* 的配置，这里只控制金丹→元婴。
+[beast]
+	#妖族金丹突破元婴是否保持本体原版（9 波 x 3 雷 x 120），不吃本模组的权重/9 雷/固伤公式
+	#true = 保持原版；false = 跟人族一样按 筑基权重 x 结丹权重 计算
+	core_to_nascent_vanilla = true
+
+#一、筑基方式权重（炼气→筑基的雷劫固伤 = 45 x 本权重）
+[foundation_weights]
+	#Range: 0.0 ~ 100.0
+	human = 1.0
+	#Range: 0.0 ~ 100.0
+	earth = 1.5
+	#Range: 0.0 ~ 100.0
+	heaven = 2.0
+	#Range: 0.0 ~ 100.0
+	blood = 1.5
+	#Range: 0.0 ~ 100.0
+	demonic = 1.35
+	#Range: 0.0 ~ 100.0
+	soul = 1.35
+
+#二、炼气→筑基 雷劫
+[foundation_tribulation]
+	#固伤基准（人道筑基的单发固伤）
+	#Range: 0 ~ 100000
+	base_damage = 45
+	#每波雷劫数
+	#Range: 1 ~ 64
+	bolts_per_wave = 9
+	#人道筑基
+	#Range: 0 ~ 100
+	human_waves = 1
+	#地道筑基
+	#Range: 0 ~ 100
+	earth_waves = 2
+	#天道筑基
+	#Range: 0 ~ 100
+	heaven_waves = 3
+	#血道筑基
+	#Range: 0 ~ 100
+	blood_waves = 2
+	#魔道筑基
+	#Range: 0 ~ 100
+	demonic_waves = 2
+	#魂道筑基
+	#Range: 0 ~ 100
+	soul_waves = 2
+
+#三、结丹方式权重（筑基→金丹的雷劫固伤 = 75 x 本权重）
+[core_weights]
+	#Range: 0.0 ~ 100.0
+	human = 1.0
+	#Range: 0.0 ~ 100.0
+	earth = 1.75
+	#Range: 0.0 ~ 100.0
+	heaven = 2.3
+	#Range: 0.0 ~ 100.0
+	blood = 1.75
+	#Range: 0.0 ~ 100.0
+	demonic = 1.55
+	#Range: 0.0 ~ 100.0
+	soul = 1.55
+
+#四、筑基→金丹 雷劫
+[core_tribulation]
+	#固伤基准（人品金丹的单发固伤）
+	#Range: 0 ~ 100000
+	base_damage = 75
+	#每波雷劫数
+	#Range: 1 ~ 64
+	bolts_per_wave = 9
+	#人品金丹：固伤 = base_damage x 本值
+	#Range: 0.0 ~ 100.0
+	human_damage_multiplier = 1.0
+	#地灵金丹
+	#Range: 0.0 ~ 100.0
+	earth_damage_multiplier = 1.5
+	#天道紫丹
+	#Range: 0.0 ~ 100.0
+	heaven_damage_multiplier = 2.0
+	#血煞金丹
+	#Range: 0.0 ~ 100.0
+	blood_damage_multiplier = 1.5
+	#魔道金丹
+	#Range: 0.0 ~ 100.0
+	demonic_damage_multiplier = 1.35
+	#魂道金丹
+	#Range: 0.0 ~ 100.0
+	soul_damage_multiplier = 1.35
+	#人品金丹
+	#Range: 0 ~ 100
+	human_waves = 3
+	#地灵金丹
+	#Range: 0 ~ 100
+	earth_waves = 4
+	#天道紫丹
+	#Range: 0 ~ 100
+	heaven_waves = 6
+	#血煞金丹
+	#Range: 0 ~ 100
+	blood_waves = 6
+	#魔道金丹
+	#Range: 0 ~ 100
+	demonic_waves = 5
+	#魂道金丹
+	#Range: 0 ~ 100
+	soul_waves = 5
+
+#五、金丹→元婴 及以后（权重 = 筑基权重 x 结丹权重）
+#enabled=false 表示该境界突破不渡劫（默认元婴→化神无雷，与本体一致）
+#min/max_waves 为该境界的波数上下限，extra_waves 只在权重超过上面的阈值时才加
+[realm]
+
+	#金丹→元婴
+	[realm.golden_core]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 120
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 4
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 8
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 0
+
+	#元婴→化神
+	[realm.nascent_soul]
+		#是否启用该境界的雷劫
+		enabled = false
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 165
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 4
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 9
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 0
+
+	#化神→炼虚
+	[realm.soul_formation]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 225
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 4
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 9
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 1
+
+	#炼虚→合体
+	[realm.void_refining]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 300
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 5
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 9
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 2
+
+	#合体→大乘
+	[realm.body_integration]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 420
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 6
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 10
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 2
+
+	#大乘→渡劫
+	[realm.mahayana]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 600
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 7
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 12
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 3
+
+	#渡劫→人仙
+	[realm.tribulation_transcendence]
+		#是否启用该境界的雷劫
+		enabled = true
+		#原版单发基础（固伤 = ceil(权重 x 该值)）
+		#Range: 0 ~ 100000
+		base_damage = 900
+		#最低波数
+		#Range: 0 ~ 100
+		min_waves = 9
+		#最高波数
+		#Range: 0 ~ 100
+		max_waves = 16
+		#每波雷劫数
+		#Range: 1 ~ 64
+		bolts_per_wave = 9
+		#权重超过阈值时额外增加的波数
+		#Range: 0 ~ 100
+		extra_waves = 4
+

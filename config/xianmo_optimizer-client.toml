@@ -1,0 +1,16 @@
+
+#仙魔性能优化 —— 客户端选项
+[render]
+	#缓存修炼界面反射与矩形计算
+	cachePanelRect = true
+	#法则光点渲染零分配（预留）
+	zeroAllocLawEffect = true
+	#HUD 法则数据缓存
+	hudCache = true
+	#粒子按距离/帧率缩放（未启用）
+	dynamicParticles = false
+	#补 law_glow 粒子贴图（未启用）
+	patchMissingSprite = false
+	#每 600 tick 输出一次各功能耗时（调试用）
+	debugTimings = false
+

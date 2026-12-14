@@ -1,0 +1,811 @@
+
+#Server-only breakthrough generation. Reload affects future rolls, never saved stock or receipts.
+[loot]
+	#Range: 0.0 ~ 100.0
+	chestMultiplier = 1.0
+	#Range: 0.0 ~ 100.0
+	npcStockMultiplier = 1.0
+	#Range: 0.0 ~ 100.0
+	deathDropMultiplier = 1.0
+
+	[loot.zhuji_dan]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.08
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.blood_spirit_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.03
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.foundation_secret]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.03
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.015
+
+	[loot.dao_foundation_fruit]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.015
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.025
+
+	[loot.jiedan_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.17333333333333334
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.blood_jiedan_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.07555555555555556
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.all_creatures_true_blood]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.06666666666666667
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.earth_evil_qi]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.07111111111111111
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.heaven_clear_qi]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.06222222222222223
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.ningzhen_creation_fruit]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.05333333333333333
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.blood_transformation_talisman]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.06222222222222223
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.nascent_breakthrough_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.005
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.005
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.005
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.question_heart_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.002
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.002
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.002
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.void_crystal]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.001
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.001
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.001
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.001
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.dharma_bone]
+		#Range: 0.0 ~ 1.0
+		chestChance = 5.0E-4
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 5.0E-4
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 5.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.005
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.dao_trace]
+		#Range: 0.0 ~ 1.0
+		chestChance = 2.0E-4
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 2.0E-4
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 2.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.002
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.tribulation_stone]
+		#Range: 0.0 ~ 1.0
+		chestChance = 1.0E-4
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 1.0E-4
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 1.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.nascent_transformation_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.08
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.soul_transformation_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.078
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.void_return_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.076
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.body_integration_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.074
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.mahayana_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.13333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 2.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.tribulation_guiding_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.13333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 1.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.ascension_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.0
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.13333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 1.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.0
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.1
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.0
+
+	[loot.eternal_qi_gathering_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.004
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.06222222222222223
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.004
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.5
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.004
+
+	[loot.myriad_qi_gathering_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 4.0E-4
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.03333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.006222222222222223
+		#Range: 0.0 ~ 1.0
+		deathChance = 4.0E-4
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.5
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 4.0E-4
+
+	[loot.origin_ascension_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.001
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.003
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.001
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.5
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.001
+
+	[loot.origin_renewal_pill]
+		#Range: 0.0 ~ 1.0
+		chestChance = 0.001
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.3333333333333333
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 0.003
+		#Range: 0.0 ~ 1.0
+		deathChance = 0.001
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.5
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 0.001
+
+	[loot.dong_xu_ling_jian]
+		#Range: 0.0 ~ 1.0
+		chestChance = 5.0E-5
+		#Acceptance after an existing weighted draw; rejection stays empty.
+		#Range: 0.0 ~ 1.0
+		weightedAcceptance = 0.0
+		#Stock probability; for the seven realm-scaled core-route materials this is the probability at the legacy cap, with the original realm curve retained.
+		#Range: 0.0 ~ 1.0
+		npcStockChance = 1.0E-4
+		#Range: 0.0 ~ 1.0
+		deathChance = 1.0E-4
+		#Retention of already-carried materials at non-player death; ownership receipt is unchanged.
+		#Range: 0.0 ~ 1.0
+		inventoryDeathRetention = 0.5
+		#Vanilla minecraft:chests/ add_item GLM chance; only explicitly listed natural materials have a source.
+		#Range: 0.0 ~ 1.0
+		glmChance = 5.0E-5
+
+[difu]
+	#Maximum retained arrival windows; occupied windows are never evicted.
+	#Range: 0 ~ 64
+	warmWindows = 16
+	#Seconds to retain an unused arrival window. Reload applies on the next sweep.
+	#Range: 0 ~ 3600
+	warmSeconds = 300
+
+[timeAcceleration]
+	#Server-only cap for vanilla/other entity whole-body extra ticks; NPC/beast arithmetic and Qi orbs use their own lanes.
+	#Range: 0 ~ 3
+	entityExtraTickCap = 3
+	#Whole-server extra entity ticks, shared fairly across all players and dimensions; zero disables only whole-body extras.
+	#Range: 0 ~ 2000
+	globalEntityExtraTickBudget = 2000
+
+[startup]
+	#DEPRECATED since v0.1.1482: this option is no longer read by any code path.
+	#The behavior it used to describe was removed when the origin flow moved to the
+	#reincarnation fate plate. Use forceRandomOrigin below instead.
+	allowCustomStartScreen = true
+	#Server-side hard lock for the reincarnation fate plate / origin reconfiguration screens.
+	#true = players can ONLY use the random draw button; choosing identity, spirit root,
+	#       and physique manually is hidden in the GUI and rejected by the server.
+	#false = players may freely pick identity, spirit root, and physique.
+	#This is enforced on the server side; client-side config changes or modified clients cannot bypass it.
+	forceRandomOrigin = false
+
+[spells]
+	#Default spell terrain destruction preference for players who have not changed it yet.
+	#true = new/uninitialized players start with spell block destruction enabled.
+	#false = new/uninitialized players start with spell block destruction disabled.
+	#Players can still toggle their own preference unless spellTerrainDestructionForceDisabled is true.
+	spellTerrainDestructionEnabled = true
+	#Server-side hard lock for spell-caused terrain changes.
+	#true = all Xiaoxiang spell block destruction/fire/crater changes are always disabled, and player GUI toggles are locked.
+	#false = each player uses the default above until they manually toggle their own preference.
+	#This is enforced on the server side; client-side config changes cannot bypass it.
+	spellTerrainDestructionForceDisabled = false
+	#v0.2.39 Spawn terrain protection zone (server-side only, no client change needed).
+	#true = every Xiaoxiang spell terrain change (block break/place, crater, fire, spell explosion)
+	#       is refused inside spawnSpellTerrainProtectionRadius blocks of the zone center, no matter
+	#       what the player's own terrain toggle or spellTerrainDestructionEnabled say.
+	#false = no zone; only the global lock and per-player toggles apply.
+	#Outside the zone nothing changes, so you can keep spellTerrainDestructionForceDisabled=false
+	#and let players choose freely away from spawn.
+	spawnSpellTerrainProtectionEnabled = false
+	#Horizontal radius of the protected zone in blocks (X/Z distance from the center, height ignored,
+	#boundary inclusive). 0 disables the zone.
+	#Range: 0 ~ 100000
+	spawnSpellTerrainProtectionRadius = 500
+	#Dimension id the zone lives in. The world spawn point is shared by every dimension, so the zone
+	#must be pinned to one; an unparsable id falls back to minecraft:overworld with one log warning.
+	spawnSpellTerrainProtectionDimension = "minecraft:overworld"
+	#true = the zone is centered on the world spawn point (follows /setworldspawn).
+	#false = the zone is centered on spawnSpellTerrainProtectionCenterX / CenterZ below.
+	spawnSpellTerrainProtectionUseWorldSpawn = true
+	#Custom zone center X (only used when spawnSpellTerrainProtectionUseWorldSpawn=false).
+	#Range: -30000000 ~ 30000000
+	spawnSpellTerrainProtectionCenterX = 0
+	#Custom zone center Z (only used when spawnSpellTerrainProtectionUseWorldSpawn=false).
+	#Range: -30000000 ~ 30000000
+	spawnSpellTerrainProtectionCenterZ = 0
+	#true = a player whose spell was stopped from changing terrain inside the zone gets a short
+	#       action-bar hint (rate limited to once per 5 seconds per player).
+	#false = refuse silently.
+	spawnSpellTerrainProtectionNotifyCaster = true
+	#Empty: players choose their personal cultivation difficulty. Set inferno for world-wide double NPC, beast and cultivating maid stats. With no lock, only a singleplayer/LAN host sets the shared bonus. Other valid locks: easy, normal, hard.
+	cultivationDifficultyForce = ""
+	#Death realm-loss policy: auto, enabled, disabled. Breakthrough failure is NOT affected.
+	#auto: integrated worlds allow each player's saved choice (default OFF); dedicated servers force ON.
+	#enabled/disabled: force death realm loss ON/OFF for all players and lock the Fate Plate toggle.
+	#Only the existing combat-death demotion changes; corpses, soul state and lifespan rules remain unchanged.
+	deathRealmLossMode = "auto"
+	#Server-side hard lock for realm-based spell learning restrictions.
+	#true = every player learns spells under the realm-tier gate; the per-player GUI
+	#       toggle is locked and attempts to disable it are rejected by the server.
+	#false = each player may toggle their own realm learning restriction preference.
+	#This is enforced on the server side; client-side config changes or modified clients cannot bypass it.
+	realmLearningRestrictionsForceEnabled = false
+
+[sect]
+	#Master switch for sect NPC journeys (gather / mine / hunt / recruit expeditions).
+	#false (default) = no member ever sets out; existing journeys are recalled home and
+	#        settled, the journey data-layer pass and all journey chunk tickets stop, and
+	#        the Recruitment Hall chief recruits a nearby sectless cultivator at home instead;
+	#        members are never fabricated, and a sect whose members died stays smaller.
+	#true = sect members dispatch real physical journeys as originally designed.
+	#Journeys are the single largest source of chunk-ticket load, world generation and
+	#off-site NPC pathfinding on a busy server; leave this off unless the server can afford it.
+	enableSectJourneys = true
+
+[offlineAuth]
+	#Enables the built-in /register and /login gate for offline-mode servers.
+	#Keep this false for single-player, LAN, and online-mode servers.
+	#When enabled, players must authenticate before moving, chatting, using commands, or interacting.
+	enabled = false
+	#Seconds before an unauthenticated player is kicked. Set to 0 to disable the timeout.
+	#The timeout only applies when offlineAuth.enabled is true.
+	#Range: 0 ~ 3600
+	loginTimeoutSeconds = 180
+
+[worldgen]
+	#Chance for each 32x32-chunk sect generation cell to host one sect settlement.
+	#Lower values make new terrain load faster and greatly reduce sect density.
+	#0.85 (default) attempts a sect in 85% of cells; 1.0 attempts every cell.
+	#Terrain, water and settlement clearance gates still apply.
+	#Range: 0.0 ~ 1.0
+	sectSettlementCellSpawnChance = 0.85
+	#Relative chance after cell selection for non-open sites, including forests, jungles and taigas.
+	#Open/treeless sites use the full chance; mixed sites interpolate toward this fraction.
+	#1.0 (default) removes the extra biome rarity roll; 0.0 accepts only open/treeless sites.
+	#Biome blacklist, water limits, terrain safety and settlement clearance still apply.
+	#Range: 0.0 ~ 1.0
+	sectTreedBiomeSpawnChance = 1.0
+	#Biomes a sect anchor may never sit in. Entries are either a biome tag written
+	#with a leading '#' (for example "#minecraft:is_ocean") or a plain biome id
+	#(for example "minecraft:frozen_peaks").
+	#The check runs on the noise biome at the candidate sect centre; when it hits,
+	#the candidate is skipped and the next candidate anchor in the same cell is tried.
+	#Unknown or malformed entries are ignored with a log warning instead of breaking
+	#world generation. An empty list disables the biome gate entirely.
+	sectBiomeBlacklist = ["#minecraft:is_river", "#minecraft:is_ocean"]
+	#Largest share of the 13 site probes around a candidate sect centre that may be
+	#open water before the candidate is refused.
+	#0.20 keeps lakeside and coastal sects while removing the rows of houses that used
+	#to appear on the open sea.
+	#Exactly 1.0 is a master switch: it bypasses EVERY water rule, including the
+	#per-building footprint water counts and the old-save backfill gate, so sea sects
+	#really do come back. Any value below 1.0 keeps all of those rules active.
+	#0.0 demands completely dry sites.
+	#Range: 0.0 ~ 1.0
+	sectMaxWaterFraction = 0.2
+	#Largest height difference, in blocks, tolerated across the 13 site probes after the
+	#single highest and single lowest probe are discarded.
+	#24 rejects jagged peaks and cliff edges while still allowing rolling hills; the offline
+	#siting audit measured this as the point where flat inland cells keep ~89% of
+	#their old spawn rate.
+	#Raising it brings SOME mountain sects back, but not without limit: each main
+	#building must still land within 12 blocks of the settlement baseline and must not
+	#have more than 10 blocks of terrain standing over its floor. Those two limits are
+	#structural (they are what keeps a sect from tearing across a cliff) and are not
+	#configurable, so very steep sites stay refused however high this is set.
+	#Lower it to demand very flat ground.
+	#Range: 0 ~ 256
+	sectMaxTerrainSpread = 24
+	#How many candidate anchors inside one sect cell are examined before the cell gives up.
+	#The first candidate is always the position the old single-shot picker would have used,
+	#so raising this only adds fallbacks; it never moves an otherwise valid site.
+	#36 (default) allows all anchors in the existing 6x6-chunk window; expensive building checks remain budgeted.
+	#Higher values keep the land sect density up on broken terrain at the cost of a few
+	#extra terrain samples per cell; 1 restores the old take-it-or-leave-it behaviour.
+	#Range: 1 ~ 36
+	sectSiteCandidateAttempts = 16
+	#Logs a warning when one sect settlement feature placement takes at least this many milliseconds.
+	#Set to 0 to disable slow sect worldgen logging.
+	#Range: 0 ~ 10000
+	sectWorldgenSlowLogMs = 0
+	#Logs a warning when one rogue cultivator cave piece takes at least this many milliseconds in one chunk.
+	#Set to 0 to disable slow rogue cave worldgen logging.
+	#Range: 0 ~ 10000
+	rogueCaveWorldgenSlowLogMs = 200
+	#Spawn the resident rogue cultivator (cave owner) in intact rogue cultivator caves.
+	#Disabling it leaves the caves ownerless; existing owners are not removed.
+	rogueCaveHermitEnabled = true
+	#Chance that each qualifying leaf of an intact rogue cultivator cave carries a cultivation fruit.
+	#Range: 0.0 ~ 1.0
+	rogueCaveFruitChanceIntact = 0.75
+	#Chance that each qualifying leaf of a ruined rogue cultivator cave carries a cultivation fruit.
+	#Range: 0.0 ~ 1.0
+	rogueCaveFruitChanceRuined = 0.25
+	#Regenerate wild wandering cultivators and wild beasts in already-generated chunks over time
+	#(vanilla only spawns them when a chunk is first generated). Never loads chunks.
+	naturalRespawnEnabled = true
+	#Chance that one sample (one chunk near each player every 5 seconds) attempts a respawn.
+	#Beast habitat rules and the density cap apply on top, so real respawns are much rarer than this.
+	#Range: 0.0 ~ 1.0
+	naturalRespawnChancePerSample = 0.005
+	#How many chunks around each player a respawn sample may land in (spawns happen 32 blocks or further from every player).
+	#Range: 1 ~ 8
+	naturalRespawnSampleRadiusChunks = 4
+	#No respawn when this many wild cultivators/beasts already live within 96 blocks of the spot (0 disables respawns).
+	#Range: 0 ~ 64
+	naturalRespawnDensityCap = 2
+	#After a respawn, the same chunk may not respawn again for this many ticks (24000 = one Minecraft day).
+	#Range: 0 ~ 1728000
+	naturalRespawnChunkCooldownTicks = 24000
+	#Share of respawns that pick a wandering cultivator when the biome offers both cultivators and beasts.
+	#Range: 0.0 ~ 1.0
+	naturalRespawnNpcShare = 0.5
+	#Respawn a new Xuanting Suanni in a lair after its boss died or left (false = the 1505 never-respawn rule).
+	xuantingLairRespawnEnabled = true
+	#Ticks a living lair boss must stay away before a new one spawns there (72000 = three Minecraft days).
+	#Range: 0 ~ 1728000
+	xuantingLairRespawnDelayTicks = 72000
+	#Chance that a ruined relic site (the 25 owner-built ruins) carries one low-tier cultivation relic
+	#(low plate/flag, wild spirit plant, small low spirit field, talisman/spell table, refining/alchemy core, cultivation fruit).
+	#Range: 0.0 ~ 1.0
+	ruinRelicChance = 0.5
+	#Chance that a ruined relic site carries 1-3 bone blocks.
+	#Range: 0.0 ~ 1.0
+	ruinBoneChance = 0.6
+	#Chance that a ruined relic site carries a skeleton skull.
+	#Range: 0.0 ~ 1.0
+	ruinSkullChance = 0.5
+	#Chance that each qualifying leaf of a ruined relic site carries a cultivation fruit.
+	#Range: 0.0 ~ 1.0
+	ruinFruitChance = 0.35
+	#Mo Yuan resides at his sword retreat in the Spirit Realm. One persistent natural resident, accessible to visitors of any realm.
+	moyuanNaturalEnabled = true
+	#Multiplier on sectSettlementCellSpawnChance for Spirit Realm (Lingjie) sect cells only; the result is clamped to 1.0.
+	#1.0 (default) keeps the Overworld chance. Rogue caves, hillside caves, demon towers and lairs only generate
+	#outside enabled sect cells, so raising this removes those structures in the same proportion (1.0 chance = none).
+	#Applies only to Lingjie cells that had no generated chunk when 0.3.374 first loaded the world;
+	#already explored cells keep their original chance. Overworld sects are unaffected.
+	#Range: 0.0 ~ 4.0
+	lingjieSectChanceMultiplier = 1.0
+	#Ticks after a lair boss dies before reopening (100 = five seconds); spawning still requires a nearby player and a resident chunk.
+	#Range: 0 ~ 1728000
+	xuantingLairDeathRespawnDelayTicks = 100
+
+[diagnostics]
+	#Writes self-diagnostics into <gamedir>/xiaoxiang_diagnostics/.
+	#A stalled server or client is captured with full thread state, lock ownership,
+	#a JVM deadlock verdict and the recent mod action trail, so a force-killed game
+	#still leaves behind something a developer can read.
+	#Recording costs two atomic stores per tick; every file write happens on a
+	#low-priority daemon thread.
+	diagnosticsEnabled = false
+	#How long a side may go without completing a tick before it counts as stalled.
+	#Range: 1000 ~ 600000
+	diagnosticsStallThresholdMs = 10000
+	#Spacing between repeated captures of one ongoing stall.
+	#Repeated captures are what separate a true deadlock from slow-but-advancing work.
+	#Range: 1000 ~ 600000
+	diagnosticsRepeatCaptureMs = 10000
+	#Hard cap on captures written for a single stall.
+	#Range: 1 ~ 60
+	diagnosticsMaxCaptures = 6
+	#Records one line whenever a single server tick takes at least this long.
+	#Range: 50 ~ 60000
+	diagnosticsSlowTickMs = 500
+	#How many recent mod actions are kept for embedding into a capture.
+	#Range: 16 ~ 8192
+	diagnosticsEventTrailSize = 512
+	#How many past session folders survive pruning at startup.
+	#v0.1.1487 (G1): default raised 5 -> 30 - watchdog crash loops restart
+	#every 2-3 minutes and a 5-session cap devoured the exact evidence
+	#needed to diagnose them (2026-09-03 incident: the first three kills'
+	#samples were already rotated away by the time anyone looked).
+	#Range: 1 ~ 500
+	diagnosticsKeptSessions = 30
+
+[balance]
+	#v0.1.1381 (Balance Plan Phase 1): global multiplier applied to ALL Xiaoxiang spell damage
+	#(players and cultivator NPCs alike), after realm scaling and all bonus buckets.
+	#Server owners can use this to tune overall spell lethality without touching per-spell values.
+	#1.0 = designed values; 0.5 = half damage; 2.0 = double damage.
+	#Range: 0.05 ~ 20.0
+	spellDamageGlobalMultiplier = 1.0
+	#v0.1.1381 (Balance Plan Phase 1): extra multiplier applied to Xiaoxiang spell damage dealt to
+	#entities from OTHER mods or vanilla (any target that is not a player and not a Xiaoxiang entity).
+	#Use this knob to tune cross-mod compatibility, e.g. 0.5 if bosses from other mods die too fast.
+	#1.0 = no adjustment.
+	#Range: 0.05 ~ 20.0
+	spellDamageExternalMobMultiplier = 1.0
+
+[maid]
+	#v0.2.99: master switch for autonomous MAJOR maid breakthroughs.
+	#false = every maid's 'auto major breakthrough' and 'maid decides the major route' toggles are
+	#treated as off (the owner can still press the breakthrough button by hand).
+	autoMajorBreakthroughAllowed = true
+	#v0.2.99: how a maid's thunder tribulation resolves.
+	#"player" = the same real lightning hits as a player (shields, pills and treasures matter; she can die).
+	#"symbolic" = emergency fallback to the old non-lethal NPC settlement (health never drops below 1).
+	tribulationMode = "player"
+	#v0.2.99: log every autonomous maid consumption choice/cancel at DEBUG level and show it in the book.
+	decisionLogging = false
+

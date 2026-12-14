@@ -1,0 +1,33 @@
+#总开关。关掉之后养剑匣不可用，词条也不生效。
+enabled = true
+#觉醒时全服播报。
+broadcastAwakening = true
+#允不允许用普通药材（万法炼丹的 medicinal_herbs tag）喂养。
+allowHerbFallback = true
+#普通药材喂养时的等效效力。默认 40（与上品灵石同效）。
+#Range: 10 ~ 100
+herbFallbackPotency = 40
+#普通药材与灵石喂养时假定的变异。只用于决定第一次喂养时的性情。
+#合法值：FLAME / FROST / SOUL / YANG / VOID。其他值会被静默重置为 VOID。
+herbFallbackMutation = "VOID"
+#启不启用燥气系统。关掉之后剑永远不会反噬，等于回到 1.0.0 的宽松手感。
+heatEnabled = true
+#燥气累积速度倍率。1.0 是标准；0.5 是「两倍耐心」；0 等于变相关闭。
+#Range: 0.0 ~ 5.0
+heatGainScale = 1.0
+#每秒自然消退多少点燥气。默认 1（满 100 需要 100 秒冷静）。
+#Range: 0 ~ 20
+heatDecayPerSecond = 1
+#燥气超过这个值时开始给黄色提示。
+#Range: 50 ~ 100
+heatWarnAt = 80
+#反噬时扣多少亲密度。
+#Range: 0 ~ 100
+backlashAffinityLoss = 15
+#反噬时扣多少灵性。
+#Range: 0 ~ 500
+backlashExpLoss = 50
+#一份清凉材料降多少燥气。
+#Range: 0 ~ 100
+coolingPerItem = 30
+

@@ -1,0 +1,315 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000012"
+	group: "4AEE09ADE17DA4C7"
+	icon: "primordial_xiaoxiang_bridge:astral_compass"
+	id: "50D45915CD2BE82F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】天命十系"
+				"【推荐】化神—炼虚"
+				"【产出】星域、异星"
+				"【提示】本章共 7 关，入口关「凌虚破空」；分支与收集关可后补，不阻断下一章。"
+				"金丹期自动领悟凌虚遁。保持存活、清醒且未骑乘，从任意世界向上飞至Y=4096。"
+				"灵气不足时遁光会保持开启，恢复后继续前行。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "31449E4B538D0BC8"
+			rewards: [{
+				count: 16
+				id: "5D275E616BA91DDD"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "从凡界直上天外"
+			tasks: [{
+				id: "1B2FFDD0569A82D0"
+				type: "checkmark"
+			}]
+			title: "凌虚破空"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"进入「外太空·第十二星域·玄辰」。靠近星球可登陆，靠近地球可返回出发世界。"
+				"旧版星航罗盘只保留应急返回功能，不再需要随身携带。"
+			]
+			icon: "minecraft:ender_pearl"
+			id: "48487EC8A7E3557D"
+			rewards: [
+				{
+					count: 8
+					id: "155BA9E2020D1F39"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "56F631BF251F3215"
+					item: "xiaoxiang_cultivation:jiedan_pill"
+					type: "item"
+				}
+				{
+					id: "13F24E284EC9D44C"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "748A9B2DC0CE0E29"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "43091234AC4CA0EC"
+					item: "primordial_xiaoxiang_bridge:stardust"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "抵达外太空"
+			tasks: [{
+				dimension: "primordial_xiaoxiang_bridge:outer_space"
+				id: "2F071E47BB4425B9"
+				type: "dimension"
+			}]
+			title: "玄辰星域"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48487EC8A7E3557D"]
+			description: [
+				"合成并持有《洪荒道录》，按阶段记录星穹与洪荒修行。"
+				"配方：书 ×1 + 紫水晶碎片 ×1。"
+			]
+			icon: "primordial_xiaoxiang_bridge:dao_atlas"
+			id: "171F0D332363026B"
+			rewards: [
+				{
+					count: 8
+					id: "72BE5221BB4DAA63"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6D96BB4BBCE9B89C"
+					item: "xiaoxiang_cultivation:jiedan_pill"
+					type: "item"
+				}
+				{
+					id: "4A84BFE14A4A03E2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2CD65A31D3D270F6"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0E7DAE225E485495"
+					item: "primordial_xiaoxiang_bridge:stardust"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "持道录观星"
+			tasks: [{
+				id: "73EC470CA0CA5A4D"
+				item: "primordial_xiaoxiang_bridge:dao_atlas"
+				type: "item"
+			}]
+			title: "洪荒道录"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["171F0D332363026B"]
+			description: [
+				"从外太空靠近目标星球并登陆星球地表。星球可能具有荒芜、水晶、冰封、遗迹、风暴、繁茂或火山特征。"
+				"完成任务测绘后，升至Y=4096即可返回轨道。"
+			]
+			icon: "minecraft:grass_block"
+			id: "2BE790B65061F4B8"
+			rewards: [
+				{
+					count: 12
+					id: "3F1116D7128415D8"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "39400FFC5DD6160B"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "552609DA70A08A18"
+					item: "xiaoxiang_cultivation:secret_compass_mid"
+					type: "item"
+				}
+				{
+					id: "525019F196DAF4CC"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0D3C0EE0C04E795C"
+					item: "primordial_xiaoxiang_bridge:stardust"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "踏上第一颗星球"
+			tasks: [{
+				dimension: "primordial_xiaoxiang_bridge:planetary_surface"
+				id: "1FE90EE59664BE39"
+				type: "dimension"
+			}]
+			title: "异星登陆"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BE790B65061F4B8"]
+			description: [
+				"在同一颗星球完成三个探索点。探索坐标会发送到界面/聊天栏，接近地面后逐点结算。"
+				"每颗星球的三处探索全部完成时，会额外获得少量星尘。"
+			]
+			icon: "primordial_xiaoxiang_bridge:astral_compass"
+			id: "0E29948F36E3F3D2"
+			rewards: [{
+				count: 16
+				id: "479DC5F9D241742A"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成星球测绘"
+			tasks: [{
+				id: "5D859990C2490B88"
+				type: "checkmark"
+			}]
+			title: "三处探索"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E29948F36E3F3D2"]
+			description: [
+				"星尘是诸天行者系统的货币，来自星球测绘、灵脉勘察、专精兑换与系统任务奖励。"
+				"星尘余额可在「天命系统」的「总览」查看（修仙菜单或按 J 打开），并用于发动专精能力。"
+			]
+			icon: "primordial_xiaoxiang_bridge:astral_compass"
+			id: "5021B97A37C040B1"
+			rewards: [
+				{
+					count: 6
+					id: "3CAE78796634DE76"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5A8FCBAEC828816C"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					id: "234771AC6658FA78"
+					item: "xiaoxiang_cultivation:secret_compass_high"
+					type: "item"
+				}
+				{
+					id: "79539D25F8E1FC95"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "确认星尘来源"
+			tasks: [{
+				count: 32L
+				id: "26C7FEE509FA1FC9"
+				item: "primordial_xiaoxiang_bridge:stardust"
+				type: "item"
+			}]
+			title: "星尘积攒"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5021B97A37C040B1"
+				"2BE790B65061F4B8"
+			]
+			description: [
+				"破星需在外太空、距离星球表面60至2048格，并达到星球承载法则要求的境界；消耗最大灵气的一半。"
+				"成功施展后星球会永久化为星骸，建筑、宗门与物资无法访问；有玩家停留的星球以及地球、太阳受保护。"
+			]
+			icon: "minecraft:fire_charge"
+			id: "4BD1DC8C8BAE584A"
+			rewards: [
+				{
+					count: 8
+					id: "6FAFB155D0EE0FFF"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6A9ACA5EFABB4B02"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "05DFCF0CB59EBA09"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "471C664008D414A6"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "786382B3692AA305"
+					item: "primordial_xiaoxiang_bridge:stardust"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "慎用法天象地"
+			tasks: [{
+				id: "5EAF2283B7212194"
+				stage: "xmq_planet_ruin"
+				type: "gamestage"
+			}]
+			title: "破星之戒"
+			x: 21.0d
+			y: 0.0d
+		}
+	]
+	title: "§b星穹征途"
+}

@@ -1,0 +1,919 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000003"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:anvil"
+	id: "651B6B200DE71A54"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】境界修行（炼气）"
+				"【推荐】炼气—金丹"
+				"【产出】器方、炼器师阶"
+				"【提示】本章共 25 关，入口关「一品炼器师」；分支与收集关可后补，不阻断下一章。"
+				"【提示】配方忘了就按 JEI 查：R 看怎么做、U 看能做什么。"
+				"做出炼器核心并搭建炼器炉，正式踏入炼器之道。"
+				"用铁、灵石、聚灵花反复精炼装备，积累经验冲击品级。"
+				"炼器品级越高，可炼装备越多、成功率与品阶越好。"
+				"【判定】持有「炼器核心」即通过（系统判定）。【奖励】铜锭 ×32 + 下品灵石 ×8 + 下品乾坤蕴灵匣 ×1。"
+			]
+			icon: "minecraft:anvil"
+			id: "55D32EF9D9A576EA"
+			rewards: [
+				{
+					count: 4
+					id: "55D32EF9D9A50000"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "55D32EF9D9A50001"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "55D32EF9D9A50002"
+					item: "xiaoxiang_cultivation:low_qiankun_reservoir"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "百艺之始"
+			tasks: [{
+				id: "30C347F8DAC90F98"
+				item: "xiaoxiang_cultivation:refining_core"
+				type: "item"
+			}]
+			title: "一品炼器师"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55D32EF9D9A576EA"]
+			description: [
+				"持续精炼积累器方熟练度，二品是水磨功夫。"
+				"炼器炉顺手把洞虚灵鉴炼出来，小世界早晚要用。"
+			]
+			icon: "minecraft:anvil"
+			id: "769A05F1913F02E0"
+			rewards: [
+				{
+					count: 4
+					id: "0BB99A14E2FDA3DD"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6D36BAE28D109C2A"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "熟能生巧"
+			tasks: [{
+				id: "4CAB8D395D94087A"
+				stage: "refining_rank_2"
+				type: "gamestage"
+			}]
+			title: "二品炼器师"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["769A05F1913F02E0"]
+			description: [
+				"三品炼器师已可精炼大部分中低阶装备。"
+				"器火该升级了：地火结晶可在炼器炉中提取地脉灵火。"
+			]
+			icon: "minecraft:anvil"
+			id: "6EBEED1F88CA01DE"
+			rewards: [
+				{
+					count: 2
+					id: "157E95E889A616D3"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "18B74633464E7700"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "525A317F5C633077"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "小有名气"
+			tasks: [{
+				id: "7A0A3BC904066256"
+				stage: "refining_rank_3"
+				type: "gamestage"
+			}]
+			title: "三品炼器师"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EBEED1F88CA01DE"]
+			description: [
+				"四品是金丹期炼器师的分水岭。"
+				"尝试精炼第一件法宝吧，材料从妖兽身上获取。"
+			]
+			icon: "minecraft:anvil"
+			id: "07213FF6A35487D5"
+			rewards: [
+				{
+					id: "2C169E4F7E00A898"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "60D0536452D7474D"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0839D16B68092FE3"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "金丹之匠"
+			tasks: [{
+				id: "7A03438F5332B138"
+				stage: "refining_rank_4"
+				type: "gamestage"
+			}]
+			title: "四品炼器师"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07213FF6A35487D5"]
+			description: ["五品炼器师成功率显著上升，开始冲击高品阶装备。"]
+			icon: "minecraft:anvil"
+			id: "5753E454CD9DAC87"
+			rewards: [
+				{
+					count: 12
+					id: "283EC32F8D54A7FD"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5753E454CD9D9001"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					id: "7FEDD8F34719D7E9"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "精益求精"
+			tasks: [{
+				id: "0134D1A0087531F9"
+				stage: "refining_rank_5"
+				type: "gamestage"
+			}]
+			title: "五品炼器师"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5753E454CD9DAC87"]
+			description: [
+				"六品炼器师可炼制极品装备。"
+				"套装四件套品阶统一，共鸣效果才能最大化。"
+			]
+			icon: "minecraft:anvil"
+			id: "233EFEBACA662E52"
+			rewards: [
+				{
+					count: 12
+					id: "22FAA6F2468EC8AF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "233EFEBACA669001"
+					item: "xiaoxiang_cultivation:red_copper"
+					type: "item"
+				}
+				{
+					id: "70EBB642CAFCC110"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "元婴之匠"
+			tasks: [{
+				id: "7DD5E635C237AA72"
+				stage: "refining_rank_6"
+				type: "gamestage"
+			}]
+			title: "六品炼器师"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["233EFEBACA662E52"]
+			description: [
+				"七品炼器师是冲击仙品装备的前提。"
+				"挑战火属性 Boss 之前，先给自己备齐火抗毕业装。"
+			]
+			icon: "minecraft:anvil"
+			id: "79A898E38F81B96C"
+			rewards: [
+				{
+					count: 8
+					id: "3D15D436BD9C76FC"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "79A898E38F819001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+				{
+					id: "319376EA3D64E515"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "化神之匠"
+			tasks: [{
+				id: "301DB79C87853976"
+				stage: "refining_rank_7"
+				type: "gamestage"
+			}]
+			title: "七品炼器师"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A898E38F81B96C"]
+			description: [
+				"八品炼器师熟练度逼近出神入化。"
+				"仙品材料难得，每一份都要用在刀刃上。"
+			]
+			icon: "minecraft:anvil"
+			id: "4AB0F9C2F6E8D071"
+			rewards: [
+				{
+					count: 12
+					id: "038076E5C9E10375"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4AB0F9C2F6E89001"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					id: "14812327746A7F27"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "炼虚之匠"
+			tasks: [{
+				id: "456539D9BFA96B7D"
+				stage: "refining_rank_8"
+				type: "gamestage"
+			}]
+			title: "八品炼器师"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AB0F9C2F6E8D071"]
+			description: [
+				"九品炼器师，人间顶点。"
+				"此时你炼制的每一件装备都足以传世。"
+			]
+			icon: "minecraft:netherite_ingot"
+			id: "355B348E39821720"
+			rewards: [
+				{
+					id: "0F01EF474371DDBB"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "37A41AEBE2811297"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0FF74AF38163D590"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "百艺之巅"
+			tasks: [{
+				id: "51BBF2FEC96C3290"
+				stage: "refining_rank_9"
+				type: "gamestage"
+			}]
+			title: "九品炼器师"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55D32EF9D9A576EA"]
+			description: [
+				"炼器台自带凡火，可手持灵火右键更换。"
+				"器火进阶：凡火→地脉灵火→纯阳真火/玄阴冥火。"
+				"地火结晶在深层熔岩与空气交界处生成，也可用熔岩桶+地髓参+中品灵石合成。"
+				"灵火永久生效，拆台返还。"
+			]
+			icon: "minecraft:campfire"
+			id: "6F709781FE91F551"
+			rewards: [{
+				count: 2
+				id: "7F99BDBA0440DB97"
+				item: "mos_alchemy:earth_fire_crystal"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "火是炼器的魂"
+			tasks: [{
+				id: "615A215684077D19"
+				type: "checkmark"
+			}]
+			title: "器火之道"
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["55D32EF9D9A576EA"]
+			description: [
+				"每个器方独立计算熟练度：生疏→入门→熟练→精通→大成→炉火纯青→出神入化。"
+				"熟练度提升成功率与品阶，反复炼制同一器方最划算。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "1D71F0264176A071"
+			rewards: [{
+				count: 16
+				id: "07250D0C7C43EDAA"
+				item: "xiaoxiang_cultivation:spirit_gathering_flower"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "生疏到出神入化"
+			tasks: [{
+				id: "59A42B20A2D33138"
+				type: "checkmark"
+			}]
+			title: "器方熟练度"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["55D32EF9D9A576EA"]
+			description: [
+				"炼出任意套装的下品四件（青龙/玄武/沧溟/离火等）。"
+				"套装齐备即可挑战第一档 Boss。"
+				"装备线在章节内按品级推进，仅作建议，不锁 Boss。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1FC9BF63DE51532C"
+			rewards: [
+				{
+					count: 8
+					id: "53B42D8B33742463"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1FC9BF63DE519001"
+					item: "xiaoxiang_cultivation:red_copper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "装备线·起点"
+			tasks: [{
+				id: "3FAABC1B867F87DE"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:lingyun_cap_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品套装"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1FC9BF63DE51532C"]
+			description: ["中品套装四件齐备，中高阶 Boss 的安心之选。"]
+			icon: {
+				Count: 1
+				id: "minecraft:golden_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "181601504DB40672"
+			rewards: [{
+				count: 4
+				id: "14413E90CDF2DB44"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "装备线·进阶"
+			tasks: [{
+				id: "0DDBD1BF95A8B02B"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:zhengdao_crown_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品套装"
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["181601504DB40672"]
+			description: ["上品套装四件齐备，咒怨者与 Scylla 档的标配。"]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "634511BD1B660814"
+			rewards: [{
+				count: 2
+				id: "2589ECA5493F9B17"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "装备线·高阶"
+			tasks: [{
+				id: "23827C30A9BEBA6E"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:yaobai_crown_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品套装"
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["634511BD1B660814"]
+			description: [
+				"离火套装四件极品，火抗毕业装。"
+				"面对火属性 Boss 的火海封场，离火套是最优解。"
+				"材料中的烬羽玄凰尾翎可从对应妖兽身上获取。"
+			]
+			icon: "minecraft:blaze_powder"
+			id: "2CCFECE650D7ED56"
+			rewards: [{
+				count: 2
+				id: "529DFABE0032F228"
+				item: "xiaoxiang_cultivation:high_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "火抗战的毕业答案"
+			tasks: [{
+				id: "4D6B94986ED0DB0D"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:lihuo_cap_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·离火套"
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["634511BD1B660814"]
+			description: [
+				"沧溟套装四件极品，深海作战毕业装。"
+				"水下 Boss 战，沧溟套让你站得住。"
+				"玄渊龙龟玄鳞与鲛绡可在水域妖兽处获取。"
+			]
+			icon: "minecraft:prismarine_shard"
+			id: "03EEDEF3A1FFBEFE"
+			rewards: [{
+				count: 2
+				id: "17846E3A491BD005"
+				item: "xiaoxiang_cultivation:high_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "水战毕业答案"
+			tasks: [{
+				id: "363825DF6CA0A77C"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:cangming_cap_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·沧溟套"
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2CCFECE650D7ED56"
+				"03EEDEF3A1FFBEFE"
+			]
+			description: [
+				"仙品套装四件齐备，凝视者战前的最终形态。"
+				"下界合金与仙品材料缺一不可。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "126120A88F2F94ED"
+			rewards: [
+				{
+					count: 2
+					id: "77D143EC96D5288D"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "47975C605C77CB7D"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "人间极致"
+			tasks: [{
+				id: "11E217124FF2C7A3"
+				item: {
+					Count: 1
+					id: "xiaoxiang_cultivation:tianku_hood_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品套装"
+			x: 24.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6EBEED1F88CA01DE"]
+			description: [
+				"炼制并绑定本命法宝，法宝随主人共同成长。"
+				"本命法宝只能绑定一次，慎重选择。"
+			]
+			icon: "minecraft:stick"
+			id: "446B7D9C4C75C89C"
+			rewards: [
+				{
+					count: 16
+					id: "7D2FD74C673F39D0"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "446B7D9C4C759001"
+					item: "xiaoxiang_cultivation:red_copper"
+					type: "item"
+				}
+				{
+					id: "43E57EF492249121"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法宝线·起点"
+			tasks: [{
+				id: "1A0147E8A6E24B82"
+				stage: "natal_treasure"
+				type: "gamestage"
+			}]
+			title: "本命法宝"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["446B7D9C4C75C89C"]
+			description: [
+				"以烬羽玄凰尾翎为核心的火属法宝。"
+				"对火属性 Boss 有针对性加成，火系法术伤害提升。"
+			]
+			icon: "minecraft:fire_charge"
+			id: "170EFC75C53C5065"
+			rewards: [{
+				count: 2
+				id: "7DA1E6ACEF6AFB73"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法宝线·火属"
+			tasks: [{
+				id: "3853F3F647C070A5"
+				item: "xiaoxiang_cultivation:li_fire_orb"
+				type: "item"
+			}]
+			title: "火属法宝"
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["446B7D9C4C75C89C"]
+			description: [
+				"以玄渊龙龟玄鳞与鲛绡为核心的水属法宝。"
+				"水战最佳搭档，水域伤害提升。"
+			]
+			icon: "minecraft:water_bucket"
+			id: "243E836E5756B311"
+			rewards: [{
+				id: "4B246E8B028D47EE"
+				item: "xiaoxiang_cultivation:high_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法宝线·覆海"
+			tasks: [{
+				id: "1179FF8A541FCCD4"
+				item: "xiaoxiang_cultivation:water_ward_pearl"
+				type: "item"
+			}]
+			title: "水属法宝"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["446B7D9C4C75C89C"]
+			description: [
+				"以青霄玉麟青鳞为核心的轻身类法宝。"
+				"雷风双属性，速度与爆发兼备。"
+			]
+			icon: "minecraft:feather"
+			id: "4D69B34C1DA49E01"
+			rewards: [
+				{
+					count: 8
+					id: "4F5BB721B5242675"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4D69B34C1DA49001"
+					item: "xiaoxiang_cultivation:red_copper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法宝线·迅疾"
+			tasks: [{
+				id: "5F58EB222DBFCE2F"
+				item: "xiaoxiang_cultivation:azure_wind_fan"
+				type: "item"
+			}]
+			title: "雷风属法宝"
+			x: 22.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"170EFC75C53C5065"
+				"243E836E5756B311"
+				"4D69B34C1DA49E01"
+			]
+			description: ["仙品法宝在手，配合仙品套装方显威能。"]
+			icon: "minecraft:nether_star"
+			id: "4C8E9A332F3B2945"
+			rewards: [
+				{
+					count: 12
+					id: "4706428FD485A578"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4C8E9A332F3B9001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法宝线·极致"
+			tasks: [{
+				id: "053A997DAF91E8C5"
+				item: "xiaoxiang_cultivation:mountain_suppressing_seal"
+				type: "item"
+			}]
+			title: "仙品法宝"
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["55D32EF9D9A576EA"]
+			description: [
+				"炼出第一件饰品：护心玉。"
+				"饰品栏位有限，按流派选择属性。"
+			]
+			icon: "minecraft:iron_nugget"
+			id: "07E0DBB668866991"
+			rewards: [
+				{
+					count: 8
+					id: "439B6B17EB5AB1B0"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "07E0DBB668869001"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "饰品线·起点"
+			tasks: [{
+				id: "6837B9C956744DDC"
+				item: "xiaoxiang_cultivation:hu_xin_yu_low"
+				type: "item"
+			}]
+			title: "首件饰品"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["07E0DBB668866991"]
+			description: [
+				"护心玉+金丝手套+雷纹护腕，三件中品饰品齐备。"
+				"雷纹护腕的雷系加成后期仍是核心。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:golden_boots"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "65E25684F8DC1852"
+			rewards: [{
+				count: 2
+				id: "619C21B8AB2346D8"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "饰品线·小成"
+			tasks: [
+				{
+					id: "5AB0E74A30104F09"
+					item: "xiaoxiang_cultivation:hu_xin_yu_mid"
+					type: "item"
+				}
+				{
+					id: "4FCDCC75A4824C9F"
+					item: "xiaoxiang_cultivation:jin_si_shou_tao_mid"
+					type: "item"
+				}
+				{
+					id: "7E0F424F5774A153"
+					item: "xiaoxiang_cultivation:lei_wen_hu_wan_mid"
+					type: "item"
+				}
+			]
+			title: "中品饰品三件套"
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["65E25684F8DC1852"]
+			description: ["仙品雷纹护腕+仙品玄龟护符，凝视者战前的饰品答案。"]
+			icon: "minecraft:totem_of_undying"
+			id: "5E4A19C91C7DF664"
+			rewards: [
+				{
+					count: 8
+					id: "4DEC4DA916CE4F23"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E4A19C91C7D9001"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "饰品线·极致"
+			tasks: [
+				{
+					id: "26D243A6939F54A2"
+					item: "xiaoxiang_cultivation:lei_wen_hu_wan_immortal"
+					type: "item"
+				}
+				{
+					id: "745559580B690F1E"
+					item: "xiaoxiang_cultivation:xuan_gui_hu_fu_immortal"
+					type: "item"
+				}
+			]
+			title: "仙品饰品"
+			x: 24.0d
+			y: -2.0d
+		}
+	]
+	title: "§6炼器百艺"
+}

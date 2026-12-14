@@ -1,0 +1,7 @@
+domainEnvironment = true
+#0 = 64 eyes, 1 = 96 eyes, 2 = 128 eyes and full spatial effects. This never changes server damage coverage.
+#Range: 0 ~ 2
+detail = 2
+#Range: 0.15 ~ 1.0
+effectOpacity = 1.0
+

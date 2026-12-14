@@ -1,0 +1,446 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E3A0000000000005"
+	group: "74A58FAAC775F6D0"
+	icon: "doupo:spell_book_bajibeng"
+	id: "4E00000000000100"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【章节】毒体斗技：三条战斗支线 + 斗破终局；本章共 10 关。"
+				"【前置】天地为炉·炉与火。"
+				"【目标】提交 4 份「凡兽精血」，领取《战法书：八极崩》。"
+				"【判定】任务提交 4 份凡兽精血；战法书由任务奖励发放。"
+				"【要点】上品战法；在战法台研习后装入战法栏，空手短按左键即可起手。"
+				"【顺序】八极崩、风之极、厄难毒体三线可并行；终极关「万火长明」在最后。"
+				"【奖励】中品灵石×16、《战法书：八极崩》。"
+			]
+			icon: "doupo:spell_book_bajibeng"
+			id: "4E00000000000101"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000103"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "54993C616F87E7ED"
+					item: "doupo:spell_book_bajibeng"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "凡兽精血换战法"
+			tasks: [{
+				count: 4L
+				id: "4E00000000000102"
+				item: "xiaoxiang_cultivation:beast_blood_essence_low"
+				type: "item"
+			}]
+			title: "八极崩·入手"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000101"]
+			description: [
+				"【目标】释放一次八极崩。"
+				"【判定】完成阶段「fenjue_baji_cast」：成功释放并进入冷却即记录，不要求命中。"
+				"【要点】空手短按左键定身蓄力 3 秒，向前突进 5 格；路径造成 300% 攻击力物理伤害，随后对目标追加 7 次 120% 攻击力的破盾伤害并大幅击退。"
+				"【提示】对单体目标释放更容易吃满后续 7 段；蓄力时别被打断。"
+				"【奖励】上品灵石×8、朱砂×3、灵草×3。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4E00000000000104"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000106"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6F4E26D9123C8E61"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "689A04DCA3A92F68"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：实操"
+			tasks: [{
+				id: "50627855ABD83633"
+				stage: "fenjue_baji_cast"
+				type: "gamestage"
+			}]
+			title: "八极崩·崩山"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【定位】风之极支线入口。"
+				"【目标】提交 4 份「凡兽精血」，领取《法术书：风之极·陨杀》。"
+				"【判定】任务提交 4 份凡兽精血；法术书由任务奖励发放。"
+				"【要点】上品木系法术；指尖风旋压缩 0.8 秒后射出高速贯穿风极光，冷却 10 秒。"
+				"【提示】和八极崩是两条独立支线，材料够可以一起做。"
+				"【奖励】中品灵石×16、《法术书：风之极·陨杀》。"
+			]
+			icon: "doupo:spell_book_fengzhiji_yunsha"
+			id: "4E00000000000107"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000109"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2E72699B2B1D5DC8"
+					item: "doupo:spell_book_fengzhiji_yunsha"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "凡兽精血换法术"
+			tasks: [{
+				count: 4L
+				id: "4E00000000000108"
+				item: "xiaoxiang_cultivation:beast_blood_essence_low"
+				type: "item"
+			}]
+			title: "风之极·陨杀"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E00000000000107"]
+			description: [
+				"【目标】释放一次风之极·陨杀。"
+				"【判定】完成阶段「fenjue_wind_cast」：成功释放并进入冷却即记录，不要求命中。"
+				"【要点】风极光会贯穿路径上的目标并留下短暂空间裂隙；贴脸释放可让裂隙覆盖更多身位。"
+				"【提示】对成排敌人释放收益最高；空放也能完成。"
+				"【奖励】上品灵石×8、朱砂×3、灵草×3。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4E0000000000010A"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000010C"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5A3CD803B7042AE7"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7D5AB9F3ADB1F94E"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：实操"
+			tasks: [{
+				id: "4AB76686EA794686"
+				stage: "fenjue_wind_cast"
+				type: "gamestage"
+			}]
+			title: "风之极·贯穿"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E00000000000104"]
+			description: [
+				"【定位】毒体支线核心。"
+				"【目标】觉醒「厄难毒体」仙体。"
+				"【判定】完成阶段「du_body」。"
+				"【获取】厄难毒体不是自然掉落或炼丹产物；拥有管理员权限/开启作弊后执行 `/dubody set @s`（管理员也可对玩家执行 `/dubody set <玩家>`），约 1 秒内本关自动完成。"
+				"【要点】修炼效率 +200%；受到中毒/凋零伤害改为治疗等量生命；攻击附加中毒 III 与凋零 III（5 秒，重复命中刷新）。"
+				"【提示】前置：八极崩·崩山；毒体与异火收集是两条独立支线，按【获取】指令觉醒即可。"
+				"【奖励】极品灵石×8、虚空晶×2。"
+			]
+			icon: "doupo:youming_fire"
+			id: "4E0000000000010D"
+			rewards: [
+				{
+					count: 8
+					id: "1B3EB54BDA83D81E"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2FA7B72F799E64D9"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：觉醒仙体"
+			tasks: [{
+				id: "4E8B52365CA4C817"
+				stage: "du_body"
+				type: "gamestage"
+			}]
+			title: "厄难毒体"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0000000000010D"]
+			description: [
+				"【目标】在厄难毒体状态下，让 5 格内敌人持续中毒。"
+				"【判定】完成阶段「du_domain」。"
+				"【要点】领域每秒造成 10 点生命伤害，目标可用灵力/仙力抵消；炼化过异火者免疫厄毒。"
+				"【提示】打群怪时自动触发；对 Boss 主要起压制/破盾辅助。"
+				"【奖励】上品灵石×8、朱砂×3、灵草×3。"
+			]
+			icon: "minecraft:fermented_spider_eye"
+			id: "4E00000000000110"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000112"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "241C512E1A39B7A5"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "04B59CB06D6ED4A1"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：领域生效"
+			tasks: [{
+				id: "7C3457C70DE3732F"
+				stage: "du_domain"
+				type: "gamestage"
+			}]
+			title: "厄毒领域"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000110"]
+			description: [
+				"【目标】找到并击败美杜莎女王。"
+				"【判定】击杀 1 只「美杜莎女王」。"
+				"【要点】伽玛帝国蛇人族女王「美杜莎女王 伽玛帝国」，半蛇／人身双形态；可用刷怪蛋或前往蛇人族领地寻找。"
+				"【提示】先完成厄毒领域再挑战；被石化时无法行动，带解毒/免控手段。"
+				"【形态】半蛇形态贴身缠斗、蛇尾横扫，人身形态远程石化控场；两种形态都要防石化，带解毒或免控手段再上。"
+				"【奖励】极品灵石×8、凡兽精血×2、灵草×3。"
+			]
+			icon: "doupo:meidusa_jiama_spawn_egg"
+			id: "4E00000000000113"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000115"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6AC5FB9E5F4F35ED"
+					item: "xiaoxiang_cultivation:beast_blood_essence_low"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "70BF0C338328AA87"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：击杀"
+			tasks: [{
+				entity: "doupo:meidusa_jiama"
+				id: "0D101815B8874549"
+				type: "kill"
+				value: 1L
+			}]
+			title: "美杜莎女王"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000113"]
+			description: [
+				"【目标】找到萧炎（三年之约形态），走到他 16 格以内。"
+				"【判定】完成阶段「du_xiaoyan_met」：靠近 16 格内自动记录，不需要右键/交互。"
+				"【要点】可用刷怪蛋或在地图中寻找；他与异火/焚诀线有联动。"
+				"【提示】靠近即可，不必击杀；若找不到，用刷怪蛋在安全区召唤。"
+				"【身份】Boss 修士「萧炎 三年之约」（doupo:xiaoyan_sannianzhiyue）；他与异火、焚诀线联动，靠近即记录，不必开战。"
+				"【奖励】极品灵石×16、朱砂×3、灵草×3。"
+			]
+			icon: "doupo:xiaoyan_sannianzhiyue_spawn_egg"
+			id: "4E00000000000116"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000118"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "15F50E185DE5743F"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6A88BE4FF13EF6EE"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "判定：靠近"
+			tasks: [{
+				id: "5EC291CE28FC32AD"
+				stage: "du_xiaoyan_met"
+				type: "gamestage"
+			}]
+			title: "萧炎·三年之约"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【定位】异火战斗法术。"
+				"【目标】获得并持有《法术书：佛怒火莲》。"
+				"【判定】持有法术书即可完成；奖励另附 1 个异火精粹。"
+				"【来源】焚塔高层/顶层宝箱。"
+				"【学习】至少炼化 1 种异火，否则无法学习；每炼化 1 种异火，佛怒火莲伤害 +50%；消耗仙力，未成仙时消耗等量灵力。"
+				"【提示】先确认「异火图鉴」中已有已炼化异火；与风之极支线并行。"
+				"【奖励】极品灵石×8、异火精粹。"
+			]
+			icon: "xiaoxiang_cultivation:spell_book_buddha_fire_lotus"
+			id: "4E00000000000230"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000232"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E00000000000233"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "异火愈多，火莲愈强"
+			tasks: [{
+				id: "4E00000000000231"
+				item: "xiaoxiang_cultivation:spell_book_buddha_fire_lotus"
+				type: "item"
+			}]
+			title: "佛怒火莲"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4E0000000000005C"
+				"4E00000000000070"
+				"4E00000000000069"
+				"4E00000000000110"
+			]
+			description: [
+				"【定位】斗破苍穹篇终局。"
+				"【目标】焚诀大成、帝炎在手、精粹入囊、丹道贯通、毒体领域成型。"
+				"【判定】完成阶段「fenjue_grandmaster」。"
+				"【前置】异火线「万火归一」、精粹线「精粹积攒」、丹道线「收炉清点」、毒体线「厄毒领域」全部完成。"
+				"【要点】功法、异火、丹道、精粹、毒体五线合流，斗破篇到此收官；完成后回主境界线继续。"
+				"【奖励】极品灵石×8、修为果×2、灵草×3。"
+			]
+			icon: "minecraft:beacon"
+			id: "4E00000000000073"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000075"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2B506EC424F4397C"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6F255D25BA4ABFF8"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "斗破一脉收官"
+			tasks: [{
+				id: "485474A13CF16F9C"
+				stage: "fenjue_grandmaster"
+				type: "gamestage"
+			}]
+			title: "万火长明"
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+	title: "§c毒体斗技"
+}

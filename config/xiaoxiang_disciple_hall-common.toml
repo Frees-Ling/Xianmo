@@ -1,0 +1,78 @@
+
+[disciplehall]
+
+	[disciplehall.tournament]
+		#是否使用真实化身在擂台互殴；关闭后退化为数值结算（看台化身照常生成）
+		live_battle = true
+		#是否举办真龙级大比（仙身弟子专属，每 35 游戏日一届）
+		dragon_tournament = true
+
+	[disciplehall.realm_follow]
+		#穿越灵界界门时单次随行的弟子上限，超出的弟子留在原界
+		#Range: 0 ~ 64
+		max = 8
+
+	[disciplehall.recall]
+		#宗主每日跨维度召集弟子的次数上限（旧版为 5，至少保留 5）
+		#Range: 5 ~ 100
+		daily_limit = 5
+
+[tournament]
+	#宗门内大比多少游戏日举办一届
+	#Range: 1 ~ 3650
+	inner_interval_days = 8
+	#首届宗门内大比开启的游戏日
+	#Range: 1 ~ 3650
+	first_inner_day = 78
+	#跨宗门大比每宗发起/应战的冷却游戏日
+	#Range: 1 ~ 3650
+	cross_cooldown_days = 14
+	#天地玄黄层级内是否只允许同境界匹配；默认 false，层内可跨境界对决
+	strict_same_realm = false
+	#真龙大比多少游戏日举办一届
+	#Range: 1 ~ 3650
+	dragon_interval_days = 35
+	#首届真龙大比开启的游戏日
+	#Range: 1 ~ 3650
+	dragon_first_day = 35
+	#真龙大比至少拉取的宗门数
+	#Range: 2 ~ 8
+	dragon_sects_min = 3
+	#真龙大比最多拉取的宗门数
+	#Range: 2 ~ 8
+	dragon_sects_max = 4
+	#每宗最多参赛的仙身弟子数
+	#Range: 1 ~ 8
+	dragon_per_sect = 4
+	#调试用：立即筹备一届真龙大比
+	dragon_debug_autostart = false
+	#AI 弟子单场比赛时限（秒），超时按剩余生命百分比判定
+	#Range: 1 ~ 3650
+	match_seconds = 120
+	#玩家亲自上场单场比赛时限（秒）
+	#Range: 1 ~ 3650
+	player_match_seconds = 180
+	#每宗最多生成多少名看台观战化身
+	#Range: 1 ~ 3650
+	spectator_limit = 48
+	#调试用：服务器启动后立即为在线玩家所在宗门开启一届大比
+	debug_autostart = false
+
+	[tournament.arena]
+		#演武场物品是否自动建造建筑；false 时只登记擂台中心坐标
+		auto_build = true
+		#演武场建造是否消耗宗门仓库建材；关闭后免费建造，便于测试
+		material_cost = true
+		#Range: 0 ~ 100000
+		cost_stone = 300
+		#Range: 0 ~ 100000
+		cost_red = 80
+		#Range: 0 ~ 100000
+		cost_white = 120
+		#Range: 0 ~ 100000
+		cost_roof = 150
+		item_stone = "minecraft:stone_bricks"
+		item_red = "minecraft:red_terracotta"
+		item_white = "minecraft:white_terracotta"
+		item_roof = "minecraft:dark_prismarine"
+

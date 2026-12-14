@@ -1,0 +1,43 @@
+
+[beastify]
+	#High-realm NPCs walk when idle and use flight for aerial pursuit or short blocked-route recovery. Native travel, skills and qi costs remain active.
+	tactical_npc_flight = true
+	#Entity ids that get generic beast cultivation. Listed vanilla farm animals are not replaced.
+	entities = ["minecraft:zombie", "minecraft:skeleton", "minecraft:spider", "minecraft:zombie_villager", "minecraft:husk", "minecraft:stray", "minecraft:elder_guardian", "minecraft:warden"]
+	#Default wild realm for configured elite entities.
+	elite_default_realm = "SOUL_FORMATION"
+	#New elites match by entity ID for any spawn method. Format: entity_id[|realm_or_DEFAULT[|lineage_id]].
+	#Omit realm to use elite_default_realm; omit lineage for no special bloodline. First matching entry wins.
+	#Legacy entries still read ID, realm, and lineage; spawn type, structure, and biome are ignored.
+	elite_spawn_rules = ["minecraft:elder_guardian", "minecraft:warden"]
+	#Reserved yao-wang entity ids. They are not activated as ordinary elites yet.
+	yao_wang_ids = ["minecraft:wither", "minecraft:ender_dragon"]
+	#Realm granted when an entity is first awakened.
+	initial_realm = "QI_REFINING"
+	#Maximum realm for natural advancement of unrecruited ordinary beasts; does not change birth weights.
+	wild_realm_cap = "NASCENT_SOUL"
+	#Qi accumulated per progression tick.
+	#Range: 1 ~ 1000000
+	qi_per_gain = 1
+	#Ticks between progression ticks (100 = one gain every 5s).
+	#Range: 1 ~ 6000
+	gain_interval_ticks = 100
+	#Curve coefficient: total qi for layer L is qi_per_layer * L * L.
+	#Range: 1 ~ 1000000
+	qi_per_layer = 40
+	#Chance for a listed vanilla beast to spawn holding a fragment technique book; held books always drop.
+	#Range: 0.0 ~ 1.0
+	vanilla_fragment_book_chance = 0.025
+	#Replace vanilla cows, sheep, pigs and chickens with cultivated ones.
+	replace_vanilla_animals = true
+	#Crop items needed for one trade (cow -> milk, sheep -> wool).
+	#Range: 1 ~ 59
+	trade_cost = 3
+	#Chance that a sheep with wool drops it when killed (0 disables the drop).
+	#Range: 0.0 ~ 1.0
+	wool_kill_drop_chance = 0.5
+	#Cancel vanilla hostile mob spawns except /summon and spawn eggs.
+	ban_hostile_spawns = false
+	#Cancel squid / glow squid spawns except /summon and spawn eggs.
+	ban_squid_spawns = false
+

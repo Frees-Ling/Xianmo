@@ -1,0 +1,148 @@
+
+#白的修仙拓展：本附属新增的开关与数值项。
+#改动只影响本附属叠加的内容，本体原有公式与数值不变。
+#伤害与判定在服务端结算，多人游戏时以服务端的这份文件为准；建议服务端与客户端的同名配置保持一致。
+[bodyArtExtension]
+	#「体修拓展」总开关，默认 true。
+	#开启：本附属关于「撼天武典」的全部改动正常生效。
+	#关闭：本附属关于「撼天武典」的全部改动（含伤害加成、擒拿与位移修正、不可闪避、
+	#      法身显化抓取、格挡条、水中施展、撼天战式发光）全部失效。
+	#「撼天之魂」的体质专有效果不受此开关影响。
+	enabled = true
+	#允许疾速反应加快撼天招式。
+	rapidReaction = true
+	#让撼天冲拳原地出拳。
+	stationaryPunch = true
+	#启用擒拿追击提前量、握持移动和投掷位移修正。
+	grabMovement = true
+	#允许附属放宽已锁定目标的擒拿接触距离。
+	grabReach = true
+	#允许附属绕过法身显化的擒拿拒绝判定。
+	grabImmortalBodyOverride = true
+	#允许附属解除水中施展撼天战式的限制。
+	castInWater = true
+	#允许附属解除岩浆中施展撼天战式的限制。
+	castInLava = true
+	#启用训练假人的视线、擒拿和方块保护适配。
+	trainingDummyCompatibility = true
+	#允许定向猛击按本体地形规则破坏方块。
+	slamTerrainDamage = true
+	#显示双臂立架的剩余承伤量。
+	guardBar = true
+	#开启撼天战式时，仅向施法者显示附近生物的轮廓。
+	stanceGlow = true
+	#撼天战式发光半径，单位为格。
+	#Range: 0.0 ~ 64.0
+	stanceGlowRange = 10.0
+
+#「神识锁定」开关，默认 true。
+#关闭：按键无效，所有与神识锁定有关的功能（锁定、灵力/仙力消耗、提示）全部失效。
+#开启：按键可在「控制」中绑定，未绑定默认不占用任何按键。
+[divineSense]
+	#是否启用神识锁定，默认 true。
+	enabled = true
+	#神识基础锁定距离，单位为格，另计目标体型。
+	#Range: 0.0 ~ 128.0
+	range = 32.0
+	#每秒消耗最大灵力或仙力的百分比，1.0 = 1%，0 = 不消耗。
+	#Range: 0.0 ~ 100.0
+	percentPerSecond = 1.0
+
+#「自动科技修复」开关，默认 true。
+#只控制本附属对本体「自动炼丹／自动炼器」界面里「自动运作」按键的修复，不影响其它内容。
+#开启：服务器的点击改用本附属自己的校验＋服务端直接生效，
+#      即使本体的点击校验（炉体结构、宗门领地、网络储存权限等）静默拒绝也能正常开关。
+#关闭：该修复失效，完全走本体原有实现。
+[autoTechFix]
+	#是否启用自动炼丹／自动炼器「自动运作」按键修复，默认 true。
+	enabled = true
+
+#撼天武典：本附属新增的数值项。
+#改动只影响本附属叠加的加成，本体原有公式与数值不变。
+[physique]
+	#每一点根骨（筋骨）额外增加的体修伤害，单位是百分比。
+	#0.01 = 每点 +0.01%，无上限（按乘法叠加）；0 = 关闭这项加成。
+	#首次升级会将旧默认值更新为 0.01，其他自定义值照常读取。
+	#Range: 0.0 ~ 10000.0
+	bodyArtPercentPerPoint = 0.01
+	updatedPointDamageDefault = true
+	#保留此标记以免下次启动重复迁移筋骨倍率。
+	rebalancedPointDamageDefault = true
+
+#撼天武典相关法术额外附加的「近战伤害 × 倍率」。
+#总倍率以 0.3 为基准缩放：0.3 = 各招按自己的单招倍率生效（默认）；0.6 = 全部翻倍。
+#实际倍率 = 单招倍率 × (总倍率 ÷ 0.3)，两项都保持默认时仍是 0.3，不会重复叠加。
+[melee]
+	#全部招式的额外近战伤害总倍率，默认 0.3。
+	#Range: 0.0 ~ 1000.0
+	totalMultiplier = 0.3
+
+	#可造成伤害的招式各自的额外近战伤害倍率，默认全部 0.3。
+	[melee.perSpell]
+		#冲拳（撼天战式） 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		punch = 0.3
+		#踢击・崩山重踢 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		kick = 0.3
+		#震空冲击・踏地震波 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		stomp = 0.3
+		#坠地・陨星震落（落地结算） 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		plunge = 0.3
+		#擒拿・回身投掷 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		throw = 0.3
+		#擒拿・冲天而起 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		sky = 0.3
+		#擒拿・疾影连式 的额外近战伤害倍率，默认 0.3。
+		#Range: 0.0 ~ 1000.0
+		carryDash = 0.3
+
+#撼天武典熟练度。以服务端为准，改动后重新启动服务器，单人游戏退出并重新进入存档。
+[hantianMastery]
+	#伤害招式对单个目标实际造成至少 5 点伤害后，每次出招增加的点数，默认 8。命中多个目标只算一次，演武木人桩不计。0 = 关闭。
+	#Range: > 0
+	damageHitPoints = 8
+	#格挡、闪避、轻功、瞬身、探手等非伤害动作各自累计的有效释放次数。
+	#Range: > 1
+	releasesPerAward = 3
+	#非伤害动作每累计达标一次增加的点数。0 = 暂停此类累计和奖励。
+	#Range: > 0
+	releasePoints = 2
+	#开启后，撼天战式和疾速反应每次成功启用，以及撼天·不屈每次实际触发，各加 1 点。关闭后加成类不计。
+	buffEarnsMastery = false
+	#保留此标记，避免反复迁移攻击熟练度的旧默认值。
+	rebalancedDamageHitDefault = true
+	#保留此标记，避免反复迁移旧版的 6 点默认值。
+	updatedDamageThresholdDefault = true
+
+#撼天·不屈与混沌大道级的撼天·决意。数值与显示开关以服务器启动时加载的配置为准。
+[hantianResolve]
+	#开启后，霸体不会代替手动开启撼天战式。
+	requireManualStance = true
+	#混沌大道级时，将撼天·不屈替换为撼天·决意。
+	enabled = true
+	#显示决意剩余时间金色长条。
+	showHud = true
+	#Range: 1 ~ 3600
+	durationSeconds = 25
+	#Range: 1 ~ 86400
+	cooldownSeconds = 300
+	#Range: 0 ~ 3600
+	recoveryLockSeconds = 10
+	#Range: 0.0 ~ 100.0
+	healthRecoveryPercentPerSecond = 10.0
+	#Range: 0.0 ~ 100.0
+	qiRecoveryPercentPerSecond = 10.0
+	#Range: 0.0 ~ 100.0
+	damageReductionPercent = 30.0
+	#Range: 1.0 ~ 100.0
+	physicalAttributeMultiplier = 2.0
+	#Range: 0.0 ~ 10000.0
+	unlockedMoveDamageBonusPercent = 65.0
+	#Range: 0.0 ~ 100.0
+	exitHealthLossPercent = 50.0
+

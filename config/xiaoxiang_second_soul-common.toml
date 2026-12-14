@@ -1,0 +1,27 @@
+
+#第二元婴通用数值
+[second_soul]
+	#凝炼第二元婴时消耗当前血量的百分比，至少保留 1 点生命。
+	#Range: 0.0 ~ 100.0
+	unlockHealthPercent = 60.0
+	#凝炼第二元婴时消耗的寿元，单位年。
+	#Range: 0 ~ 100000
+	unlockLifespanYears = 120
+	#凝炼第二元婴时增加的骨龄，单位年。
+	#Range: 0 ~ 100000
+	unlockBoneAgeYears = 80
+	#换体期望消耗灵气上限的百分比；只扣当前可用灵气，不再阻止换体。
+	#Range: 0.0 ~ 100.0
+	switchQiPercent = 5.0
+	#换体期望消耗的最低值；灵气不足时扣到 0，不再阻止换体。
+	#Range: 0 ~ 1000000000
+	switchMinQi = 2000
+	#切换冷却，单位 tick；20 tick = 1 秒。
+	#Range: 0 ~ 72000
+	switchCooldownTicks = 600
+	#第二元婴化身死亡后，元婴受损无法出窍的时长，单位 tick。
+	#Range: 0 ~ 72000
+	avatarDeathDisableTicks = 12000
+	#第二元婴化身状态下是否显示灵魂火焰粒子。
+	avatarAura = true
+

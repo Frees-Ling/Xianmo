@@ -1,0 +1,676 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000022"
+	group: "4AEE09ADE17DA4C7"
+	icon: "primordial_xiaoxiang_bridge:luchen_low"
+	id: "23AACC0E6CDE9E44"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】听剑问道"
+				"【推荐】合体—大乘"
+				"【产出】剑体、魔剑戮尘"
+				"【提示】本章共 18 关，入口关「凡人之体」；分支与收集关可后补，不阻断下一章。"
+				"陆沉起源自带「凡人之体」：凡躯未醒，无法积累修为。"
+				"此体质不靠打坐与丹药，唯有一途——亲手击败三条末影龙，觉醒戮尘剑体，并获得魔剑「戮尘」。"
+				"确认后领取前置奖励，前往末地。"
+			]
+			icon: "minecraft:end_crystal"
+			id: "0B7E9E88AEAD5A68"
+			rewards: [
+				{
+					count: 8
+					id: "0C91CC463821B4F1"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0B7E9E88AEAD9001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+				{
+					id: "483DAE38C2BE4C24"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "以凡躯踏上剑途"
+			tasks: [{
+				id: "525797ACC53ED1A8"
+				stage: "luchen_mortal_body"
+				type: "gamestage"
+			}]
+			title: "凡人之体"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B7E9E88AEAD5A68"]
+			description: [
+				"必须以本人之手击杀，三条末影龙累计计算。"
+				"击败后凡人之体觉醒为「戮尘剑体」，同时获得下品魔剑「戮尘」。"
+				"觉醒后修行方式改变：挥剑命中即可汲取修为与五类属性，打坐与丹药不再增长修为。"
+			]
+			icon: "minecraft:dragon_head"
+			id: "0D34BB8950D75526"
+			rewards: [
+				{
+					count: 4
+					id: "36C4D6F5F4B6887E"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0D34BB8950D79001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "亲手击败三条末影龙"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "213B38C2F0A22655"
+				type: "kill"
+				value: 3L
+			}]
+			title: "屠龙三斩"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D34BB8950D75526"]
+			description: [
+				"觉醒戮尘剑体时自动获得，初始为下品。"
+				"魔剑永不磨损，以斩万物之力反哺持剑者。"
+				"挥剑命中即可汲取修为与属性，无需破坏目标；草木土石亦可反复淬剑，所得较少。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_low"
+			id: "68AE85B23D3C2E0E"
+			rewards: [
+				{
+					id: "07AF5CE91D922DCD"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "68AE85B23D3C9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "觉醒即得"
+			tasks: [{
+				id: "767025AD2480471C"
+				item: "primordial_xiaoxiang_bridge:luchen_low"
+				type: "item"
+			}]
+			title: "下品·戮尘"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["68AE85B23D3C2E0E"]
+			description: [
+				"累计有效斩击达到 1,000 次，魔剑自动进阶为「中品·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_mid"
+			id: "61EFBAA5C3626DCF"
+			rewards: [
+				{
+					count: 2
+					id: "0EBC762999AFEADC"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "61EFBAA5C3629001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 1,000"
+			tasks: [{
+				id: "0AC16FB090E4BB6F"
+				item: "primordial_xiaoxiang_bridge:luchen_mid"
+				type: "item"
+			}]
+			title: "中品·戮尘"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["61EFBAA5C3626DCF"]
+			description: [
+				"累计有效斩击达到 5,000 次，魔剑自动进阶为「上品·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_high"
+			id: "792D9FED83D36F57"
+			rewards: [
+				{
+					count: 3
+					id: "13B162A8DFDEDF7B"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "792D9FED83D39001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 5,000"
+			tasks: [{
+				id: "28CE8CF31202D777"
+				item: "primordial_xiaoxiang_bridge:luchen_high"
+				type: "item"
+			}]
+			title: "上品·戮尘"
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["792D9FED83D36F57"]
+			description: [
+				"累计有效斩击达到 15,000 次，魔剑自动进阶为「极品·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_supreme"
+			id: "1D5174556062EB98"
+			rewards: [
+				{
+					count: 4
+					id: "01734D5C1C4C309C"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1D51745560629001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 15,000"
+			tasks: [{
+				id: "4328301D8E9C0013"
+				item: "primordial_xiaoxiang_bridge:luchen_supreme"
+				type: "item"
+			}]
+			title: "极品·戮尘"
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D5174556062EB98"]
+			description: [
+				"累计有效斩击达到 40,000 次，魔剑自动进阶为「仙品·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_immortal"
+			id: "033966E1DF0CC31F"
+			rewards: [
+				{
+					count: 5
+					id: "3FE4A5580F5E9C61"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "033966E1DF0C9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 40,000"
+			tasks: [{
+				id: "57959B5698D8D28C"
+				item: "primordial_xiaoxiang_bridge:luchen_immortal"
+				type: "item"
+			}]
+			title: "仙品·戮尘"
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["033966E1DF0CC31F"]
+			description: [
+				"累计有效斩击达到 100,000 次，魔剑自动进阶为「神品·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_divine"
+			id: "343411E0D86CEB5D"
+			rewards: [
+				{
+					count: 6
+					id: "7D96FBAFFB69839D"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "343411E0D86C9001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 100,000"
+			tasks: [{
+				id: "016C8D6E167EA6FA"
+				item: "primordial_xiaoxiang_bridge:luchen_divine"
+				type: "item"
+			}]
+			title: "神品·戮尘"
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["343411E0D86CEB5D"]
+			description: [
+				"累计有效斩击达到 250,000 次，魔剑自动进阶为「先天·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_innate"
+			id: "1ADB9E544B6B0495"
+			rewards: [
+				{
+					count: 7
+					id: "747252BF9A691A43"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1ADB9E544B6B9001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 250,000"
+			tasks: [{
+				id: "6037180FE2AD546B"
+				item: "primordial_xiaoxiang_bridge:luchen_innate"
+				type: "item"
+			}]
+			title: "先天·戮尘"
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1ADB9E544B6B0495"]
+			description: [
+				"累计有效斩击达到 600,000 次，魔剑自动进阶为「混沌·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_chaos"
+			id: "244D133484D7EED2"
+			rewards: [
+				{
+					count: 8
+					id: "6BCA2BC1EF17DE16"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "244D133484D79001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 600,000"
+			tasks: [{
+				id: "46DD07012127AD05"
+				item: "primordial_xiaoxiang_bridge:luchen_chaos"
+				type: "item"
+			}]
+			title: "混沌·戮尘"
+			x: 17.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["244D133484D7EED2"]
+			description: [
+				"累计有效斩击达到 1,500,000 次，魔剑自动进阶为「鸿蒙·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_hongmeng"
+			id: "041B444FE39C5D54"
+			rewards: [
+				{
+					count: 9
+					id: "3036169F77B8032F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "041B444FE39C9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 1,500,000"
+			tasks: [{
+				id: "6E9CB5A087D3FA09"
+				item: "primordial_xiaoxiang_bridge:luchen_hongmeng"
+				type: "item"
+			}]
+			title: "鸿蒙·戮尘"
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["041B444FE39C5D54"]
+			description: [
+				"累计有效斩击达到 3,000,000 次，魔剑自动进阶为「开天·戮尘」。"
+				"每名修士的可斩取次数独立计算；修士境界越高，斩获越丰。"
+				"此任务凭持有该品阶魔剑确认。"
+			]
+			icon: "primordial_xiaoxiang_bridge:luchen_heaven"
+			id: "563B85FFDE1AADF3"
+			rewards: [
+				{
+					count: 10
+					id: "3FD9E253F05300F9"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "563B85FFDE1A9001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计斩击 3,000,000"
+			tasks: [{
+				id: "27494B0653F037DC"
+				item: "primordial_xiaoxiang_bridge:luchen_heaven"
+				type: "item"
+			}]
+			title: "开天·戮尘"
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0D34BB8950D75526"]
+			description: [
+				"挥出红色剑气，斩击前方敌人；无施放冷却，每次消耗 2 灵力。"
+				"领悟条件：觉醒剑体后领悟。"
+				"确认后标记为已领悟。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "6FCB00A776ADAB95"
+			rewards: [
+				{
+					count: 6
+					id: "162214BDDC05560F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6FCB00A776AD9001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+				{
+					id: "62A27FD6B284F6FE"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "觉醒剑体后领悟"
+			tasks: [{
+				id: "70B74EE699F85D66"
+				stage: "luchen_skill_zhanchen"
+				type: "gamestage"
+			}]
+			title: "斩尘"
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6FCB00A776ADAB95"]
+			description: [
+				"锁定瞄准的敌人，飞剑无视地形与追击距离持续斩击，直至目标死亡；再次施放可收剑。"
+				"领悟条件：元婴期领悟。"
+				"确认后标记为已领悟。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "2AF7AA98DFB242EB"
+			rewards: [
+				{
+					count: 6
+					id: "552DABF36D3EACC8"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2AF7AA98DFB29001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+				{
+					id: "55D879CADFA73A93"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "元婴期领悟"
+			tasks: [{
+				id: "735CB2F25E74A7A1"
+				stage: "luchen_skill_zhuihun"
+				type: "gamestage"
+			}]
+			title: "离手追魂"
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2AF7AA98DFB242EB"]
+			description: [
+				"凝出二十四格巨剑，自高空坠下，重击瞄准区域的敌人。"
+				"领悟条件：化神期领悟。"
+				"确认后标记为已领悟。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "6CE1DE80CA9B0071"
+			rewards: [
+				{
+					count: 6
+					id: "24753BC7F8E2DD26"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6CE1DE80CA9B9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "45997E536F102971"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "化神期领悟"
+			tasks: [{
+				id: "6818194D1F1E9F9E"
+				stage: "luchen_skill_zhuixiao"
+				type: "gamestage"
+			}]
+			title: "坠霄斩"
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6CE1DE80CA9B0071"]
+			description: [
+				"斩出宽达十六格的赤红十字剑锋，沿途伤敌，并截断命中范围内可反制的敌方飞行术法。"
+				"领悟条件：炼虚期领悟。"
+				"确认后标记为已领悟。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5EADB026D2F9760A"
+			rewards: [
+				{
+					count: 6
+					id: "315066D7CBDCA5FF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5EADB026D2F99001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					id: "21550CD5EFCCA726"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "炼虚期领悟"
+			tasks: [{
+				id: "59B647D72BC8EBD5"
+				stage: "luchen_skill_duanfa"
+				type: "gamestage"
+			}]
+			title: "断法"
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5EADB026D2F9760A"]
+			description: [
+				"专属法相显化起身后升至四十八格高空，右侧持剑，双手合剑引出冲天红光，展开持久伤害的戮尘剑域，一百二十八道飞剑连续向下落刺；再次施放结束。"
+				"领悟条件：合体期领悟·极品神通。"
+				"确认后标记为已领悟。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "0EADC2F23DB79184"
+			rewards: [
+				{
+					count: 6
+					id: "3C767777F16E19FD"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0EADC2F23DB79001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+				{
+					id: "43AA0001F62C38CF"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "合体期领悟·极品神通"
+			tasks: [{
+				id: "598B6514528C031D"
+				stage: "luchen_skill_faxiang"
+				type: "gamestage"
+			}]
+			title: "戮尘剑域"
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0EADC2F23DB79184"]
+			description: [
+				"主手、法宝栏或本命法宝栏装备剑即可施放。"
+				"按住施法键，飞剑在后上方逐渐显化，蓄满仍悬停待发；松开后已凝成的飞剑齐发，持续打击瞄准区域。"
+				"默认 1 把，最多 20000 把；释放消耗 140 灵力，冷却 14 秒。"
+			]
+			icon: "xiaoxiang_cultivation:spell_book_primordial_luchen_wanzong"
+			id: "5849BF4048169792"
+			rewards: [
+				{
+					count: 16
+					id: "4252203A8038DAB9"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5849BF4048169001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "大乘期·通用极品剑术"
+			tasks: [{
+				id: "3B2BBFA51E70F189"
+				item: "xiaoxiang_cultivation:spell_book_primordial_luchen_wanzong"
+				type: "item"
+			}]
+			title: "万剑归宗"
+			x: 15.5d
+			y: -2.5d
+		}
+	]
+	title: "§b戮尘剑体"
+}

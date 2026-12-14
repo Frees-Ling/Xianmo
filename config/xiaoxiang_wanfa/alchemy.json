@@ -1,0 +1,43 @@
+{
+  "rankCapEnabled": true,
+  "stopXpAtCap": true,
+  "realmRankCap": {
+    "MORTAL": "apprentice",
+    "QI_REFINING": "rank_2",
+    "FOUNDATION_BUILDING": "rank_3",
+    "GOLDEN_CORE": "rank_4",
+    "NASCENT_SOUL": "rank_5",
+    "SOUL_FORMATION": "rank_6",
+    "VOID_REFINING": "rank_7",
+    "BODY_INTEGRATION": "rank_8",
+    "MAHAYANA": "rank_9",
+    "TRIBULATION_TRANSCENDENCE": "rank_9",
+    "TRUE_IMMORTAL": "immortal",
+    "LOOSE_IMMORTAL": "immortal"
+  },
+  "proficiencyEnabled": true,
+  "proficiencyThresholds": [
+    100,
+    300,
+    800,
+    1800,
+    3000,
+    5000
+  ],
+  "tierUpBonusPerLevel": 0.03,
+  "rescueBonusPerLevel": 0.01,
+  "yieldBonusPerLevel": 0.01,
+  "maxTierUpBonus": 0.15,
+  "immortalFromLevel": 3,
+  "herbLevelPerTier": 0.34,
+  "knowledgeEnabled": true,
+  "knowledgeBands": [
+    200,
+    600,
+    1200,
+    1600
+  ],
+  "knowledgeChestChance": 0.35,
+  "knowledgeNpcChance": 0.12,
+  "knowledgePrimerOnJoin": true
+}

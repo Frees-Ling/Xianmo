@@ -1,0 +1,37 @@
+Compiled from "EntityTagStageProvider.java"
+public class dev.ftb.mods.ftblibrary.integration.stages.EntityTagStageProvider implements dev.ftb.mods.ftblibrary.integration.stages.StageProvider {
+  public dev.ftb.mods.ftblibrary.integration.stages.EntityTagStageProvider();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public boolean has(net.minecraft.world.entity.player.Player, java.lang.String);
+    Code:
+       0: aload_1
+       1: invokevirtual #23                 // Method net/minecraft/world/entity/player/Player.m_19880_:()Ljava/util/Set;
+       4: aload_2
+       5: invokeinterface #29,  2           // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+      10: ireturn
+
+  public void add(net.minecraft.server.level.ServerPlayer, java.lang.String);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokevirtual #39                 // Method net/minecraft/server/level/ServerPlayer.m_20049_:(Ljava/lang/String;)Z
+       5: pop
+       6: return
+
+  public void remove(net.minecraft.server.level.ServerPlayer, java.lang.String);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokevirtual #44                 // Method net/minecraft/server/level/ServerPlayer.m_20137_:(Ljava/lang/String;)Z
+       5: pop
+       6: return
+
+  public java.lang.String getName();
+    Code:
+       0: ldc           #48                 // String Entity Tags
+       2: areturn
+}

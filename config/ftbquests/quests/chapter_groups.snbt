@@ -1,0 +1,8 @@
+{
+	chapter_groups: [
+		{ id: "7F3A21C9D4E50816", title: "§6仙魔百艺篇" }
+		{ id: "4AEE09ADE17DA4C7", title: "§b星穹劫" }
+		{ id: "74A58FAAC775F6D0", title: "§c斗破苍穹篇" }
+		{ id: "669EC48E9EA5424D", title: "§4九境试炼" }
+	]
+}

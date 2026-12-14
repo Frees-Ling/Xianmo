@@ -1,0 +1,60 @@
+
+[spawn]
+	#Base spawn chance of small (low-grade) veins per candidate chunk.
+	#Range: 0.0 ~ 1.0
+	smallVeinChance = 0.22
+	#Base spawn chance of medium (mid-grade) veins per candidate chunk.
+	#Range: 0.0 ~ 1.0
+	mediumVeinChance = 0.14
+	#Base spawn chance of large (high-grade) veins per candidate chunk.
+	#Range: 0.0 ~ 1.0
+	largeVeinChance = 0.08
+	#Base spawn chance of giant (supreme-grade) veins per candidate chunk.
+	#Range: 0.0 ~ 1.0
+	giantVeinChance = 0.03
+	#Vein spawn chance multiplier when the candidate chunk is near a sect.
+	#Range: 0.0 ~ 10.0
+	sectChanceMultiplier = 3.0
+	#Extra ore amount/radius factor (0..1) added to veins spawning near a sect.
+	#Range: 0.0 ~ 1.0
+	sectRichnessBonus = 0.5
+
+[repair]
+	#Ore positions checked per repair pulse.
+	#Range: 1 ~ 4096
+	scanPerPulse = 64
+	#Ticks between repair pulses for small vein cores.
+	#Range: 10 ~ 72000
+	smallIntervalTicks = 120
+	#Ticks between repair pulses for medium vein cores.
+	#Range: 10 ~ 72000
+	mediumIntervalTicks = 80
+	#Ticks between repair pulses for large vein cores.
+	#Range: 10 ~ 72000
+	largeIntervalTicks = 50
+	#Ticks between repair pulses for giant vein cores.
+	#Range: 10 ~ 72000
+	giantIntervalTicks = 25
+	#Ores restored per pulse by a small vein core.
+	#Range: 1 ~ 64
+	smallAmountPerPulse = 1
+	#Ores restored per pulse by a medium vein core.
+	#Range: 1 ~ 64
+	mediumAmountPerPulse = 2
+	#Ores restored per pulse by a large vein core.
+	#Range: 1 ~ 64
+	largeAmountPerPulse = 3
+	#Ores restored per pulse by a giant vein core.
+	#Range: 1 ~ 64
+	giantAmountPerPulse = 4
+
+[particles]
+	#Range: 0 ~ 64
+	smallCoreParticles = 6
+	#Range: 0 ~ 64
+	mediumCoreParticles = 10
+	#Range: 0 ~ 64
+	largeCoreParticles = 16
+	#Range: 0 ~ 64
+	giantCoreParticles = 24
+

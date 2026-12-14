@@ -1,0 +1,308 @@
+Compiled from "SystemArtifactItem.java"
+public class com.tiandao.SystemArtifactItem extends net.minecraft.world.item.Item {
+  private final com.tiandao.SystemArtifactItem$Kind kind;
+
+  public com.tiandao.SystemArtifactItem(com.tiandao.SystemArtifactItem$Kind, net.minecraft.world.item.Item$Properties);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: invokespecial #25                 // Method net/minecraft/world/item/Item."<init>":(Lnet/minecraft/world/item/Item$Properties;)V
+       5: aload_0
+       6: aload_1
+       7: putfield      #27                 // Field kind:Lcom/tiandao/SystemArtifactItem$Kind;
+      10: return
+
+  public com.tiandao.SystemArtifactItem$Kind kind();
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field kind:Lcom/tiandao/SystemArtifactItem$Kind;
+       4: areturn
+
+  public net.minecraft.world.InteractionResultHolder<net.minecraft.world.item.ItemStack> m_7203_(net.minecraft.world.level.Level, net.minecraft.world.entity.player.Player, net.minecraft.world.InteractionHand);
+    Code:
+       0: aload_2
+       1: aload_3
+       2: invokevirtual #41                 // Method net/minecraft/world/entity/player/Player.m_21120_:(Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/item/ItemStack;
+       5: astore        4
+       7: aload_1
+       8: getfield      #47                 // Field net/minecraft/world/level/Level.f_46443_:Z
+      11: ifne          35
+      14: aload_2
+      15: instanceof    #49                 // class net/minecraft/server/level/ServerPlayer
+      18: ifeq          35
+      21: aload_2
+      22: checkcast     #49                 // class net/minecraft/server/level/ServerPlayer
+      25: astore        5
+      27: aload_0
+      28: aload         5
+      30: aload         4
+      32: invokevirtual #53                 // Method act:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+      35: aload         4
+      37: aload_1
+      38: getfield      #47                 // Field net/minecraft/world/level/Level.f_46443_:Z
+      41: invokestatic  #61                 // Method net/minecraft/world/InteractionResultHolder.m_19092_:(Ljava/lang/Object;Z)Lnet/minecraft/world/InteractionResultHolder;
+      44: areturn
+
+  private void act(net.minecraft.server.level.ServerPlayer, net.minecraft.world.item.ItemStack);
+    Code:
+       0: getstatic     #75                 // Field com/tiandao/SystemArtifactItem$1.$SwitchMap$com$tiandao$SystemArtifactItem$Kind:[I
+       3: aload_0
+       4: getfield      #27                 // Field kind:Lcom/tiandao/SystemArtifactItem$Kind;
+       7: invokevirtual #79                 // Method com/tiandao/SystemArtifactItem$Kind.ordinal:()I
+      10: iaload
+      11: tableswitch   { // 1 to 8
+                     1: 56
+                     2: 63
+                     3: 136
+                     4: 154
+                     5: 206
+                     6: 344
+                     7: 382
+                     8: 450
+               default: 506
+          }
+      56: aload_1
+      57: invokestatic  #85                 // Method com/tiandao/Menus.openShop:(Lnet/minecraft/server/level/ServerPlayer;)V
+      60: goto          506
+      63: aload_1
+      64: invokestatic  #91                 // Method com/tiandao/PlayerData.getPoints:(Lnet/minecraft/world/entity/player/Player;)I
+      67: bipush        40
+      69: if_icmpge     82
+      72: aload_1
+      73: ldc           #93                 // String §b[天道系统]§r §c轮回符需要 40 积分才能催动。
+      75: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+      78: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+      81: return
+      82: aload_1
+      83: bipush        -40
+      85: invokestatic  #107                // Method com/tiandao/PlayerData.addPoints:(Lnet/minecraft/world/entity/player/Player;I)V
+      88: aload_1
+      89: aload_1
+      90: invokevirtual #111                // Method net/minecraft/server/level/ServerPlayer.m_21233_:()F
+      93: invokevirtual #115                // Method net/minecraft/server/level/ServerPlayer.m_21153_:(F)V
+      96: aload_1
+      97: invokevirtual #119                // Method net/minecraft/server/level/ServerPlayer.m_20095_:()V
+     100: aload_1
+     101: invokevirtual #123                // Method net/minecraft/server/level/ServerPlayer.m_21219_:()Z
+     104: pop
+     105: aload_1
+     106: new           #125                // class net/minecraft/world/effect/MobEffectInstance
+     109: dup
+     110: getstatic     #131                // Field net/minecraft/world/effect/MobEffects.f_19605_:Lnet/minecraft/world/effect/MobEffect;
+     113: sipush        200
+     116: iconst_1
+     117: invokespecial #134                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;II)V
+     120: invokevirtual #138                // Method net/minecraft/server/level/ServerPlayer.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     123: pop
+     124: aload_1
+     125: ldc           #140                // String §b[天道系统]§r §a轮回符燃尽：伤势复原，代价 40 积分。
+     127: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     130: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     133: goto          506
+     136: aload_1
+     137: bipush        48
+     139: invokestatic  #146                // Method com/tiandao/ScanUtil.scan:(Lnet/minecraft/server/level/ServerPlayer;I)V
+     142: aload_1
+     143: ldc           #148                // String §b[天道系统]§r §7寻道罗盘旋转，灵机指向四方。
+     145: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     148: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     151: goto          506
+     154: bipush        10
+     156: aload_1
+     157: invokevirtual #152                // Method net/minecraft/server/level/ServerPlayer.m_217043_:()Lnet/minecraft/util/RandomSource;
+     160: bipush        71
+     162: invokeinterface #158,  2          // InterfaceMethod net/minecraft/util/RandomSource.m_188503_:(I)I
+     167: iadd
+     168: istore_3
+     169: aload_1
+     170: iload_3
+     171: invokestatic  #107                // Method com/tiandao/PlayerData.addPoints:(Lnet/minecraft/world/entity/player/Player;I)V
+     174: aload_1
+     175: invokevirtual #162                // Method net/minecraft/server/level/ServerPlayer.m_20194_:()Lnet/minecraft/server/MinecraftServer;
+     178: invokevirtual #168                // Method net/minecraft/server/MinecraftServer.m_6846_:()Lnet/minecraft/server/players/PlayerList;
+     181: aload_1
+     182: invokevirtual #172                // Method net/minecraft/server/level/ServerPlayer.m_7755_:()Lnet/minecraft/network/chat/Component;
+     185: invokeinterface #176,  1          // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+     190: iload_3
+     191: invokedynamic #188,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;I)Ljava/lang/String;
+     196: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     199: iconst_0
+     200: invokevirtual #194                // Method net/minecraft/server/players/PlayerList.m_240416_:(Lnet/minecraft/network/chat/Component;Z)V
+     203: goto          506
+     206: aload_1
+     207: invokevirtual #198                // Method net/minecraft/server/level/ServerPlayer.m_9236_:()Lnet/minecraft/world/level/Level;
+     210: ldc           #200                // class net/minecraft/world/entity/animal/Animal
+     212: new           #202                // class net/minecraft/world/phys/AABB
+     215: dup
+     216: aload_1
+     217: invokevirtual #206                // Method net/minecraft/server/level/ServerPlayer.m_20183_:()Lnet/minecraft/core/BlockPos;
+     220: invokespecial #209                // Method net/minecraft/world/phys/AABB."<init>":(Lnet/minecraft/core/BlockPos;)V
+     223: ldc2_w        #210                // double 12.0d
+     226: invokevirtual #215                // Method net/minecraft/world/phys/AABB.m_82400_:(D)Lnet/minecraft/world/phys/AABB;
+     229: invokevirtual #219                // Method net/minecraft/world/level/Level.m_45976_:(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;
+     232: astore_3
+     233: aload_3
+     234: invokeinterface #225,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     239: astore        4
+     241: aload         4
+     243: invokeinterface #230,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     248: ifeq          293
+     251: aload         4
+     253: invokeinterface #234,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     258: checkcast     #200                // class net/minecraft/world/entity/animal/Animal
+     261: astore        5
+     263: aload         5
+     265: new           #125                // class net/minecraft/world/effect/MobEffectInstance
+     268: dup
+     269: getstatic     #237                // Field net/minecraft/world/effect/MobEffects.f_19619_:Lnet/minecraft/world/effect/MobEffect;
+     272: sipush        600
+     275: iconst_0
+     276: invokespecial #134                // Method net/minecraft/world/effect/MobEffectInstance."<init>":(Lnet/minecraft/world/effect/MobEffect;II)V
+     279: invokevirtual #238                // Method net/minecraft/world/entity/animal/Animal.m_7292_:(Lnet/minecraft/world/effect/MobEffectInstance;)Z
+     282: pop
+     283: aload         5
+     285: ldc           #239                // float 6.0f
+     287: invokevirtual #242                // Method net/minecraft/world/entity/animal/Animal.m_5634_:(F)V
+     290: goto          241
+     293: aload_1
+     294: new           #55                 // class net/minecraft/world/item/ItemStack
+     297: dup
+     298: getstatic     #248                // Field net/minecraft/world/item/Items.f_42500_:Lnet/minecraft/world/item/Item;
+     301: iconst_4
+     302: invokespecial #251                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;I)V
+     305: invokestatic  #254                // Method give:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+     308: aload_1
+     309: new           #55                 // class net/minecraft/world/item/ItemStack
+     312: dup
+     313: getstatic     #257                // Field net/minecraft/world/item/Items.f_42454_:Lnet/minecraft/world/item/Item;
+     316: iconst_4
+     317: invokespecial #251                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;I)V
+     320: invokestatic  #254                // Method give:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+     323: aload_1
+     324: aload_3
+     325: invokeinterface #260,  1          // InterfaceMethod java/util/List.size:()I
+     330: invokedynamic #265,  0            // InvokeDynamic #1:makeConcatWithConstants:(I)Ljava/lang/String;
+     335: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     338: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     341: goto          506
+     344: aload_1
+     345: ldc_w         #267                // String herb
+     348: bipush        6
+     350: invokestatic  #271                // Method giveXx:(Lnet/minecraft/server/level/ServerPlayer;Ljava/lang/String;I)Z
+     353: pop
+     354: aload_1
+     355: new           #55                 // class net/minecraft/world/item/ItemStack
+     358: dup
+     359: getstatic     #274                // Field net/minecraft/world/item/Items.f_42525_:Lnet/minecraft/world/item/Item;
+     362: iconst_4
+     363: invokespecial #251                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;I)V
+     366: invokestatic  #254                // Method give:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+     369: aload_1
+     370: ldc_w         #276                // String §b[天道系统]§r §d丹心鼎吐纳：灵草×6、萤石粉×4 已凝成。
+     373: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     376: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     379: goto          506
+     382: aload_1
+     383: invokevirtual #280                // Method net/minecraft/server/level/ServerPlayer.m_21205_:()Lnet/minecraft/world/item/ItemStack;
+     386: astore_3
+     387: aload_3
+     388: invokevirtual #283                // Method net/minecraft/world/item/ItemStack.m_41619_:()Z
+     391: ifne          401
+     394: aload_3
+     395: invokevirtual #286                // Method net/minecraft/world/item/ItemStack.m_41763_:()Z
+     398: ifne          412
+     401: aload_1
+     402: ldc_w         #288                // String §b[天道系统]§r §c炼器锤需要手持一件有耐久的物件。
+     405: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     408: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     411: return
+     412: aload_3
+     413: invokevirtual #291                // Method net/minecraft/world/item/ItemStack.m_41773_:()I
+     416: istore        4
+     418: aload_3
+     419: iconst_0
+     420: iload         4
+     422: iconst_1
+     423: iload         4
+     425: iconst_2
+     426: idiv
+     427: invokestatic  #297                // Method java/lang/Math.max:(II)I
+     430: isub
+     431: invokestatic  #297                // Method java/lang/Math.max:(II)I
+     434: invokevirtual #301                // Method net/minecraft/world/item/ItemStack.m_41721_:(I)V
+     437: aload_1
+     438: ldc_w         #303                // String §b[天道系统]§r §6炼器锤敲落：耐久回补一半。
+     441: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     444: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     447: goto          506
+     450: aload_1
+     451: invokestatic  #306                // Method com/tiandao/PlayerData.getBoneStacks:(Lnet/minecraft/world/entity/player/Player;)I
+     454: istore_3
+     455: iload_3
+     456: bipush        10
+     458: if_icmplt     472
+     461: aload_1
+     462: ldc_w         #308                // String §b[天道系统]§r §c至尊骨髓已被榨干，最多叠加 10 次。
+     465: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     468: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     471: return
+     472: aload_1
+     473: iload_3
+     474: iconst_1
+     475: iadd
+     476: invokestatic  #311                // Method com/tiandao/PlayerData.setBoneStacks:(Lnet/minecraft/world/entity/player/Player;I)V
+     479: aload_1
+     480: invokestatic  #317                // Method com/tiandao/BoneBuff.apply:(Lnet/minecraft/world/entity/player/Player;)V
+     483: aload_1
+     484: aload_1
+     485: invokevirtual #111                // Method net/minecraft/server/level/ServerPlayer.m_21233_:()F
+     488: invokevirtual #115                // Method net/minecraft/server/level/ServerPlayer.m_21153_:(F)V
+     491: aload_1
+     492: iload_3
+     493: iconst_1
+     494: iadd
+     495: invokedynamic #320,  0            // InvokeDynamic #2:makeConcatWithConstants:(I)Ljava/lang/String;
+     500: invokestatic  #99                 // InterfaceMethod net/minecraft/network/chat/Component.m_237113_:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;
+     503: invokevirtual #103                // Method net/minecraft/server/level/ServerPlayer.m_213846_:(Lnet/minecraft/network/chat/Component;)V
+     506: return
+
+  public static void give(net.minecraft.server.level.ServerPlayer, net.minecraft.world.item.ItemStack);
+    Code:
+       0: aload_0
+       1: invokevirtual #335                // Method net/minecraft/server/level/ServerPlayer.m_150109_:()Lnet/minecraft/world/entity/player/Inventory;
+       4: aload_1
+       5: invokevirtual #341                // Method net/minecraft/world/entity/player/Inventory.m_36054_:(Lnet/minecraft/world/item/ItemStack;)Z
+       8: ifne          18
+      11: aload_0
+      12: aload_1
+      13: iconst_0
+      14: invokevirtual #345                // Method net/minecraft/server/level/ServerPlayer.m_36176_:(Lnet/minecraft/world/item/ItemStack;Z)Lnet/minecraft/world/entity/item/ItemEntity;
+      17: pop
+      18: return
+
+  public static boolean giveXx(net.minecraft.server.level.ServerPlayer, java.lang.String, int);
+    Code:
+       0: getstatic     #352                // Field net/minecraft/core/registries/BuiltInRegistries.f_257033_:Lnet/minecraft/core/DefaultedRegistry;
+       3: new           #354                // class net/minecraft/resources/ResourceLocation
+       6: dup
+       7: ldc_w         #356                // String xiaoxiang_cultivation
+      10: aload_1
+      11: invokespecial #359                // Method net/minecraft/resources/ResourceLocation."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      14: invokeinterface #365,  2          // InterfaceMethod net/minecraft/core/DefaultedRegistry.m_7745_:(Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/Object;
+      19: checkcast     #4                  // class net/minecraft/world/item/Item
+      22: astore_3
+      23: aload_3
+      24: getstatic     #368                // Field net/minecraft/world/item/Items.f_41852_:Lnet/minecraft/world/item/Item;
+      27: if_acmpne     32
+      30: iconst_0
+      31: ireturn
+      32: aload_0
+      33: new           #55                 // class net/minecraft/world/item/ItemStack
+      36: dup
+      37: aload_3
+      38: iload_2
+      39: invokespecial #251                // Method net/minecraft/world/item/ItemStack."<init>":(Lnet/minecraft/world/level/ItemLike;I)V
+      42: invokestatic  #254                // Method give:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/item/ItemStack;)V
+      45: iconst_1
+      46: ireturn
+}

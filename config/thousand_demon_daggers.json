@@ -1,0 +1,20 @@
+{
+  "ultAttackHeal": 3,
+  "ultDamageMultiplier": 1.0,
+  "ultDurationSeconds": 10,
+  "ultBlinkDistance": 3.0,
+  "ultAttackSpeedMultiplier": 1.5,
+  "ultMoveSpeedMultiplier": 1.35,
+  "inspectEnabled": true,
+  "inspectSpeed": 1.0,
+  "inspectShardCount": 72,
+  "inspectGlowIntensity": 1.0,
+  "inspectVignette": true,
+  "inspectVolume": 100,
+  "inspectCancelOnDamage": true,
+  "parryStunSeconds": 2.0,
+  "parryWindowSeconds": 0.5,
+  "combatCameraDistance": 3.6000001,
+  "combatCameraShoulderOffset": 0.45000002,
+  "configSchemaVersion": 3
+}

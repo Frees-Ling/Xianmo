@@ -1,0 +1,288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E3A0000000000003"
+	group: "74A58FAAC775F6D0"
+	icon: "doupo:spell_book_tiandiweilu"
+	id: "4E0000000000006C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E0000000000006D"]
+			description: [
+				"【章节】天地为炉：用异火精粹换取法术书，学习随身炼丹；本章共 7 关。"
+				"【前置】异火精粹·重复炼化。"
+				"【目标】提交 4 份「异火精粹」，领取《法术书：天地为炉》。"
+				"【判定】任务提交 4 份精粹；法术书由任务奖励发放，不是先持有。"
+				"【要点】至少炼化过一种异火才能学习与使用本法术；精粹不足就回上一章重复炼化。"
+				"【顺序】炉与火 → 随身开炉 → 三倍丹速 → 收炉清点；下方血邪丹/塑正丹/无心丹三条丹方支线可后补。"
+				"【奖励】中品灵石×16、《法术书：天地为炉》。"
+			]
+			icon: "doupo:spell_book_tiandiweilu"
+			id: "4E00000000000060"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000062"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "77D8AEFF7FB96292"
+					item: "doupo:spell_book_tiandiweilu"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "四精粹换书"
+			tasks: [{
+				count: 4L
+				id: "4E00000000000061"
+				item: "doupo:flame_essence"
+				type: "item"
+			}]
+			title: "炉与火"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【目标】打开天地为炉的随身炼丹界面。"
+				"【判定】完成阶段「fenjue_tiandi_open」。"
+				"【要点】不占炼丹炉、不挑地点，消耗自身灵力即可开炉；界面打开即算。"
+				"【提示】先确认灵力充足；灵力不足时先打坐回复。"
+				"【奖励】修为果×8、下品灵石×2。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "4E00000000000063"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000065"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0E221F9D7D9B8081"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "以灵力为薪"
+			tasks: [{
+				id: "65E7927B752B7F76"
+				stage: "fenjue_tiandi_open"
+				type: "gamestage"
+			}]
+			title: "随身开炉"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000063"]
+			description: [
+				"【目标】用天地为炉完整炼成一炉丹药。"
+				"【判定】完成阶段「fenjue_tiandi_craft」。"
+				"【要点】炼丹速度为正常的 3 倍，升品率提高 50%；催化位放入「异火精粹」时升品率固定 75%，且整炉产出直接按仙品结算。"
+				"【提示】第一次先炼低阶丹试手；放入精粹前确认材料足够，避免浪费。"
+				"【奖励】上品灵石×8、异火精粹、下品灵石×2。"
+			]
+			icon: "minecraft:cauldron"
+			id: "4E00000000000066"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000068"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7E80107DEC3B59FE"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1EA5BB93FFCEB8C2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "快而且更易出好丹"
+			tasks: [{
+				id: "41A74E9AA763235F"
+				stage: "fenjue_tiandi_craft"
+				type: "gamestage"
+			}]
+			title: "三倍丹速"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000066"]
+			description: [
+				"【目标】关闭界面并确认材料与成品已返还。"
+				"【判定】完成阶段「fenjue_tiandi_close」。"
+				"【要点】关闭时返还剩余材料与已炼成品，中断不会被吞；但已消耗的灵力不返还。"
+				"【提示】炼完先收炉再离开；若界面卡住，退出重进会触发结算。"
+				"【奖励】中品灵石×32、寒铁×6、下品灵石×2。"
+			]
+			icon: "minecraft:hopper"
+			id: "4E00000000000069"
+			rewards: [
+				{
+					count: 32
+					id: "4E0000000000006B"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "10C42F30F6D131CC"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "15958CCA5454140C"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "材料不会凭空消失"
+			tasks: [{
+				id: "05B79C4B992B1CE1"
+				stage: "fenjue_tiandi_close"
+				type: "gamestage"
+			}]
+			title: "收炉清点"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【定位】丹道·邪道支线。"
+				"【目标】炼出并持有 1 枚「中品血邪丹」。"
+				"【丹方】血灵芝×6＋幽冥花×4＋阴阳花×2＋中品灵石×2；炼丹炉与天地为炉都能炼。"
+				"【五阶】同方下品/中品/上品/极品/神丹，服下后正邪值分别 -1/-10/-100/-1000/-10000（越负越偏邪修）。"
+				"【判定】提交 1 枚中品血邪丹；焚塔各层宝箱也有几率开出同族丹药。"
+				"【奖励】上品灵石×8、灵草×3。"
+			]
+			icon: "doupo:xuexie_pill_mid"
+			id: "4E00000000000210"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000212"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4E00000000000213"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "偏向邪道"
+			tasks: [{
+				id: "4E00000000000211"
+				item: "doupo:xuexie_pill_mid"
+				type: "item"
+			}]
+			title: "血邪丹"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【定位】丹道·正道支线。"
+				"【目标】炼出并持有 1 枚「中品塑正丹」。"
+				"【丹方】青心兰×6＋金蕊菊×4＋雪魄莲×3＋中品灵石×2；炼丹炉与天地为炉都能炼。"
+				"【五阶】同方下品/中品/上品/极品/神丹，服下后正邪值分别 +1/+10/+100/+1000/+10000（越高越偏正道）。"
+				"【判定】提交 1 枚中品塑正丹；焚塔各层宝箱也有几率开出同族丹药。"
+				"【奖励】上品灵石×8、朱砂×3。"
+			]
+			icon: "doupo:suzheng_pill_mid"
+			id: "4E00000000000214"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000216"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4E00000000000217"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "偏向正道"
+			tasks: [{
+				id: "4E00000000000215"
+				item: "doupo:suzheng_pill_mid"
+				type: "item"
+			}]
+			title: "塑正丹"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4E00000000000060"]
+			description: [
+				"【定位】丹道·中立支线。"
+				"【目标】炼出并持有 1 枚「无心丹」。"
+				"【丹方】青心兰×8＋雪魄莲×4＋阴阳花×2＋中品灵石×1；无法升品，只有单一品质。"
+				"【效果】服下后正邪值直接归零：洗恶从良、弃善入邪之后，都可以用它重新站回中立。"
+				"【判定】提交 1 枚无心丹；焚塔顶层宝箱也有几率开出。"
+				"【奖励】上品灵石×8、虚空晶×2。"
+			]
+			icon: "doupo:wuxin_pill"
+			id: "4E00000000000218"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000021A"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4E0000000000021B"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "善恶两忘"
+			tasks: [{
+				id: "4E00000000000219"
+				item: "doupo:wuxin_pill"
+				type: "item"
+			}]
+			title: "无心丹"
+			x: 6.0d
+			y: 2.5d
+		}
+	]
+	title: "§c天地为炉"
+}

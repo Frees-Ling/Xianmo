@@ -1,0 +1,78 @@
+
+#匣内剑附属：多刀剑匣 配置
+[sword_cabinet]
+	#杀敌数同步：玩家每击杀一个非玩家生物，匣内每把刀增加的杀敌数
+	#Range: 0 ~ 100
+	kill_per_death = 1
+	#耀魂值同步：将真实主手匣内剑每刻的耀魂净新增量，增加到当前生效剑匣内每把刀；默认关闭
+	#不复制已有总值、不扣主手耀魂、不返还消耗；换刀、换匣或重新登录后重新建立基线
+	proud_soul_sync_enabled = false
+	#每把匣内刀获得的耀魂倍率；1.0 为等量新增，0 为不增加，小数部分累计到下一次增长
+	#Range: 0.0 ~ 100.0
+	proud_soul_sync_multiplier = 1.0
+	#同步能增加到的单刀耀魂上限；已有值超过上限时不降低，也不再增加
+	#Range: > 0
+	proud_soul_sync_cap = 2147483647
+	#SE 生效层：每 1 级 SE 提供的额外攻击伤害
+	#Range: 0.0 ~ 10.0
+	se_damage_per_level = 0.5
+	#SE 生效层：每 1 级 SE 提供的额外攻击速度
+	#Range: 0.0 ~ 0.2
+	se_speed_per_level = 0.01
+	#SE 生效层：攻击速度加成的总上限
+	#Range: 0.0 ~ 2.0
+	se_speed_cap = 0.2
+	#SE 生效层：射程/鞘类 SE 每 1 级提供的额外方块交互距离
+	#Range: 0.0 ~ 2.0
+	se_reach_per_level = 0.5
+	#SE 生效层：交互距离加成的总上限
+	#Range: 0.0 ~ 8.0
+	se_reach_cap = 2.0
+	#SE 属性层的重算间隔（游戏刻）
+	#Range: 1 ~ 100
+	refresh_ticks = 5
+	#幻影剑、次元斩等衍生攻击允许互相触发的层数；2 表示可叠两层，但第三层不再生成新连锁
+	#Range: 0 ~ 8
+	chain_max_depth = 2
+	#连锁触发总预算的统计时间窗（游戏刻，20 刻约等于 1 秒）
+	#Range: 1 ~ 200
+	chain_window_ticks = 20
+	#每位玩家在一个时间窗内最多转发多少次剑匣 SE；包含高频范围攻击产生的伤害
+	#Range: 1 ~ 512
+	chain_trigger_budget = 24
+
+#前八槽召剑：需已唤醒且注入剑心；召回模式携带飞行时御剑，连招/SA模式自动寻怪；不更改原刀
+[summoned_blades]
+	enabled = true
+	#召唤剑是否触发 SE（特殊效果）；默认开启，关闭后仍保留普通连招与 SA
+	#仅影响携带或放置剑匣的前八槽召唤剑，不修改匣内原刀，也不关闭玩家自身的剑匣 SE
+	#以服务端配置为准；配置重载时自动收回旧召唤攻击并重建召唤剑
+	se_enabled = true
+	#搜索半径，单位格
+	#Range: 4 ~ 32
+	range = 16
+	#搜索敌人的间隔，20刻为1秒
+	#Range: 5 ~ 100
+	scan_ticks = 10
+	#单刀连段之间最短间隔
+	#Range: 10 ~ 100
+	attack_ticks = 16
+	#单刀SA冷却；全匣同时最多一个SA
+	#Range: 80 ~ 2400
+	sa_cooldown = 200
+	#同一维度最多同时工作的召唤刀数，超出者等待
+	#Range: 8 ~ 256
+	max_casters_per_level = 64
+	#每匣每秒允许生成的衍生攻击实体上限
+	#Range: 8 ~ 256
+	spawn_budget = 48
+	#召唤刀最终伤害倍率
+	#Range: 0.05 ~ 2.0
+	damage_scale = 0.35
+	#尝试执行刀上实际注册的SA，包括附属；不保证任意技能兼容。关闭后只用sa_whitelist
+	registered_sa = true
+	#禁止自动执行的SA完整注册名，优先于registered_sa与sa_whitelist
+	sa_blacklist = []
+	#registered_sa关闭时允许执行的SA完整注册名；无论何种模式都必须实际注册
+	sa_whitelist = ["slashblade:judgement_cut", "slashblade:drive_horizontal", "slashblade:drive_vertical", "slashblade:wave_edge"]
+

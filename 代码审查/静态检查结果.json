@@ -1,0 +1,79 @@
+{
+  "jars": 242,
+  "classes": 49622,
+  "metadata_errors": [
+    [
+      "[万法炼器材料读取修复]wanfa_refine_fix-1.0.0.jar",
+      "'utf-8' codec can't decode bytes in position 168-169: invalid continuation byte"
+    ],
+    [
+      "[竹叶清] aotake_sweep-forge-1.20.1-1.1.1.jar",
+      "'utf-8' codec can't decode byte 0xd6 in position 168: invalid continuation byte"
+    ]
+  ],
+  "duplicate_mod_ids": {
+    "xiaoxiangpatch": [
+      "xiaoxiangpatch-1.2.0，延迟优化.jar",
+      "xiaoxiangpatch-1.3.0-超级压榨性能版，1.2.0版本可用就没必要再下这个了.jar"
+    ]
+  },
+  "missing_top_level_dependencies": [
+    {
+      "file": "PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "modId": "puzzlesaccessapi",
+      "mandatory": true,
+      "versionRange": "*",
+      "ordering": "NONE",
+      "side": "BOTH"
+    },
+    {
+      "file": "[JEI物品管理器] jei-1.20.1-forge-15.62.0.219.jar",
+      "modId": "mezz_config",
+      "mandatory": true,
+      "versionRange": "[0.6.3,1.0.0)",
+      "ordering": "AFTER",
+      "side": "BOTH"
+    },
+    {
+      "file": "[世界地图]xaeroworldmap-forge-1.20.1-1.40.6.jar",
+      "modId": "xaerolib",
+      "mandatory": true,
+      "versionRange": "[1.0.42,)",
+      "ordering": "NONE",
+      "side": "BOTH"
+    },
+    {
+      "file": "[小地图]xaerominimap-forge-1.20.1-25.3.5.jar",
+      "modId": "xaerolib",
+      "mandatory": true,
+      "versionRange": "[1.0.42,)",
+      "ordering": "NONE",
+      "side": "BOTH"
+    },
+    {
+      "file": "[轻松建造] effortlessbuilding-1.20.1-3.11.jar",
+      "modId": "flywheel",
+      "mandatory": true,
+      "versionRange": "[1.0.0,2.0)",
+      "ordering": "AFTER",
+      "side": "CLIENT"
+    },
+    {
+      "file": "[轻松建造] effortlessbuilding-1.20.1-3.11.jar",
+      "modId": "ponder",
+      "mandatory": true,
+      "versionRange": "[0.8,)",
+      "ordering": "AFTER",
+      "side": "BOTH"
+    }
+  ],
+  "invalid_strict_json": [
+    [
+      "config/xiaoxiang_leijie_addon.json",
+      "Expecting property name enclosed in double quotes: line 2 column 3 (char 4)"
+    ]
+  ],
+  "java_above_17": [],
+  "missing_after_nested_resolution": [],
+  "strict_json_note": "唯一严格 JSON 失败文件含 // 注释，需按模组解析器判断，不能直接认定损坏。"
+}

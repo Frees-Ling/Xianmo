@@ -1,0 +1,11 @@
+
+#FancyMenu / Drippy Loading Screen 通过 Melody 播放的界面音频，默认应当跟随游戏音量设置。
+#本模组修复了 Melody 在 master 通道下不乘任何音量的问题。
+[volume]
+	#跟随「主音量」滑块。关闭后界面音频将忽略主音量（不推荐）。
+	follow_master_volume = true
+	#额外跟随的音量通道，默认 MUSIC，让界面音乐/音效也跟着「音乐」滑块一起变化。
+	#可用值：MASTER, MUSIC, RECORDS, WEATHER, BLOCKS, HOSTILE, NEUTRAL, PLAYERS, AMBIENT, VOICE, NONE
+	#填 NONE 表示只跟随主音量。
+	extra_volume_channel = "MUSIC"
+

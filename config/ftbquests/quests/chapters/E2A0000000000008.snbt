@@ -1,0 +1,362 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000008"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:enchanted_book"
+	id: "5AF8B8B255274AE0"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5CE2FBC300000023"]
+			description: [
+				"【前置】制符与法术"
+				"【推荐】化神＋"
+				"【产出】自创法术书"
+				"【提示】本章共 9 关，入口关「法术台」；分支与收集关可后补，不阻断下一章。"
+				"做出法术台，右键打开自创法术界面。"
+				"金丹期才能使用法术台，提前备好。"
+				"产出的自创法术书可交易。"
+				"【判定】系统自动检测背包内的对应物品，无需手动确认。"
+			]
+			icon: "minecraft:enchanting_table"
+			id: "0B3AF3D848D094D9"
+			rewards: [
+				{
+					count: 16
+					id: "5C7B3D661E720396"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0B3AF3D848D09001"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "金丹起可用"
+			tasks: [{
+				id: "0B3AF3D80000C001"
+				item: "xiaoxiang_cultivation:spell_table"
+				type: "item"
+			}]
+			title: "法术台"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B3AF3D848D094D9"]
+			description: [
+				"收集符纹真解：灵鉴篇、御势篇、护生篇。"
+				"符纹真解是自创法术的根基材料。"
+				"【判定】系统自动检测背包内的对应物品，无需手动确认。"
+			]
+			icon: "minecraft:book"
+			id: "4447B5BF793E9F01"
+			rewards: [{
+				count: 4
+				id: "6A6FD072A7BBF7D2"
+				item: "xiaoxiang_cultivation:cultivation_fruit"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灵鉴/御势/护生"
+			tasks: [
+				{
+					id: "4447B5BF0000C001"
+					item: "xiaoxiang_cultivation:rune_insight_spirit_sense"
+					type: "item"
+				}
+				{
+					id: "4447B5BF0000C002"
+					item: "xiaoxiang_cultivation:rune_insight_momentum"
+					type: "item"
+				}
+				{
+					id: "4447B5BF0000C003"
+					item: "xiaoxiang_cultivation:rune_insight_lifeward"
+					type: "item"
+				}
+			]
+			title: "符纹真解·入门"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4447B5BF793E9F01"]
+			description: [
+				"继续收集：破军篇、破障篇、机括篇。"
+				"【判定】系统自动检测背包内的对应物品，无需手动确认。"
+			]
+			icon: "minecraft:book"
+			id: "484F6EF117718937"
+			rewards: [{
+				count: 4
+				id: "3C3F3BC28FA5B6EE"
+				item: "xiaoxiang_cultivation:cultivation_fruit"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "破军/破障/机括"
+			tasks: [
+				{
+					id: "484F6EF10000C001"
+					item: "xiaoxiang_cultivation:rune_insight_warbreak"
+					type: "item"
+				}
+				{
+					id: "484F6EF10000C002"
+					item: "xiaoxiang_cultivation:rune_insight_barrier_break"
+					type: "item"
+				}
+				{
+					id: "484F6EF10000C003"
+					item: "xiaoxiang_cultivation:rune_insight_mechanism"
+					type: "item"
+				}
+			]
+			title: "符纹真解·进阶"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["484F6EF117718937"]
+			description: [
+				"集齐全部符纹真解：厄变/天应/星坠/衍化/镇界篇补齐。"
+				"至此自创法术的材料基础圆满。"
+				"【判定】系统自动检测背包内的对应物品，无需手动确认。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "192C29D252009978"
+			rewards: [{
+				id: "2D1C83D354246022"
+				item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "11篇全收集·里程碑"
+			tasks: [
+				{
+					id: "192C29D20000C001"
+					item: "xiaoxiang_cultivation:rune_insight_affliction"
+					type: "item"
+				}
+				{
+					id: "192C29D20000C002"
+					item: "xiaoxiang_cultivation:rune_insight_celestial"
+					type: "item"
+				}
+				{
+					id: "192C29D20000C003"
+					item: "xiaoxiang_cultivation:rune_insight_starfall"
+					type: "item"
+				}
+				{
+					id: "192C29D20000C004"
+					item: "xiaoxiang_cultivation:rune_insight_derivation"
+					type: "item"
+				}
+				{
+					id: "192C29D20000C005"
+					item: "xiaoxiang_cultivation:rune_insight_warding"
+					type: "item"
+				}
+			]
+			title: "符纹真解·集齐"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4447B5BF793E9F01"]
+			description: [
+				"法术台仅接受主动或被动符纹连锁。"
+				"连锁超过复杂度上限会被拒绝。"
+				"设计前先规划好连锁结构。"
+			]
+			icon: "minecraft:redstone_torch"
+			id: "32B0A980971228AC"
+			rewards: [
+				{
+					count: 16
+					id: "218142535733EC7A"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "32B0A98097129001"
+					item: "xiaoxiang_cultivation:inscribed_talisman"
+					type: "item"
+				}
+				{
+					id: "7465D356FE9EFAE0"
+					item: "xiaoxiang_cultivation:talisman_paper"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "主动与被动"
+			tasks: [{
+				id: "34832B7B37FEE652"
+				item: "xiaoxiang_cultivation:rune_insight_starfall"
+				type: "item"
+			}]
+			title: "符纹连锁规则"
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["32B0A980971228AC"]
+			description: [
+				"法术台扣除材料与灵气，并增加骨龄凝成自创法术书。"
+				"骨龄成本不可忽视，备好逆龄丹。"
+				"自创法术有持有上限，别贪多。"
+			]
+			icon: "minecraft:written_book"
+			id: "7C8BE44AB84E5CD5"
+			rewards: [
+				{
+					count: 8
+					id: "35801AFF74D07E26"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "286E35245C267A79"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "凝书时刻"
+			tasks: [{
+				id: "001E9624DCE55C65"
+				item: "xiaoxiang_cultivation:custom_spell_book"
+				type: "item"
+			}]
+			title: "首本自创法术"
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7C8BE44AB84E5CD5"]
+			description: [
+				"把自创法术装备到当前选中的术法轮盘槽。"
+				"未装备的法术无法施放。"
+			]
+			icon: "minecraft:clock"
+			id: "705E9F498BB0AB50"
+			rewards: [
+				{
+					count: 12
+					id: "1CD377292725FB63"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "705E9F498BB09001"
+					item: "xiaoxiang_cultivation:ink"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23D88F7EF1D59487"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "装备自创法术"
+			tasks: [{
+				id: "5AC39A2B530F3312"
+				stage: "xmq_custom_spell_equipped"
+				type: "gamestage"
+			}]
+			title: "术法轮盘"
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["705E9F498BB0AB50"]
+			description: [
+				"自创法术达到持有上限后，需遗忘旧法才能学新法。"
+				"遗忘前想好：有些连锁结构难以复现。"
+			]
+			icon: "minecraft:barrier"
+			id: "5299B58A9BE8E473"
+			rewards: [
+				{
+					count: 12
+					id: "38144EDC51DD9A39"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5299B58A9BE89001"
+					item: "xiaoxiang_cultivation:inscribed_talisman"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "21FD3707DFABD8CD"
+					item: "xiaoxiang_cultivation:pill_spell_nurture_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14837E60C91115C2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "取舍之道"
+			tasks: [{
+				id: "65914354C3C64F72"
+				stage: "xmq_custom_spell_book_full"
+				type: "gamestage"
+			}]
+			title: "持有上限与遗忘"
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7C8BE44AB84E5CD5"]
+			description: [
+				"自创法术书可交易，与同门互通有无。"
+				"一门好法术，也是宗门的外交筹码。"
+			]
+			icon: "minecraft:emerald"
+			id: "6A497DC6F551B02A"
+			rewards: [{
+				count: 16
+				id: "437BB573E7EA8FD0"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "互通有无"
+			tasks: [{
+				id: "75F3964CF60D7A68"
+				type: "checkmark"
+			}]
+			title: "法术书交易"
+			x: 12.0d
+			y: 2.5d
+		}
+	]
+	title: "§6自创法术书"
+}

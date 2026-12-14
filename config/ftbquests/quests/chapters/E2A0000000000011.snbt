@@ -1,0 +1,1777 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000011"
+	group: "4AEE09ADE17DA4C7"
+	icon: "primordial_xiaoxiang_bridge:dao_atlas"
+	id: "3B2BA79CD70E1F1C"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】化神（跨组）"
+				"【推荐】化神＋"
+				"【产出】天命面板、十系"
+				"【提示】本章共 40 关，入口关「战神征途·天命接入」；分支与收集关可后补，不阻断下一章。"
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"以修士交锋而非屠戮凡物证道。斩敌积累战勋，修持剑罡、回气与战后悟道，收获本境剑器、护身法宝、突破灵材和剑道传承。"
+				"成长路线：敌对修士交锋 → 同境试炼 → 剑器与护身法宝 → 战后悟道"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "66D40F9AD66A73B6"
+			rewards: [
+				{
+					count: 8
+					id: "611D788B828728B1"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D297CE9B27F116C"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "19956443AA516844"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 战勋"
+			tasks: [{
+				id: "65B55232D4357DF0"
+				stage: "tq_tm_bind_war"
+				type: "gamestage"
+			}]
+			title: "战神征途·天命接入"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66D40F9AD66A73B6"]
+			description: [
+				"先挑战与你交战、最多低一大境的敌修；普通怪不推进战斗任务。完成起步主线领取战勋，再升级模块。"
+				"击败3名实际与你交战的敌对修士。FTB只按修士实体计数，是否符合越境条件以天命面板为准。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "01B1D3FA7E3A8437"
+			rewards: [
+				{
+					count: 12
+					id: "3EE659CE2622E143"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "505A798D6CC3B35F"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					id: "47CD109E2E9924DA"
+					item: "xiaoxiang_cultivation:pill_blood_burn_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				entity: "xiaoxiang_cultivation:wandering_cultivator"
+				id: "4BD6CB2902FAEB41"
+				type: "kill"
+				value: 3L
+			}]
+			title: "战神征途·初次历练"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["01B1D3FA7E3A8437"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "6522EF2194A8C20D"
+			rewards: [
+				{
+					count: 8
+					id: "04919548E613B503"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "02847D91DB108AEC"
+					item: "xiaoxiang_cultivation:pill_blood_burn_low"
+					type: "item"
+				}
+				{
+					id: "28D52EEE0D168A75"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "13223EEA4235D631"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "0AECD29A58AB09AA"
+				stage: "tq_tm_module_war"
+				type: "gamestage"
+			}]
+			title: "战神征途·模块初成"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6522EF2194A8C20D"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"120战勋，45秒剑系法术与剑器伤害+20%；冷却180秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "0D3693319182EED1"
+			rewards: [
+				{
+					count: 12
+					id: "232F49977FEED87F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7810AB57DE83DC74"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "2D55B4AB0361AC1A"
+					item: "xiaoxiang_cultivation:pill_blood_burn_mid"
+					type: "item"
+				}
+				{
+					id: "735489EB27062D96"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "2106F5E7924F5EAF"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "剑意归元"
+			tasks: [{
+				id: "1A2A3369662B9893"
+				stage: "tq_tm_ability_war"
+				type: "gamestage"
+			}]
+			title: "战神征途·专精能力"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"以原修仙术法和功法为根本。对敌修士交锋收录术式，消耗原典碎片参悟；降低施法耗气、增强法术和吐纳，获取未学术法书、功法传承及法轮拓展资源。"
+				"成长路线：修士实战演法 → 原典参悟 → 术法与功法传承 → 万法合流"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "4D041B89EC56E273"
+			rewards: [
+				{
+					count: 8
+					id: "38EFE099A7F6353B"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3B8CED877F4E82CE"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "2F9D9341D9C0AA25"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 演算点"
+			tasks: [{
+				id: "6039AC2B32204D05"
+				stage: "tq_tm_bind_arcane"
+				type: "gamestage"
+			}]
+			title: "万法演算·天命接入"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D041B89EC56E273"]
+			description: [
+				"先与合格敌修交战并成功施法，空放不计战斗演法。收集原典碎片，在专精消耗4碎片和200演算点解析。"
+				"在敌修附近成功施放至少两种不同原修仙术法，并记录一次战斗演法。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "31C58196AA52EE06"
+			rewards: [
+				{
+					count: 12
+					id: "29325D4CC752F8A2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0A768FBA704A8B63"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0CD15AD02F38A1D0"
+					item: "xiaoxiang_cultivation:inscribed_talisman"
+					type: "item"
+				}
+				{
+					id: "37C604E78C490328"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "617903C66FC334FF"
+				stage: "tq_tm_first_arcane"
+				type: "gamestage"
+			}]
+			title: "万法演算·初次历练"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["31C58196AA52EE06"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "52465007362A90D8"
+			rewards: [
+				{
+					count: 8
+					id: "5AFBD05B947F45BA"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7348935F1D2D05BE"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:talisman_brush_low"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F73323495D9FDBC"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "4B81A8F1CDB6B21A"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "38A6E191ADC9F794"
+				stage: "tq_tm_module_arcane"
+				type: "gamestage"
+			}]
+			title: "万法演算·模块初成"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["52465007362A90D8"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"120演算点，恢复30%灵气，60秒法术耗气-15%；冷却180秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "66D926926FD5860D"
+			rewards: [
+				{
+					count: 12
+					id: "16E66ED930696F74"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "430C580D862A4136"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "6D1E76B00731CE4D"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:talisman_brush_mid"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7FEC7C90A656324A"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "584DC537C230B6A3"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "周天归灵"
+			tasks: [{
+				id: "0987FC60DF4B6CD6"
+				stage: "tq_tm_ability_arcane"
+				type: "gamestage"
+			}]
+			title: "万法演算·专精能力"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"围绕原生丹炉成丹、丹师品阶与真实药材。以灵植配方和成丹委托修习丹道，提高成丹成功率、节省丹炉灵气并积累丹师经验。"
+				"成长路线：灵药采集 → 原生成丹 → 丹师委托 → 高阶药引与突破丹"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "09B7D3A0525FE268"
+			rewards: [
+				{
+					count: 8
+					id: "37EE6192B96575B1"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "20DF086D7CB10766"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "37141C45451A12BB"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 丹元"
+			tasks: [{
+				id: "69F6E2F41DB16F19"
+				stage: "tq_tm_bind_alchemy"
+				type: "gamestage"
+			}]
+			title: "丹道天工·天命接入"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09B7D3A0525FE268"]
+			description: [
+				"先采原生药草，用原生丹炉成功成丹。炼成数量与优质成丹分别计数；专精订单要实际交药。"
+				"用原生丹炉成功炼成一炉丹药；购买、拾取和工作台合成不计。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:brewing_stand"
+			id: "67CF62FA1A9E28E9"
+			rewards: [
+				{
+					count: 12
+					id: "0712B4DC13519D86"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "63B1C794D00D60BF"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "576AAB44131DB829"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5731EF440C19BDA1"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "152AF67B1FED347E"
+				stage: "tq_tm_first_alchemy"
+				type: "gamestage"
+			}]
+			title: "丹道天工·初次历练"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["67CF62FA1A9E28E9"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "2C7A3648C417B940"
+			rewards: [
+				{
+					count: 8
+					id: "0C1F547E524E78C5"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "77B8220E4DD6CCFE"
+					item: "xiaoxiang_cultivation:blood_ganoderma_seeds"
+					type: "item"
+				}
+				{
+					id: "29E42ED9B7DA9A40"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "47C17C94A83BA575"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "09C236AA9DF83BE4"
+				stage: "tq_tm_module_alchemy"
+				type: "gamestage"
+			}]
+			title: "丹道天工·模块初成"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2C7A3648C417B940"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"150丹元，120秒成丹成功率+10个百分点、耗气-20%；冷却240秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "7205921E1E4150B9"
+			rewards: [
+				{
+					count: 12
+					id: "24D6A3D03BA27CFF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2FB25ECE2D9FED87"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "4198B707EED85F59"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "53521818EFE07A98"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "炉心增幅"
+			tasks: [{
+				id: "64F148DF35C7E52F"
+				stage: "tq_tm_ability_alchemy"
+				type: "gamestage"
+			}]
+			title: "丹道天工·专精能力"
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"勘察凡界与灵界的灵脉地域，而非挂机走路。完成每天不重复地域的灵脉落点勘察，拓展吸灵范围、调养回气。"
+				"成长路线：灵脉勘察 → 灵界见闻 → 灵地修行 → 灵田与珍稀灵植"
+			]
+			icon: "minecraft:compass"
+			id: "72CE10071CBF69A8"
+			rewards: [
+				{
+					count: 8
+					id: "06DFFE7776297D14"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58DE830332357193"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "66FE838E5F5AC97F"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 星尘"
+			tasks: [{
+				id: "3BCD3779047F362C"
+				stage: "tq_tm_bind_explorer"
+				type: "gamestage"
+			}]
+			title: "诸天行者·天命接入"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72CE10071CBF69A8"]
+			description: [
+				"先完成打坐、灵界见闻等任务取得星尘；攒够120星尘后生成坐标，抵达16格内再结算。"
+				"完成一次灵脉勘察并持有勘察所得的星尘。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+				"【判定】持有「星尘」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:compass"
+			id: "3286A93CE3E672E1"
+			rewards: [
+				{
+					count: 12
+					id: "5A60A7A6468004B2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "747F7C5E2D72C86F"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					id: "63ACB94C4F0AD5D1"
+					item: "xiaoxiang_cultivation:recall_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "45716864AA4CE2FD"
+				item: "primordial_xiaoxiang_bridge:stardust"
+				type: "item"
+			}]
+			title: "诸天行者·初次历练"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3286A93CE3E672E1"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "5C1A2742F4A8795A"
+			rewards: [
+				{
+					count: 8
+					id: "661DE8810D0614EC"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7807AC7D52E16264"
+					item: "xiaoxiang_cultivation:secret_compass_low"
+					type: "item"
+				}
+				{
+					id: "2E23E4D6FB4CEA70"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "1F2340C6E0C3BB1F"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "58BCAD6D5E6A80A1"
+				stage: "tq_tm_module_explorer"
+				type: "gamestage"
+			}]
+			title: "诸天行者·模块初成"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5C1A2742F4A8795A"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"120星尘，生成未勘察落点，抵达后结算灵材与修为；每日5次，冷却120秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "50FC11377E037931"
+			rewards: [
+				{
+					count: 12
+					id: "719153EEAA6E0BAE"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10E38242D197988E"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "2CF9F6083294CE03"
+					item: "xiaoxiang_cultivation:secret_compass_mid"
+					type: "item"
+				}
+				{
+					id: "6972C79E22AA2678"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "4EB10E30388A2493"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灵脉勘察"
+			tasks: [{
+				id: "604DA512FC557A24"
+				stage: "tq_tm_ability_explorer"
+				type: "gamestage"
+			}]
+			title: "诸天行者·专精能力"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"兼容自创宗门与已有宗门。宗主经营真实成员、宗仓与设施，弟子履行原生宗务；宗内吐纳和回气得到提升。"
+				"成长路线：立宗或入宗 → 宗仓与原生宗务 → 护宗阵材 → 同门共修"
+			]
+			icon: "minecraft:white_banner"
+			id: "61B1590F9EB37271"
+			rewards: [
+				{
+					count: 8
+					id: "20D37FB264B34007"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5057A531F0890F9C"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "154632D901C262E3"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 薪火"
+			tasks: [{
+				id: "37A6C96AD3B49E1D"
+				stage: "tq_tm_bind_sect"
+				type: "gamestage"
+			}]
+			title: "宗门薪火·天命接入"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61B1590F9EB37271"]
+			description: [
+				"先加入或创建原生宗门。可做原生宗务，也可实际向宗仓入库推进宗务；建筑须登记。"
+				"正式加入或创建宗门，并完成一次原生宗务/宗仓入库。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+				"【判定】持有「宗门令牌」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:white_banner"
+			id: "42DD4B7E99019528"
+			rewards: [
+				{
+					count: 12
+					id: "5944A0249A5FB99E"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5435061E1378C105"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					id: "1F0519DBAA86F930"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "6E99EAFA1BCFC4AA"
+				item: "xiaoxiang_cultivation:sect_token"
+				type: "item"
+			}]
+			title: "宗门薪火·初次历练"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42DD4B7E99019528"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "43A8EF83D7478E31"
+			rewards: [
+				{
+					count: 8
+					id: "7743F33272CAB5D9"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "1511DA5667B4F428"
+					item: "xiaoxiang_cultivation:low_qi_gathering_flag"
+					type: "item"
+				}
+				{
+					id: "248BA281BBA1FFD8"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "24FCFDD98BE11448"
+				stage: "tq_tm_module_sect"
+				type: "gamestage"
+			}]
+			title: "宗门薪火·模块初成"
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["43A8EF83D7478E31"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"180薪火，附近同宗成员获得护持与恢复；冷却240秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "548618E26ED3DA62"
+			rewards: [
+				{
+					count: 12
+					id: "108C2D38FB183C4D"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1F8DC98C639076DA"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "03E01855C0CBF167"
+					item: "xiaoxiang_cultivation:mid_qi_gathering_flag"
+					type: "item"
+				}
+				{
+					id: "1A17BB695EE8354F"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "同袍阵列"
+			tasks: [{
+				id: "3CF597C38538B33F"
+				stage: "tq_tm_ability_sect"
+				type: "gamestage"
+			}]
+			title: "宗门薪火·专精能力"
+			x: 16.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"以可选择的险境和限时机缘积累因果。逆命护符可抵挡一次致命伤；天机修持提高护符恢复、缩短冷却。"
+				"成长路线：问心试灵 → 限时机缘 → 逆命护符 → 悟道与造化灵材"
+			]
+			icon: "minecraft:ender_eye"
+			id: "4A691A63F5F73B87"
+			rewards: [
+				{
+					count: 8
+					id: "0A17202241232A17"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "25BCE0F372E04BE4"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "7C14E508D864E84E"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 因果"
+			tasks: [{
+				id: "5CAFA52F49FC8F4E"
+				stage: "tq_tm_bind_fate"
+				type: "gamestage"
+			}]
+			title: "逆命天机·天命接入"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A691A63F5F73B87"]
+			description: [
+				"先做试灵和合格敌修任务取得因果，再触发限时机缘；接取后15分钟内完成并领取。"
+				"完成一次问心试灵，并在命线推演中接取一次限时机缘。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:ender_eye"
+			id: "35C529628CB72F1B"
+			rewards: [
+				{
+					count: 12
+					id: "473EAF52CC5548D8"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3B08D15100E05D04"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					id: "6DD44143C7BABAA1"
+					item: "xiaoxiang_cultivation:dispersal_pill"
+					type: "item"
+				}
+				{
+					id: "48B7C48344EBF9D9"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "762FCE1460455B02"
+				stage: "tq_tm_first_fate"
+				type: "gamestage"
+			}]
+			title: "逆命天机·初次历练"
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35C529628CB72F1B"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "7157C9B5ADE1F846"
+			rewards: [
+				{
+					count: 8
+					id: "312029FCE6CA928B"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3CDF297D77BC548B"
+					item: "xiaoxiang_cultivation:divination_compass"
+					type: "item"
+				}
+				{
+					id: "530377B5BEEB5037"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "369957D5747FF343"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "2F4D961106C6C6AE"
+				stage: "tq_tm_module_fate"
+				type: "gamestage"
+			}]
+			title: "逆命天机·模块初成"
+			x: 20.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7157C9B5ADE1F846"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"300因果，5分钟内抵挡一次致命伤并恢复生命与灵气；冷却600秒，虚空等绕过无敌伤害除外。"
+			]
+			icon: "minecraft:nether_star"
+			id: "218887DC776141F5"
+			rewards: [
+				{
+					count: 12
+					id: "29FF3CA7887FD1AD"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2A36A7AE171E4946"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "4FAD991ECBFFAE2B"
+					item: "xiaoxiang_cultivation:recall_pill"
+					type: "item"
+				}
+				{
+					id: "292BA28A8A36903F"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "362A2A99DC2325F5"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "逆命护符"
+			tasks: [{
+				id: "5358ABD9213DFC60"
+				stage: "tq_tm_ability_fate"
+				type: "gamestage"
+			}]
+			title: "逆命天机·专精能力"
+			x: 20.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"使用原生炼器产出和炼器师经验推进。回收炉中余材、用灵铁温养真实法器，获得对应品级剑器、锻材和功法传承。"
+				"成长路线：灵材采集 → 原生炼器 → 法器温养 → 本境法宝与高阶锻材"
+			]
+			icon: "minecraft:anvil"
+			id: "4D702EA5A88A2072"
+			rewards: [
+				{
+					count: 8
+					id: "191383252C7804D5"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6013A1E9EB21DAF5"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "656ED96DF7468155"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 匠魂"
+			tasks: [{
+				id: "294712CC3B65EEED"
+				stage: "tq_tm_bind_artificer"
+				type: "gamestage"
+			}]
+			title: "炼器神匠·天命接入"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D702EA5A88A2072"]
+			description: [
+				"先开采原生灵矿，用原生炼器产出法器。受损法器可在主手温养；原版工作台合成不代替炼器产出。"
+				"用原生炼器功能成功产出一件法器。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:anvil"
+			id: "36AD585641A1D9EA"
+			rewards: [
+				{
+					count: 12
+					id: "066F807E581B7E68"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "72076535C8D8BDB7"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "51D88ED5A98DF45C"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+				{
+					id: "2977A732458C2BC7"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "3191DF03EFDE28E3"
+				stage: "tq_tm_first_artificer"
+				type: "gamestage"
+			}]
+			title: "炼器神匠·初次历练"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["36AD585641A1D9EA"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "3B3B04CB9DE1AE42"
+			rewards: [
+				{
+					count: 8
+					id: "5905E2C904182F25"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "325461802BB49DBB"
+					item: "xiaoxiang_cultivation:red_copper"
+					type: "item"
+				}
+				{
+					id: "6321DB8682C6F92E"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "369C9FC77A010FEA"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "40465962ECA9DF1A"
+				stage: "tq_tm_module_artificer"
+				type: "gamestage"
+			}]
+			title: "炼器神匠·模块初成"
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3B3B04CB9DE1AE42"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"200匠魂与4份精铁（模块可减少），修复主手受损法器；冷却240秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "4E8EA4DE075B72F7"
+			rewards: [
+				{
+					count: 12
+					id: "71625B470217E084"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "588938C1B5CE5F80"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "45D3FD174A85265A"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					id: "3CB7F18E155F3D67"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "2E71C8E57A3135DA"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "法器温养"
+			tasks: [{
+				id: "34F68131BA2A8854"
+				stage: "tq_tm_ability_artificer"
+				type: "gamestage"
+			}]
+			title: "炼器神匠·专精能力"
+			x: 24.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"围绕原生御灵契约和伙伴对敌修士助战。灵契提高伙伴伤害，共鸣疗伤并为主人回气，助战能带来悟道修为。"
+				"成长路线：原生御灵结契 → 修士助战 → 灵契共鸣 → 精血与御灵传承"
+			]
+			icon: "minecraft:bone"
+			id: "3941525D12248FBD"
+			rewards: [
+				{
+					count: 8
+					id: "1B92F1898841C7C9"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1AA84DD85235A5DE"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "35CB169B3BB18003"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 羁绊"
+			tasks: [{
+				id: "7EC344D97904D556"
+				stage: "tq_tm_bind_beast"
+				type: "gamestage"
+			}]
+			title: "万灵契约·天命接入"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3941525D12248FBD"]
+			description: [
+				"先用原生御灵契约或原版驯服获得伙伴。让伙伴在48格内随行并完成合格敌修击杀。"
+				"获得一名伙伴，并让伙伴在48格内随行参与战斗。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+				"【判定】持有「伙伴召唤符」即通过（系统判定，不用手动确认）。"
+			]
+			icon: "minecraft:bone"
+			id: "0816BE542874A70E"
+			rewards: [
+				{
+					count: 12
+					id: "1C63149CCA8DA82E"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "141C4320C5CED38A"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "768C7673302452D8"
+					item: "xiaoxiang_cultivation:beast_blood_essence_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "4C5B63B70AD2E323"
+				item: "xiuxian_companion_plus:clone_token"
+				type: "item"
+			}]
+			title: "万灵契约·初次历练"
+			x: 28.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0816BE542874A70E"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "001BFECB58DB71BD"
+			rewards: [
+				{
+					count: 8
+					id: "78B2F1571B99137E"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F67BDFE76890B59"
+					item: "xiaoxiang_cultivation:beast_blood_essence_low"
+					type: "item"
+				}
+				{
+					id: "6A37B8D0A2CAAB46"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "665343CA72C7CE43"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "6303F02CC7003058"
+				stage: "tq_tm_module_beast"
+				type: "gamestage"
+			}]
+			title: "万灵契约·模块初成"
+			x: 28.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["001BFECB58DB71BD"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"180羁绊，治疗原生契约伙伴并强化助战，主人按模块回气；冷却180秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "6450F26B961F5486"
+			rewards: [
+				{
+					count: 12
+					id: "05366C091BE5B221"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "27E933F0165AF4F8"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "580B759331C229DC"
+					item: "xiaoxiang_cultivation:beast_blood_essence_mid"
+					type: "item"
+				}
+				{
+					id: "00761D0EB1446D5D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "024E75711537C7E6"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "万灵共鸣"
+			tasks: [{
+				id: "387E6173BD1C0D9E"
+				stage: "tq_tm_ability_beast"
+				type: "gamestage"
+			}]
+			title: "万灵契约·专精能力"
+			x: 28.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"使用原修仙真实灵植种子经营六块洞天灵圃。不同种子收获对应药材，拓土、滋养、缩短生长各有作用。"
+				"成长路线：真实灵种 → 洞天育苗 → 珍稀药引 → 高品灵田与丹植互证"
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "7484C303B3898C85"
+			rewards: [
+				{
+					count: 8
+					id: "385EABDB914F47DF"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "254E963DAED9B160"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "24CD518F0BCE1F55"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 生机"
+			tasks: [{
+				id: "357633E6723BF883"
+				stage: "tq_tm_bind_garden"
+				type: "gamestage"
+			}]
+			title: "灵植洞天·天命接入"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7484C303B3898C85"]
+			description: [
+				"先野外采原生药草并准备对应灵种，在专精播种，成熟后领取。灵圃按收获轮次计。"
+				"在灵植洞天播种一株真实灵植，并收获一轮成熟作物。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:wheat_seeds"
+			id: "5CE6D1BAF21FD809"
+			rewards: [
+				{
+					count: 12
+					id: "1638EF6DE191782F"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "031DB73BADFB971D"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B72A7766CB62B2C"
+					item: "xiaoxiang_cultivation:herb_seeds"
+					type: "item"
+				}
+				{
+					id: "16071153E1EA8D15"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "726E240CD09F0F25"
+				stage: "tq_tm_first_garden"
+				type: "gamestage"
+			}]
+			title: "灵植洞天·初次历练"
+			x: 32.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5CE6D1BAF21FD809"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "151F49397F4DFBCD"
+			rewards: [
+				{
+					count: 8
+					id: "0AE72528C5D04C40"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E92E6F6A66E0A58"
+					item: "xiaoxiang_cultivation:spirit_gathering_flower_seeds"
+					type: "item"
+				}
+				{
+					id: "505CAA176381068B"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "28F8BEB7DE7C8BB3"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "0B0EB93EFA240951"
+				stage: "tq_tm_module_garden"
+				type: "gamestage"
+			}]
+			title: "灵植洞天·模块初成"
+			x: 32.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["151F49397F4DFBCD"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"120生机，真实灵植提前60秒成熟；冷却180秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "116A7E547283E105"
+			rewards: [
+				{
+					count: 12
+					id: "012FF2161829FCAC"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "468FEAEBE13B54B7"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0BDA74CE1CC76640"
+					item: "xiaoxiang_cultivation:spring_return_herb_seeds"
+					type: "item"
+				}
+				{
+					id: "6A70EAA0BB1791EC"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "69D11350CED97C51"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "玉露回春"
+			tasks: [{
+				id: "16E47D846F36BBF5"
+				stage: "tq_tm_ability_garden"
+				type: "gamestage"
+			}]
+			title: "灵植洞天·专精能力"
+			x: 32.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"出生身份选择「系统」并完成绑定后，打开修仙菜单中的「天命系统」接入本系（默认按 J）。死亡或重登不会重新抽取。"
+				"贸易只围绕原修仙灵材、丹药与法器。按境界交付真实货品，积累商誉兑换专属珍宝；议价降低兑换成本。"
+				"成长路线：灵材订单 → 丹器周转 → 灵材分红 → 专属珍宝兑换"
+			]
+			icon: "minecraft:emerald"
+			id: "605364BDA6D3A419"
+			rewards: [
+				{
+					count: 8
+					id: "73E294A25FF97350"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1AB2EB44B097F198"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "669CA48E2B21811C"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "十种天命之一 · 商誉"
+			tasks: [{
+				id: "3CF6C15139DF8268"
+				stage: "tq_tm_bind_merchant"
+				type: "gamestage"
+			}]
+			title: "乾坤易宝·天命接入"
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["605364BDA6D3A419"]
+			description: [
+				"先准备专精订单指定物资并交付，实际扣物后才给商誉。普通NPC交易与天命系统兑换不算订单。"
+				"完成一次乾坤易宝实物订单交付，按实际扣除的物品获得商誉。"
+				"FTB任务用于标记步骤；精确积分、冷却和完成条件以天命系统面板为准。"
+			]
+			icon: "minecraft:emerald"
+			id: "5F397F8447B82440"
+			rewards: [
+				{
+					count: 12
+					id: "64E131B0A055C264"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2E938D9CA52FDED0"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5BAF50BD447EF43E"
+					item: "xiaoxiang_cultivation:copper_coin"
+					type: "item"
+				}
+				{
+					id: "2E4170ADA1F74D71"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "完成第一条真实历练"
+			tasks: [{
+				id: "2EF54563BC605191"
+				stage: "tq_tm_first_merchant"
+				type: "gamestage"
+			}]
+			title: "乾坤易宝·初次历练"
+			x: 36.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F397F8447B82440"]
+			description: [
+				"在天命系统的「模块」页花费积分，将本系三个模块中的任意一个提升一重。"
+				"模块最高二十重；每五重另有实物传承奖励。三个模块的升级次数会合并计数。"
+			]
+			icon: "minecraft:anvil"
+			id: "45B3B825C3BAF4E6"
+			rewards: [
+				{
+					count: 8
+					id: "3D6C8BDB66A4C5E8"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "455E05A594FA937F"
+					item: "xiaoxiang_cultivation:coin_string"
+					type: "item"
+				}
+				{
+					id: "7C53E7DB54E3EAD0"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "3200C8B9CCBACFFE"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "任意模块提升一重"
+			tasks: [{
+				id: "7A23806851E019CC"
+				stage: "tq_tm_module_merchant"
+				type: "gamestage"
+			}]
+			title: "乾坤易宝·模块初成"
+			x: 36.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45B3B825C3BAF4E6"]
+			description: [
+				"在「总览」成功发动本系统能力；须满足积分、冷却及能力条件，失败点击不计。"
+				"150商誉，5分钟内真实灵材订单积分+50%；冷却180秒。"
+			]
+			icon: "minecraft:nether_star"
+			id: "5CD38E9C7F0631DC"
+			rewards: [
+				{
+					count: 12
+					id: "121E15E936CFA4B7"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1E35D2E6AB7D4171"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "7336FE4E00FEF066"
+					item: "xiaoxiang_cultivation:storage_bag_low"
+					type: "item"
+				}
+				{
+					id: "4A390E6B12C59300"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "295ABC215220C76B"
+					item: "tiandao_system:jade_slip"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "商路加签"
+			tasks: [{
+				id: "7B9F6DB75665E21B"
+				stage: "tq_tm_ability_merchant"
+				type: "gamestage"
+			}]
+			title: "乾坤易宝·专精能力"
+			x: 36.0d
+			y: 9.0d
+		}
+	]
+	title: "§b天命十系"
+}

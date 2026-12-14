@@ -1,0 +1,1091 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000013"
+	group: "4AEE09ADE17DA4C7"
+	icon: {
+		Count: 1
+		id: "primordial_xiaoxiang_bridge:pangu_axe_heaven"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "66CD64282EBBFB64"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】星穹征途"
+				"【推荐】化神—炼虚"
+				"【产出】盘古斧、弑神枪"
+				"【提示】本章共 20 关，入口关「下品·盘古斧」；分支与收集关可后补，不阻断下一章。"
+				"在原生炼器炉初铸盘古斧。要求炼器三阶，消耗灵气3000。"
+				"材料：refined_gold×16、mid_spirit_stone×64、high_spirit_stone×16。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "618C42F5B3DB86F5"
+			rewards: [
+				{
+					count: 6
+					id: "6825F5C592AD9109"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "77B9460ED5D47095"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4C3569F47A1E44B2"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "03695D0B03E4DF17"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 1/10"
+			tasks: [{
+				id: "7F8C8AC6DFEA0A3D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品·盘古斧"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为中品。要求炼器一阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_low×1、low_spirit_stone×64。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "10769758BAB49349"
+			rewards: [
+				{
+					count: 8
+					id: "6FAF46EFAFFE4EC3"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "53CB2D4AFCC6C855"
+					item: "xiaoxiang_cultivation:void_return_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "59B2812AA99B0AA8"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "333AD59CBA33A97D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 2/10"
+			tasks: [{
+				id: "45294139C22AFA5D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·盘古斧"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为上品。要求炼器三阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_mid×1、mid_spirit_stone×32。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "44EA26946E2CD377"
+			rewards: [
+				{
+					count: 12
+					id: "5E297EC5D4C5D236"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "24780D0590F7014D"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3596914F9026D7BA"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "034686270872989B"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 3/10"
+			tasks: [{
+				id: "42A61DEE721C1353"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品·盘古斧"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为极品。要求炼器五阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_high×1、high_spirit_stone×16。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "21AD8EC7FE3C3BE7"
+			rewards: [
+				{
+					count: 4
+					id: "054B18D5FF4FE549"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2445AA49BE3CDA10"
+					item: "xiaoxiang_cultivation:mahayana_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "71F49AD5B2A7E3B9"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "44C418E750593F42"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 4/10"
+			tasks: [{
+				id: "1F56DCA900E00D1C"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·盘古斧"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为仙品。要求炼器七阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_supreme×1、supreme_spirit_stone×16。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "27BE3FD02E040CB4"
+			rewards: [
+				{
+					count: 6
+					id: "2581F2112CFF4A0F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7829C8855F24B4DE"
+					item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+					type: "item"
+				}
+				{
+					id: "4F00E10A04D7A9BF"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 5/10"
+			tasks: [{
+				id: "2B6D5B042461A3E4"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品·盘古斧"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为神品。要求炼器八阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_immortal×1、supreme_spirit_stone×32、void_crystal×16、tribulation_stone×8、dao_trace×8。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0218A4D991649143"
+			rewards: [
+				{
+					count: 8
+					id: "1EDF544B1740FAC7"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "00D8FD41C982822B"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "0B9EE0DC5022B0CD"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 6/10"
+			tasks: [{
+				id: "5FC80580E5E0964C"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_divine"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "神品·盘古斧"
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为先天。要求炼器九阶，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_divine×1、supreme_spirit_stone×48、void_crystal×24、tribulation_stone×16、dao_trace×16。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7DB6C07711CEA375"
+			rewards: [
+				{
+					count: 10
+					id: "6A6C18AFE595D9EC"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0804F15DC0AFAF9B"
+					item: "xiaoxiang_cultivation:origin_renewal_pill"
+					type: "item"
+				}
+				{
+					id: "5EE2326206E2787A"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 7/10"
+			tasks: [{
+				id: "154E48334B0BDE25"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_innate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "先天·盘古斧"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为混沌。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_innate×1、supreme_spirit_stone×64、void_crystal×32、tribulation_stone×24、dao_trace×24、hongmeng_purple_qi×1。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5A2B693BCB192DFC"
+			rewards: [
+				{
+					count: 12
+					id: "3E9AED0E339CD083"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "37AE893F6B63EDC1"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "7316209E3024C733"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 8/10"
+			tasks: [{
+				id: "4A70D83C11C83110"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·盘古斧"
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为鸿蒙。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_chaos×1、supreme_spirit_stone×64、void_crystal×48、tribulation_stone×32、dao_trace×48、hongmeng_purple_qi×1。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_hongmeng"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6012B5E14F8F35D9"
+			rewards: [
+				{
+					count: 16
+					id: "283CCD73711B8CD5"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5270AE07657B2F21"
+					item: "xiaoxiang_cultivation:heaven_mending_pill"
+					type: "item"
+				}
+				{
+					id: "1FC550CAE2A3E5F6"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "706554F369020A6A"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 9/10"
+			tasks: [{
+				id: "01269E4B877E2F70"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_hongmeng"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "鸿蒙·盘古斧"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			description: [
+				"将前一阶盘古斧炼器升阶为大道。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：pangu_axe_hongmeng×1、supreme_spirit_stone×64、void_crystal×64、tribulation_stone×64、dao_trace×64、hongmeng_purple_qi×1。"
+				"盘古斧可置于主手、本命或法宝栏；斧道神通按境界自动领悟，需对应品阶斧头作为施法条件。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:pangu_axe_heaven"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "11E8DE8F62B30097"
+			rewards: [
+				{
+					count: 20
+					id: "7184B1E35E814741"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3437A9F76EED7699"
+					item: "xiaoxiang_cultivation:origin_ascension_pill"
+					type: "item"
+				}
+				{
+					id: "669DF8C10C5AD20A"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "752BE2589C1F47A7"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "盘古斧 · 10/10"
+			tasks: [{
+				id: "2615ACC0E4280F90"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:pangu_axe_heaven"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "大道·盘古斧"
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			description: [
+				"在原生炼器炉初铸弑神枪。要求炼器三阶，消耗灵气3000。"
+				"材料：demon_bone×16、mid_spirit_stone×64、high_spirit_stone×16。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6F2DF5CA64003D28"
+			rewards: [
+				{
+					count: 6
+					id: "3BB9E18666D273C7"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "24055851BB77D938"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "395512E89F7F81E1"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "7BD9D0CCE2BD2DDF"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 1/10"
+			tasks: [{
+				id: "19FBC097D83E2965"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品·弑神枪"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为中品。要求炼器一阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_low×1、low_spirit_stone×64。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "489779A0DA71CBE9"
+			rewards: [
+				{
+					count: 8
+					id: "3A1490145A7BFF70"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "35030BD3F102587D"
+					item: "xiaoxiang_cultivation:void_return_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "223CFDC703AD99A0"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "4EB01435D0A8DEED"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 2/10"
+			tasks: [{
+				id: "15F0C047248F10DF"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·弑神枪"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为上品。要求炼器三阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_mid×1、mid_spirit_stone×32。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3B90FC5602D00306"
+			rewards: [
+				{
+					count: 12
+					id: "2AFC8EAE85A8778F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4101F549B7CA1141"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D7C39E531B9F804"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "37DC29661CAA1083"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 3/10"
+			tasks: [{
+				id: "3C1E75E784512D26"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品·弑神枪"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为极品。要求炼器五阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_high×1、high_spirit_stone×16。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "58F6316D05E2D6E0"
+			rewards: [
+				{
+					count: 4
+					id: "3A0D40144DB0B4F8"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "522DA259F8B80832"
+					item: "xiaoxiang_cultivation:mahayana_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3599B2E391AED235"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "74A984E9B2E9029D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 4/10"
+			tasks: [{
+				id: "7BE5DE380A7B5302"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·弑神枪"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为仙品。要求炼器七阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_supreme×1、supreme_spirit_stone×16。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5D8364449BE697CD"
+			rewards: [
+				{
+					count: 6
+					id: "49404D8B2D1A8DE8"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "31F186152D5BD7F6"
+					item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+					type: "item"
+				}
+				{
+					id: "239FCD3356DC436B"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 5/10"
+			tasks: [{
+				id: "2E5CF6830E96E3E4"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品·弑神枪"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为神品。要求炼器八阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_immortal×1、supreme_spirit_stone×32、void_crystal×16、tribulation_stone×8、dao_trace×8。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4B220EDD191807A2"
+			rewards: [
+				{
+					count: 8
+					id: "4553CBDA62013EDD"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "57762E8B852795B3"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "6009A0555A7BD5E0"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 6/10"
+			tasks: [{
+				id: "3702EA7DF1430F10"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_divine"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "神品·弑神枪"
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为先天。要求炼器九阶，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_divine×1、supreme_spirit_stone×48、void_crystal×24、tribulation_stone×16、dao_trace×16。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "492C66757F46843C"
+			rewards: [
+				{
+					count: 10
+					id: "7105884FD45BB069"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6F32664631941F34"
+					item: "xiaoxiang_cultivation:origin_renewal_pill"
+					type: "item"
+				}
+				{
+					id: "2FAADD7AA7B71B04"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 7/10"
+			tasks: [{
+				id: "6B6796975EBE4738"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_innate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "先天·弑神枪"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为混沌。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_innate×1、supreme_spirit_stone×64、void_crystal×32、tribulation_stone×24、dao_trace×24、hongmeng_purple_qi×1。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "39EE608320C3B694"
+			rewards: [
+				{
+					count: 12
+					id: "04956452BDCBF36F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4B3FB748D23C427A"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "31931540A7E41BD0"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 8/10"
+			tasks: [{
+				id: "7CA72110321CBE1F"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·弑神枪"
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为鸿蒙。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_chaos×1、supreme_spirit_stone×64、void_crystal×48、tribulation_stone×32、dao_trace×48、hongmeng_purple_qi×1。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_hongmeng"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0C2FF5BBCDD33589"
+			rewards: [
+				{
+					count: 16
+					id: "2340FA9ED248DAF5"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "718119B8E2F2FAB1"
+					item: "xiaoxiang_cultivation:heaven_mending_pill"
+					type: "item"
+				}
+				{
+					id: "76C6F3644B00DD56"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "14031528774CB5A3"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 9/10"
+			tasks: [{
+				id: "023678B00DC24D1B"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_hongmeng"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "鸿蒙·弑神枪"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			description: [
+				"将前一阶弑神枪炼器升阶为大道。要求炼器仙品炼器师，并满足对应境界与专属体质条件。"
+				"材料：godslayer_spear_hongmeng×1、supreme_spirit_stone×64、void_crystal×64、tribulation_stone×64、dao_trace×64、hongmeng_purple_qi×1。"
+				"弑神枪可置于主手、本命或法宝栏；枪诀由以杀证道体的杀念强化，并附匿锋效果。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:godslayer_spear_heaven"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0234B49C67FEB29D"
+			rewards: [
+				{
+					count: 20
+					id: "466EC7BD48365E7A"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "307FC35651B86CD7"
+					item: "xiaoxiang_cultivation:origin_ascension_pill"
+					type: "item"
+				}
+				{
+					id: "44D16846B1BB20B3"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "121CDB25463D0D61"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "弑神枪 · 10/10"
+			tasks: [{
+				id: "5C65DB4A8C8B82EA"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:godslayer_spear_heaven"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "大道·弑神枪"
+			x: 12.0d
+			y: 27.0d
+		}
+	]
+	title: "§b开天凶兵"
+}

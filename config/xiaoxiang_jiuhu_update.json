@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "api_base": "https://api.bbsmc.net",
+  "check_interval_hours": 6,
+  "show_screen": true,
+  "show_chat": true,
+  "author_id": "",
+  "notify_new_projects": false,
+  "projects": [
+    {
+      "slug": "jiuhuboss",
+      "mod_id": "xiaoxiang_jiuhu",
+      "name": "酒狐 Boss"
+    }
+  ],
+  "local_version_override": ""
+}

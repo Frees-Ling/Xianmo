@@ -1,0 +1,713 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000007"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:grass_block"
+	id: "44F11948EC46C085"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】筑基 / 金丹"
+				"【推荐】金丹—化神"
+				"【产出】洞府、石碑、六秘境"
+				"【提示】本章共 17 关，入口关「洞府建设」；分支与收集关可后补，不阻断下一章。"
+				"洞虚灵鉴绑定的小世界是安全区，现在把它建成真正的家。"
+				"规划炼丹房、炼器房与灵田分区，后期自动化都从这里起步。"
+				"【奖励】护山大阵·阵心 ×1 + 石砖 ×64。阵心要放进自己的洞天里才能用；品阶升级、灵气灌注与开阵详见「仙途引路 → 洞府小世界」。"
+			]
+			icon: "minecraft:grass_block"
+			id: "5F6231B8FCC3C540"
+			rewards: [
+				{
+					count: 16
+					id: "32192A53D3F334A6"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5F6231B800000001"
+					item: "xianmo_dongtian:ward_core"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51D42BD135AEDA62"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "小世界升格"
+			tasks: [{
+				dimension: "xiaoxiang_cultivation:small_dongtian"
+				id: "67125102E5A827F9"
+				type: "dimension"
+			}]
+			title: "洞府建设"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F6231B8FCC3C540"]
+			description: [
+				"蕴灵蓄能盒/匣为丹炉、炼器炉供能。"
+				"灵石矿受时运加持，深层还有上品与极品灵石矿。"
+				"万法凝灵台可直接抽取灵脉灵气凝成灵石。"
+			]
+			icon: "minecraft:diamond_ore"
+			id: "73829E8E73397BEA"
+			rewards: [
+				{
+					count: 16
+					id: "132D1FF1F92D2DB2"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "73829E8E73399001"
+					item: "xiaoxiang_cultivation:secret_compass_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6955CEC8602C6FC4"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灵气即资源"
+			tasks: [{
+				id: "4BFA059B61ECC76E"
+				item: "xiaoxiang_cultivation:low_spirit_vein_core"
+				type: "item"
+			}]
+			title: "灵脉蓄能"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73829E8E73397BEA"]
+			description: [
+				"纳虚存储支持自动输入输出，是自动炼丹、自动炼器的前置。"
+				"基础结构：藏物玉碟+纳虚阵柜+蕴灵蓄能盒+纳虚天工镜。"
+			]
+			icon: "minecraft:hopper"
+			id: "118A5E92FF94608F"
+			rewards: [
+				{
+					count: 32
+					id: "37A01A17C8F99949"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "04D2C573901842AC"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "让炉子自己工作"
+			tasks: [{
+				id: "186B80D787892187"
+				item: "xiaoxiang_cultivation:naxu_array_cabinet"
+				type: "item"
+			}]
+			title: "自动化产线"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"秘境有期限，入口凭证仅在开放期间有效。"
+				"人级秘境适合练气-筑基修士历练。"
+				"关门前系统会公告，境内旅人安全返回。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:map"
+			id: "6473642990E88048"
+			rewards: [{
+				id: "0AE05D884E69D422"
+				item: "xiaoxiang_cultivation:secret_compass_low"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·其一"
+			tasks: [{
+				id: "4E90500DFB02A6B9"
+				type: "checkmark"
+			}]
+			title: "人级秘境"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"地级秘境适合金丹修士，资源品质随之提升。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:map"
+			id: "0EE04DD9A378757A"
+			rewards: [{
+				id: "12F77824A01BEC94"
+				item: "xiaoxiang_cultivation:secret_compass_mid"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·其二"
+			tasks: [{
+				id: "763758D287DAAD85"
+				type: "checkmark"
+			}]
+			title: "地级秘境"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"天级秘境适合元婴修士，守卫明显增强。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:filled_map"
+			id: "6F9D9BDEE79B5B46"
+			rewards: [{
+				id: "5355B66228432F6B"
+				item: "xiaoxiang_cultivation:secret_compass_high"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·其三"
+			tasks: [{
+				id: "68FDB2F88E69A779"
+				type: "checkmark"
+			}]
+			title: "天级秘境"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"荒级秘境适合化神修士，重宝开始出现。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:filled_map"
+			id: "103F41CB8BDA6705"
+			rewards: [{
+				id: "71B651F016CC1FE8"
+				item: "xiaoxiang_cultivation:secret_compass_supreme"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·其四"
+			tasks: [{
+				id: "1CEC1A7F1059D989"
+				type: "checkmark"
+			}]
+			title: "荒级秘境"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"太古秘境适合炼虚修士，古朴凶险并存。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:filled_map"
+			id: "11DB9A2C1058E356"
+			rewards: [{
+				id: "51353CED3CD41E94"
+				item: "xiaoxiang_cultivation:secret_compass_immortal"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·其五"
+			tasks: [{
+				id: "775309945B1A77AC"
+				type: "checkmark"
+			}]
+			title: "太古秘境"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"仙人秘境是凡间顶点，渡劫期修士的猎场。"
+				"仙品寻秘罗盘可在其中指引重宝祭台。"
+				"【自行确认】秘境共用公共维度，进入后自行勾选；奖励为寻秘罗盘。"
+			]
+			icon: "minecraft:nether_star"
+			id: "60EFA0B35EAA313D"
+			rewards: [{
+				id: "052891290818C74A"
+				item: "xiaoxiang_cultivation:secret_compass_immortal"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "秘境七品·登顶"
+			tasks: [{
+				id: "058D137CDB685FDB"
+				type: "checkmark"
+			}]
+			title: "仙人秘境"
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"寻秘罗盘消耗灵气/仙力，指引最近的已开启秘境。"
+				"仙品寻秘罗盘可在秘境内指引重宝祭台。"
+				"重宝被取走后罗盘会自动结束引路。"
+			]
+			icon: "minecraft:compass"
+			id: "2BCF6E29A1E82ECC"
+			rewards: [
+				{
+					count: 8
+					id: "6CC9BA7CCDB1382A"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "74F277BFF2C98F46"
+					item: "xiaoxiang_cultivation:low_spirit_vein_core"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "指引重宝"
+			tasks: [{
+				consume_items: true
+				id: "3F07FF4E0DCFD0D5"
+				item: "xiaoxiang_cultivation:secret_compass_low"
+				type: "item"
+			}]
+			title: "寻秘罗盘"
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["118A5E92FF94608F"]
+			description: [
+				"搭建维度网络（维度创建器），联通各界。"
+				"灵界与魔界只是开始，成仙之后还有星穹劫：飞上太空、登陆星球、探索洪荒遗迹。"
+			]
+			icon: "minecraft:end_portal_frame"
+			id: "21F7D7C85AE925CB"
+			rewards: [
+				{
+					count: 16
+					id: "63AE90AE731BDB8F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "21F7D7C85AE99001"
+					item: "xiaoxiang_cultivation:low_formation_core_plate"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "038D5926324E2BC2"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "跨界之门"
+			tasks: [{
+				id: "628E5A498C4379FD"
+				item: "beyonddimensions:net_creater"
+				type: "item"
+			}]
+			title: "维度网络"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"传送石碑是指路石网络的原点：放下并激活后即可在石碑之间往来。"
+				"集齐六种材质：普通、苔石、砂岩、黑石、深板岩、末地石。"
+				"首次使用时需要消耗经验；激活后可在任意已发现石碑间传送。"
+				"【激活】放下石碑后右击激活，首次激活消耗经验；之后右击即可打开传送列表。"
+				"【命名】在石碑界面可以重命名，方便在世界地图上辨认。"
+				"【共享】团队石碑可共享给队友，个人石碑只对自己生效。"
+				"【限制】跨维度传送受配置限制，通常要求两端石碑都已激活。"
+			]
+			icon: "waystones:waystone"
+			id: "2909406C2E416788"
+			rewards: [
+				{
+					count: 12
+					id: "59BA1B0D5C906158"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2A095EE82BB29976"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D32FE61985FB4E7"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "六方锚点"
+			tasks: [
+				{
+					id: "3195AED5E4682149"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "47EAA0992CB6916D"
+					item: "waystones:mossy_waystone"
+					type: "item"
+				}
+				{
+					id: "3A1E10BBAAF4A5D4"
+					item: "waystones:sandy_waystone"
+					type: "item"
+				}
+			]
+			title: "传送石碑"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"共享石碑不记坐标，只按颜色互相连通——同色的任意一块都能直达。"
+				"集齐本体与全部十六种颜色的共享石碑（石碑 + 对应染料）。"
+				"另有「界域共享石碑」无常规配方，此处不作要求。"
+			]
+			icon: "waystones:sharestone"
+			id: "4350CC1721E52F21"
+			rewards: [
+				{
+					count: 16
+					id: "5B14E41263C5C3A4"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3CACEB230CBAC887"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4816BB56239E1786"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "全色共鸣"
+			tasks: [
+				{
+					id: "59E2D15364C7A500"
+					item: "waystones:sharestone"
+					type: "item"
+				}
+				{
+					id: "7500A4E12DC46039"
+					item: "waystones:white_sharestone"
+					type: "item"
+				}
+				{
+					id: "1D8A4EACE693AE2D"
+					item: "waystones:orange_sharestone"
+					type: "item"
+				}
+				{
+					id: "68B4AEF73EAABE17"
+					item: "waystones:magenta_sharestone"
+					type: "item"
+				}
+				{
+					id: "13E783E7EB04B39B"
+					item: "waystones:light_blue_sharestone"
+					type: "item"
+				}
+				{
+					id: "142C836478068577"
+					item: "waystones:yellow_sharestone"
+					type: "item"
+				}
+				{
+					id: "260DF25453FE2E85"
+					item: "waystones:lime_sharestone"
+					type: "item"
+				}
+				{
+					id: "3B041641178854F2"
+					item: "waystones:pink_sharestone"
+					type: "item"
+				}
+				{
+					id: "35C719C2ADD9CA88"
+					item: "waystones:gray_sharestone"
+					type: "item"
+				}
+				{
+					id: "00A154D85ED8ABCC"
+					item: "waystones:light_gray_sharestone"
+					type: "item"
+				}
+				{
+					id: "59EC8712E8E3574F"
+					item: "waystones:cyan_sharestone"
+					type: "item"
+				}
+				{
+					id: "25019D83779F62D4"
+					item: "waystones:purple_sharestone"
+					type: "item"
+				}
+				{
+					id: "478D5302AA22065B"
+					item: "waystones:blue_sharestone"
+					type: "item"
+				}
+				{
+					id: "6E704245A4FF91E3"
+					item: "waystones:brown_sharestone"
+					type: "item"
+				}
+				{
+					id: "37A788D106762832"
+					item: "waystones:green_sharestone"
+					type: "item"
+				}
+				{
+					id: "056B32D7F69D08E8"
+					item: "waystones:red_sharestone"
+					type: "item"
+				}
+				{
+					id: "2CD552A09DDBEF12"
+					item: "waystones:black_sharestone"
+					type: "item"
+				}
+			]
+			title: "共享石碑"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"传送卷轴可随时开一次门，返回卷轴把旅人直接送回最后一次激活的石碑。"
+				"绑定卷轴可记录指定石碑，适合把据点锚定下来。"
+				"三件均为消耗品，随身带几份可免去回程跋涉。"
+			]
+			icon: "waystones:warp_scroll"
+			id: "75927B0FE339D309"
+			rewards: [
+				{
+					count: 12
+					id: "43F2F1936E85DF08"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "050C86BD84E0164B"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F64AD8CD0AB2608"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "一次性的门"
+			tasks: [
+				{
+					id: "627BF3225FAC9CB6"
+					item: "waystones:warp_scroll"
+					type: "item"
+				}
+				{
+					id: "7263A885AAE17545"
+					item: "waystones:return_scroll"
+					type: "item"
+				}
+				{
+					id: "26AEED755B4634D4"
+					item: "waystones:bound_scroll"
+					type: "item"
+				}
+			]
+			title: "传送卷轴"
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"传送石板是只能通向一个固定目标的单向门，靠共鸣碎片配对。"
+				"把共鸣碎片插进石板即可绑定；碎片取出后化为「失效的共鸣碎片」。"
+				"传送粉是合成与复位的通用材料，传送石与单向传送石碑可直接手持使用。"
+			]
+			icon: "waystones:warp_plate"
+			id: "49B1EDCC2554B80F"
+			rewards: [
+				{
+					count: 6
+					id: "761733A6FB5A614E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5CBE4F50BDBCDA98"
+					item: "xiaoxiang_cultivation:refined_iron"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "73A325878C2B53A9"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "定点共鸣"
+			tasks: [
+				{
+					id: "4D7F4E5B1C9207C8"
+					item: "waystones:warp_plate"
+					type: "item"
+				}
+				{
+					id: "1551835BE83BA5FF"
+					item: "waystones:attuned_shard"
+					type: "item"
+				}
+				{
+					id: "78F6D82486EA0214"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "7B7E8913655C1D15"
+					item: "waystones:portstone"
+					type: "item"
+				}
+				{
+					id: "1DCD327F761E07CB"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "传送石板"
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"主世界新增结构「万宝行」拍卖行。"
+				"入内可看寄售、竞拍与交割；拍卖相关道具与堂匾也在此结构内。"
+				"用结构罗盘搜索「万宝行 / auction」即可定位。"
+			]
+			icon: "primordial_xiaoxiang_bridge:auction_pass"
+			id: "7C5A000000000007"
+			rewards: [
+				{
+					count: 4
+					id: "7C5A100000000007"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "230B30F3863DEA34"
+					item: "xiaoxiang_cultivation:secret_compass_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D9877254BC07C11"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "新结构·拍卖行"
+			tasks: [{
+				dimension: "mos_commerce:auction_hall"
+				id: "79BA05FA0F22A3AF"
+				type: "dimension"
+			}]
+			title: "万宝行"
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"书 + 木炭合成《问道山居录》。"
+				"主世界新增结构「山居」：有山居书案与霜蕙，可供读书、采集与观赏。"
+			]
+			icon: "primordial_xiaoxiang_bridge:hermit_book"
+			id: "7C5A000000000008"
+			rewards: [
+				{
+					count: 4
+					id: "7C5A100000000008"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "790826F3D1798C6E"
+					item: "xiaoxiang_cultivation:low_formation_core_plate"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "新结构·山居"
+			tasks: [{
+				id: "7C5A200000000008"
+				item: "primordial_xiaoxiang_bridge:hermit_book"
+				type: "item"
+			}]
+			title: "问道山居"
+			x: 15.0d
+			y: -5.0d
+		}
+	]
+	title: "§6洞天与探索"
+}

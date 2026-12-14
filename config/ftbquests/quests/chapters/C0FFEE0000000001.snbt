@@ -1,0 +1,650 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "C0FFEE0000000001"
+	group: "669EC48E9EA5424D"
+	icon: "kubejs:lair_scroll_foundation"
+	id: "5A3CDC7A0A9A39BC"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【准备】合成一张「道场图纸」，然后右键它。"
+				"【效果】在你上空生成一座浮空道场，并自动召唤对应境界的修士。"
+				"【离开】走到道场西侧的「金块归位台」上，即可返回地面，道场随之消散。"
+				"【提示】道场里四角有宝箱，记得拿。"
+			]
+			icon: "kubejs:lair_scroll_foundation"
+			id: "7B8AF5B3816C52FC"
+			rewards: [
+				{
+					count: 20
+					id: "63A613B3557A909F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "212CD0480F41BC6F"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_low"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "25A31B132D264A51"
+					item: "xiaoxiang_cultivation:pill_qi_recovery_low"
+					type: "item"
+				}
+				{
+					id: "1B854D84D9524E12"
+					item: "kubejs:lair_scroll_foundation"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "入门 · 青石道场"
+			tasks: [{
+				id: "12175E1CBC4314E9"
+				item: "kubejs:lair_scroll_foundation"
+				type: "item"
+			}]
+			title: "§e试炼准备"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】青石道场（青砖 + 灰瓦 + 红柱）"
+				"【目标】击杀 筑基修士。"
+				"【召唤】右键「道场图纸·青石道场」，或直接用试炼令。"
+			]
+			icon: "kubejs:trial_token_foundation"
+			id: "44D45D01CAF9821D"
+			rewards: [
+				{
+					count: 20
+					id: "41CF02163E9F9506"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2D0026A1AF2BFC5E"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2F160029A9BB1E42"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					id: "2C0A5A7E2D416393"
+					item: "kubejs:lair_scroll_golden_core"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第一"
+			tasks: [{
+				entity: "kxtest:boss_foundation"
+				id: "3E85F04177D81451"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼一 · 筑基修士"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】赤铜丹房（黑砖 + 黄瓦 + 黑金梁）"
+				"【目标】击杀 金丹修士（实际元婴战力）。"
+			]
+			icon: "kubejs:trial_token_golden_core"
+			id: "56C6F02839906949"
+			rewards: [
+				{
+					count: 20
+					id: "41E77D8CD3E5A184"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1756B4E214AAC15D"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F848D9EB5D69C9D"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "77FD14B612832018"
+					item: "xiaoxiang_cultivation:pill_qi_recovery_mid"
+					type: "item"
+				}
+				{
+					id: "5722878FB0417A35"
+					item: "kubejs:lair_scroll_nascent_soul"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第二"
+			tasks: [{
+				entity: "kxtest:boss_golden_core"
+				id: "1BCFB1B9D7267CBE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼二 · 金丹修士"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】寒潭水府（青砖 + 绿瓦 + 八角宫灯）"
+				"【目标】击杀 元婴修士（实际化神战力）。"
+			]
+			icon: "kubejs:trial_token_nascent_soul"
+			id: "5DCF2FE53A31371F"
+			rewards: [
+				{
+					count: 25
+					id: "397D73A08D74E666"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "253B2765B3A857FD"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7AA0A0D65F4DA7F4"
+					item: "xiaoxiang_cultivation:pill_cultivation_mid"
+					type: "item"
+				}
+				{
+					id: "6CB106A8A442D499"
+					item: "kubejs:lair_scroll_soul_formation"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第三"
+			tasks: [{
+				entity: "kxtest:boss_nascent_soul"
+				id: "71B855925B5D71DC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼三 · 元婴修士"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】云中楼阁（青砖 + 灰瓦 + 青斗拱）"
+				"【目标】击杀 化神修士（实际炼虚战力）。"
+			]
+			icon: "kubejs:trial_token_soul_formation"
+			id: "22F5F3DC1790B33F"
+			rewards: [
+				{
+					count: 30
+					id: "29FA3E9A03A225DA"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5DAC940202310F51"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_high"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "583CC6A52FAFCCE1"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "76EDFEB1AE078B04"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "2D24DF1D6FB530A9"
+					item: "kubejs:lair_scroll_void_refining"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第四"
+			tasks: [{
+				entity: "kxtest:boss_soul_formation"
+				id: "70DA63CF5024D167"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼四 · 化神修士"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】虚空祭坛（黑砖 + 灰瓦 + 石花窗）"
+				"【目标】击杀 炼虚修士（实际合体战力）。"
+			]
+			icon: "kubejs:trial_token_void_refining"
+			id: "4849222ADD381C52"
+			rewards: [
+				{
+					count: 35
+					id: "0A4D12B0313562ED"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7CDC051F3E84EB62"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_high"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6E33581D236E9993"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "0C1EB2204271AAD7"
+					item: "kubejs:lair_scroll_body_integration"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第五"
+			tasks: [{
+				entity: "kxtest:boss_void_refining"
+				id: "558A43BB3A4B0AD9"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼五 · 炼虚修士"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】熔岩铸场（黑砖 + 黄瓦 + 黑金拱）"
+				"【目标】击杀 合体修士（实际大乘战力）。"
+			]
+			icon: "kubejs:trial_token_body_integration"
+			id: "55F6DC8DF96008C8"
+			rewards: [
+				{
+					count: 40
+					id: "20F7D890D22B6F81"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0C7E65CB310FA4DD"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_high"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "44E5F04592588679"
+					item: "xiaoxiang_cultivation:pill_cultivation_high"
+					type: "item"
+				}
+				{
+					id: "5DFE7DF565DA9137"
+					item: "kubejs:lair_scroll_mahayana"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第六"
+			tasks: [{
+				entity: "kxtest:boss_body_integration"
+				id: "3E2EA78C39A2F130"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼六 · 合体修士"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】雷殜高台（青砖 + 灰瓦 + 四角宫灯）"
+				"【目标】击杀 大乘修士（实际渡劫战力）。"
+			]
+			icon: "kubejs:trial_token_mahayana"
+			id: "054A897864EED482"
+			rewards: [
+				{
+					count: 50
+					id: "3D0A5701F6633084"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "796BA35C5BB0707A"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_supreme"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0DCE863C33C5D5A3"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7B1A52E4C741FE8A"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					id: "265CFA6E0F8B63C0"
+					item: "kubejs:lair_scroll_tribulation"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第七"
+			tasks: [{
+				entity: "kxtest:boss_mahayana"
+				id: "738FF2A14143432A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼七 · 大乘修士"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】天劫绝巅（黑砖 + 灰瓦 + 红灯笼）"
+				"【目标】击杀 渡劫修士（实际真仙战力）。"
+			]
+			icon: "kubejs:trial_token_tribulation"
+			id: "19E191FFF6AA0D67"
+			rewards: [
+				{
+					count: 60
+					id: "327186770A3FD77D"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2923D510ABE0360A"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_supreme"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "22D7F41319DE2E7B"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					id: "12B221EC3E95205A"
+					item: "kubejs:lair_scroll_great_dao_saint"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九境第八"
+			tasks: [{
+				entity: "kxtest:boss_tribulation"
+				id: "11800CB3AF306D18"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼八 · 渡劫修士"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【道场】道宫残垣（汉白玉质感 + 黄瓦 + 黑金梁，最奢华）"
+				"【目标】击杀 大道圣人（实际地仙战力，全章终局）。"
+				"【提示】带足丹药，随机双流派，每次打都不一样。"
+			]
+			icon: "kubejs:trial_token_great_dao_saint"
+			id: "0F00CE264BF49B22"
+			rewards: [
+				{
+					count: 80
+					id: "3339EBDDDFE276A2"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "29C3194E53CC431A"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_supreme"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7D53624DE94DA7CD"
+					item: "xiaoxiang_cultivation:pill_cultivation_supreme"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "77975D1F77E8700C"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AFC0C973418FC65"
+					item: "xiaoxiang_cultivation:pill_qi_recovery_immortal"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			subtitle: "九境终局"
+			tasks: [{
+				entity: "kxtest:boss_great_dao_saint"
+				id: "25AF46DF28A07087"
+				type: "kill"
+				value: 1L
+			}]
+			title: "试炼九 · 大道圣人"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【支线】灵果园（青砖 + 绿瓦 + 红灯笼）"
+				"【目标】击杀 道基守，奖励道基果（炼气→筑基 突破必需）。"
+			]
+			icon: "xiaoxiang_cultivation:dao_foundation_fruit"
+			id: "230949737B4CEC2E"
+			rewards: [
+				{
+					count: 2
+					id: "54E1346CCBC8E22C"
+					item: "xiaoxiang_cultivation:dao_foundation_fruit"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "315D98C6C57A87EF"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1E610D4458A105CC"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "支线 · 道基果"
+			tasks: [{
+				entity: "kxtest:boss_dao_fruit"
+				id: "20E6804471D9A1EB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "支线 · 道基守"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"【支线】丹房遗迹（黑砖 + 绿瓦 + 石灯）"
+				"【目标】击杀 凝真守，奖励凝真造化果（筑基→金丹 突破必需）。"
+			]
+			icon: "xiaoxiang_cultivation:ningzhen_creation_fruit"
+			id: "51A28A1FD55E946F"
+			rewards: [
+				{
+					count: 2
+					id: "4B3E2CA88E43988D"
+					item: "xiaoxiang_cultivation:ningzhen_creation_fruit"
+					type: "item"
+				}
+				{
+					count: 25
+					id: "09D6AAFE8C2DC034"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "29DCE0263C608653"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_high"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "支线 · 凝真造化果"
+			tasks: [{
+				entity: "kxtest:boss_ningzhen_fruit"
+				id: "416A9BA6176F6E61"
+				type: "kill"
+				value: 1L
+			}]
+			title: "支线 · 凝真守"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"【前置挑战】击杀 1 只凋零。"
+				"【用途】解锁「灵果园」道场与道基守试炼令。"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "77D5113D7A0ED815"
+			rewards: [
+				{
+					count: 16
+					id: "081D57C9578E8930"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5978AF50E9766A15"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_mid"
+					type: "item"
+				}
+				{
+					id: "7C838522808A1B25"
+					item: "kubejs:lair_scroll_dao_fruit"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "前置 · 凋零"
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "31289C1B76AF10CE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "前置 · 击杀凋零"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			description: [
+				"【前置挑战】击杀 10 只坚守者。"
+				"【用途】解锁「丹房遗迹」道场与凝真守试炼令。"
+				"【提示】深暗之域可刷，带好耳塞。"
+			]
+			icon: "minecraft:sculk_catalyst"
+			id: "3A5FFE38D7F703FB"
+			rewards: [
+				{
+					count: 20
+					id: "69C96BC7436A2062"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6132E918336419AF"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_high"
+					type: "item"
+				}
+				{
+					id: "2146B77B010428CB"
+					item: "kubejs:lair_scroll_ningzhen_fruit"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "前置 · 坚守者"
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "0304DA8125D5CB95"
+				type: "kill"
+				value: 10L
+			}]
+			title: "前置 · 击杀坚守者"
+			x: 4.0d
+			y: -8.0d
+		}
+	]
+	title: "§4九境试炼"
+}

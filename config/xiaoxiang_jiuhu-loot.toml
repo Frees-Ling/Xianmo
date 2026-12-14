@@ -1,0 +1,5 @@
+
+[loot]
+	#是否允许小樱的魔杖作为宝箱战利品生成。false 时所有宝箱都不会再开出魔杖。
+	sealing_wand_in_chests = true
+

@@ -1,0 +1,18 @@
+.DS_Store
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+out/
+**/__pycache__/
+*.pyc
+*.download
+logs/
+crash-reports/
+saves/
+screenshots/
+.cache/
+**/build/
+**/.gradle/
+# 原始导入包与展开内容重复；来源和哈希记录在版本清单中。
+/modpack.mrpack

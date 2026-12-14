@@ -1,0 +1,15 @@
+
+[general]
+	#总开关。关掉后「遗忘」按钮不出现，服务端也拒绝一切遗忘请求。
+	enabled = true
+	#是否允许遗忘法术。
+	allowForgetSpells = true
+	#是否允许遗忘功法。
+	allowForgetTechniques = true
+	#是否允许遗忘「境界/天赋自动授予」的条目（境界自动法术、体质/起源/身份授予的功法）。
+	#默认 false：这些条目在登录时会被主模组 ensureSpellsForRealm() 自动补回，
+	#放开后会出现「忘了下次上线又回来了」，这也是默认禁忘的唯一原因。
+	allowSystemGrantedForget = false
+	#输出详细日志（每次遗忘/拒绝一条）。
+	debugLog = false
+

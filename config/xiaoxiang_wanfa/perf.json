@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "qiSampling": true,
+  "qiSampleThrottle": 2,
+  "npcTickLod": true,
+  "npcFullRadius": 48,
+  "npcHalfRadius": 96,
+  "npcQuarterRadius": 192
+}

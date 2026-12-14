@@ -1,0 +1,13 @@
+{
+  "_说明": "数值单位为格；面板高度 = 碰撞箱高度 + 0.72 + 这里的偏移。改完约 2 秒自动生效。",
+  "default": 0.0,
+  "entities": {
+    "mountains_poem:fenghuang_phoenix": 2.5,
+    "mountains_poem:nine_tailed_fox": 0.8,
+    "mountains_poem:south_mountain_god": 1.5,
+    "mountains_poem:south_second_mountains_god": 1.5,
+    "mountains_poem:loong_head_horse_body_god": 1.5,
+    "mountains_poem:white_ape": 0.6,
+    "oddities:queen_of_orchid": 1.2
+  }
+}

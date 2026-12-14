@@ -1,0 +1,94 @@
+
+[points]
+	#第一次觉醒系统时赠送的积分
+	#Range: 0 ~ 1000000
+	starter_points = 100
+	#击杀一只怪物获得的积分
+	#Range: 0 ~ 10000
+	points_per_kill = 5
+	#每日签到基础积分
+	#Range: 0 ~ 100000
+	signin_points = 30
+
+[rebirth]
+	#生死回溯系统：原地复活消耗的积分
+	#Range: 0 ~ 100000
+	cost = 80
+	#复活后无敌金身持续时间（秒）
+	#Range: 1 ~ 600
+	invuln_seconds = 40
+
+[luck]
+	#气运之子：逢凶化吉无敌时间（秒）
+	#Range: 1 ~ 600
+	invuln_seconds = 20
+	#逢凶化吉冷却（秒）
+	#Range: 1 ~ 100000
+	cooldown_seconds = 300
+
+[herb]
+	#焚诀：每层吞噬提供火属性增伤（0.1 = 10%）
+	#Range: 0.0 ~ 10.0
+	fire_bonus_per_stack = 0.1
+	#焚诀最多吞噬层数
+	#Range: 0 ~ 64
+	max_fire_stacks = 8
+	#药老自动扫描附近矿脉/宝箱并提示
+	enable_auto_scan = true
+	#药老扫描半径（格）
+	#Range: 4 ~ 48
+	scan_radius = 8
+
+[alchemy]
+	#丹道在心：服用丹药/药水后有概率不消耗（返还一份）
+	#Range: 0.0 ~ 1.0
+	consume_keep_chance = 0.5
+
+[forge]
+	#炼器神术：合成产出额外多一件的概率
+	#Range: 0.0 ~ 1.0
+	craft_extra_chance = 0.3
+
+[beast]
+	#御兽神主：击杀动物额外兽材掉落概率
+	#Range: 0.0 ~ 1.0
+	extra_drop_chance = 0.4
+
+[bone]
+	#至尊骨：近战触发上苍之手的概率
+	#Range: 0.0 ~ 1.0
+	proc_chance = 0.3
+	#至尊骨：上苍之手伤害倍率
+	#Range: 1.0 ~ 10.0
+	damage_multiplier = 1.5
+	#至尊骨：额外最大生命
+	#Range: 0 ~ 100
+	extra_health = 10
+	#至尊骨：额外攻击力
+	#Range: 0.0 ~ 100.0
+	extra_attack = 2.0
+
+[bounty]
+	#天道特惠：商店折扣后价格比例（0.34 = 三折左右）
+	#Range: 0.0 ~ 1.0
+	shop_discount = 0.34
+
+[xiaoxiang_integration]
+	#是否读取小翔修仙世界的身份/境界数据（未安装该模组时自动忽略）
+	enabled = true
+	#玩家在小翔里抽完身份后，自动发放天道系统令牌
+	grant_after_identity = true
+	#全服最多几个人能拿到系统（0 = 不限制）
+	#Range: 0 ~ 1000
+	max_system_holders = 8
+	#只给这些身份的人发系统（小翔身份 id；默认只给注入的穿越者；留空 = 所有身份都给）
+	allowed_identities = ["chuan_yue_zhe"]
+	#是否向小翔身份列表注入「穿越者」选项（需要重启生效；失败时自动降级）
+	inject_origin_identity = true
+	#拿到令牌时是否直接自动抽取系统（false = 发令牌，玩家右键自己抽）
+	auto_roll_on_grant = false
+
+[general]
+	#是否给每个首次进服的玩家自动发一枚系统令牌（默认关闭，配合身份模组发放）
+	auto_give_token = false
+

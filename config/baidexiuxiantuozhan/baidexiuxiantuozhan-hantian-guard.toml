@@ -1,0 +1,27 @@
+
+#格挡·双臂立架。联机以服务端根目录 config/baidexiuxiantuozhan 下的配置为准。
+[guard]
+	#正面减伤比例，0.40 = 40%。
+	#Range: 0.0 ~ 1.0
+	frontReduction = 0.4
+	#其他面减伤比例，0.20 = 20%。没有方向的可减免伤害也适用。
+	#Range: 0.0 ~ 1.0
+	sideReduction = 0.2
+	#保留此标记，避免反复迁移旧版减伤默认值。
+	rebalancedReductionDefault = true
+	#保留此标记，避免反复迁移 20% / 10% 的旧默认值。
+	increasedReductionDefault = true
+	#其他面的减伤剩余部分是否继续由承伤量抵消。
+	sideConsumesCapacity = true
+	#承伤量上限额外获得的生命值上限倍率，0.30 = 30%。
+	#Range: 0.0 ~ 3.4028234663852886E38
+	maxHealthCapacityMultiplier = 0.3
+	#离开格挡且无战斗活动的等待秒数。格挡结束、受伤或对敌造成伤害后重新计时。
+	#Range: 0.0 ~ 3600.0
+	recoveryWaitSeconds = 10.0
+	#每秒恢复承伤量上限的百分比，5.0 = 5%。0 = 停止恢复。
+	#Range: 0.0 ~ 100.0
+	recoveryPercentPerSecond = 5.0
+	#保留此标记，避免反复迁移 60% / 40% 的旧默认值。
+	loweredReductionDefault = true
+

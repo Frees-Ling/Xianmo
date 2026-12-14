@@ -1,0 +1,374 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000023"
+	group: "4AEE09ADE17DA4C7"
+	icon: "primordial_xiaoxiang_bridge:wuji_array"
+	id: "76CFECBA356862EA"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】炼器 / 宗门"
+				"【推荐】大乘＋"
+				"【产出】阵盘、阵旗"
+				"【提示】本章共 11 关，入口关「天品晶矿」；分支与收集关可后补，不阻断下一章。"
+				"9 枚极品灵石可合成 1 枚天品晶石。"
+				"也可以在晶窟、天品矿脉中开采天品晶矿获得。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_stone"
+			id: "56A2524037A1B8C9"
+			rewards: [
+				{
+					count: 4
+					id: "7E2DBED03C42141F"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "56A2524037A19001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "六品阵道·起手"
+			tasks: [{
+				id: "27DF95F8068BB94A"
+				item: "primordial_xiaoxiang_bridge:celestial_stone"
+				type: "item"
+			}]
+			title: "天品晶矿"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"天品晶石 ×3 + 仙品聚灵阵旗 ×1 + 金块 ×1 合成。"
+				"仙品聚灵阵旗可用上品逐级升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_array"
+			id: "6B05B0D873BD62D2"
+			rewards: [
+				{
+					count: 5
+					id: "2F159D64A1DE7FA2"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6B05B0D873BD9001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第一阶"
+			tasks: [{
+				id: "52B836DDE6738861"
+				item: "primordial_xiaoxiang_bridge:celestial_array"
+				type: "item"
+			}]
+			title: "天品聚灵阵旗"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"天品聚灵阵旗 + 神品晶石 ×3 + 金块 ×1 合成。"
+				"神品晶石 = 天品晶石 ×9。"
+			]
+			icon: "primordial_xiaoxiang_bridge:divine_array"
+			id: "145E6B00E4C7EDB8"
+			rewards: [
+				{
+					count: 6
+					id: "758EDC50CA05A3DC"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "145E6B00E4C79001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第二阶"
+			tasks: [{
+				id: "35D972E659AE9FAB"
+				item: "primordial_xiaoxiang_bridge:divine_array"
+				type: "item"
+			}]
+			title: "神品聚灵阵旗"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"神品聚灵阵旗 + 太初晶石 ×3 + 金块 ×1 合成。"
+				"太初晶石 = 神品晶石 ×9。"
+			]
+			icon: "primordial_xiaoxiang_bridge:primordial_array"
+			id: "169FFFCE93D3DB66"
+			rewards: [
+				{
+					count: 7
+					id: "5D10C34D73DCBDC6"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "169FFFCE93D39001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第三阶"
+			tasks: [{
+				id: "2F3229EE3E605BCC"
+				item: "primordial_xiaoxiang_bridge:primordial_array"
+				type: "item"
+			}]
+			title: "太初品聚灵阵旗"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			description: ["太初聚灵阵旗 + 太初晶石 ×3 + 下界之星 ×1 合成。"]
+			icon: "primordial_xiaoxiang_bridge:hunyuan_array"
+			id: "22ED747F09E7111C"
+			rewards: [
+				{
+					count: 8
+					id: "1F13A7A05D117F72"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "22ED747F09E79001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第四阶"
+			tasks: [{
+				id: "0C5DE6A6589CE9B4"
+				item: "primordial_xiaoxiang_bridge:hunyuan_array"
+				type: "item"
+			}]
+			title: "混元品聚灵阵旗"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: ["混元聚灵阵旗 + 太初晶石 ×3 + 下界合金块 ×1 合成。"]
+			icon: "primordial_xiaoxiang_bridge:hongmeng_array"
+			id: "1350AC3D1C2E0EC9"
+			rewards: [
+				{
+					count: 9
+					id: "6827C4938C510004"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1350AC3D1C2E9001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第五阶"
+			tasks: [{
+				id: "24591388A6D57178"
+				item: "primordial_xiaoxiang_bridge:hongmeng_array"
+				type: "item"
+			}]
+			title: "鸿蒙品聚灵阵旗"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"鸿蒙聚灵阵旗 + 太初晶石 ×3 + 信标 ×1 合成。"
+				"六阶聚灵阵旗完成，宗门聚灵至此圆满。"
+			]
+			icon: "primordial_xiaoxiang_bridge:wuji_array"
+			id: "4E9A4EA309FB1B13"
+			rewards: [
+				{
+					count: 12
+					id: "77266D9E84FCE1D4"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4E9A4EA309FB9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "聚灵·第六阶"
+			tasks: [{
+				id: "3069E4D048758A37"
+				item: "primordial_xiaoxiang_bridge:wuji_array"
+				type: "item"
+			}]
+			title: "无极品聚灵阵旗"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"锻造台：仙品阵盘 + 极品灵石 + 灵界玉屑 → 天品阵盘。"
+				"之后可用同样方式升至神品、太初品、混元品、鸿蒙品、无极品。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_formation_core_plate"
+			id: "2C206ED02E12C76C"
+			rewards: [
+				{
+					count: 6
+					id: "72DD4E95C053CE80"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2C206ED02E129001"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "设施·阵盘"
+			tasks: [{
+				id: "0B677D1960670753"
+				item: "primordial_xiaoxiang_bridge:celestial_formation_core_plate"
+				type: "item"
+			}]
+			title: "天品阵盘"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"锻造台：仙品灵脉核心 + 极品灵石 + 灵界玉屑 → 天品灵脉核心。"
+				"更高五阶同理，按上一阶核心 + 晶石升级。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_spirit_vein_core"
+			id: "382143EF353859F9"
+			rewards: [
+				{
+					count: 6
+					id: "63D3EA40625CC853"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "382143EF35389001"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "设施·灵脉"
+			tasks: [{
+				id: "2FE61415FBFC4B22"
+				item: "primordial_xiaoxiang_bridge:celestial_spirit_vein_core"
+				type: "item"
+			}]
+			title: "天品灵脉核心"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"锻造台：仙品乾坤蕴灵匣 + 极品灵石 + 灵界玉屑 → 天品乾坤蕴灵匣。"
+				"六阶蕴灵匣的容量随品阶提升。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_qiankun_reservoir"
+			id: "4A5F21A9C5F55A74"
+			rewards: [
+				{
+					count: 6
+					id: "264B6FAEF34D67D3"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4A5F21A9C5F59001"
+					item: "xiaoxiang_cultivation:cold_iron"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "设施·储能"
+			tasks: [{
+				id: "144A5B80A73D1E5A"
+				item: "primordial_xiaoxiang_bridge:celestial_qiankun_reservoir"
+				type: "item"
+			}]
+			title: "天品乾坤蕴灵匣"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"在晶窟或天品矿脉中开采「天品矿脉之心」。"
+				"放下后可作矿脉核心，持续产出天品晶矿。"
+			]
+			icon: "primordial_xiaoxiang_bridge:celestial_lode"
+			id: "3EB1BB19D9CAB158"
+			rewards: [
+				{
+					count: 6
+					id: "6FA99CBC835F2999"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3EB1BB19D9CA9001"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "晶窟·矿脉"
+			tasks: [{
+				id: "3C8563A8D72CD076"
+				item: "primordial_xiaoxiang_bridge:celestial_lode"
+				type: "item"
+			}]
+			title: "天品矿脉之心"
+			x: 9.0d
+			y: 3.5d
+		}
+	]
+	title: "§b六品阵道"
+}

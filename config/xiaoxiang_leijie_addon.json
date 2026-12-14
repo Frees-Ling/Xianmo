@@ -1,0 +1,105 @@
+{
+  // ===== 劫雷进阶 · 配置文件 =====
+  // 改完保存，重启游戏生效。删掉某一项会自动用默认值补上，不会崩。
+
+  // 总开关：false = 本附属全部效果关闭（雷恢复白色、倍率 1.0、无附加效果）
+  "enabled": true,
+
+  // 单道雷伤害的硬上限，按“压制前的最大生命”算。
+  // 0.7 = 单道最多打掉 70% 血；1.0 = 不限制
+  "damage_cap_ratio": 0.7,
+
+  "timing": {
+    // 冰冻间隔（tick，20 tick = 1 秒）；40 = 每 2 秒冻一次
+    "freeze_interval_ticks": 40,
+    // 单次冰冻持续（tick）；10 = 0.5 秒
+    "freeze_duration_ticks": 10,
+    // 彩虹渐变转一圈的 tick 数；10 = 0.5 秒一圈
+    "rainbow_cycle_ticks": 10
+  },
+
+  // ===== 六档劫雷 =====
+  //   min_sedimentation   该档的累计沉淀下限（凡劫固定 0，改它无效）
+  //   multiplier          伤害倍率（相对本体基础雷伤）
+  //   health_cap_percent  生命上限被压掉的比例（0.4 = 只剩 60%）
+  //   qi_cap_percent      灵气上限被压掉的比例
+  //   freeze              是否周期性冰冻
+  //   block_pills         是否禁用丹药
+  //   block_equipment     是否强行扒光装备/法宝/饰品并锁住栏位
+  //   color               雷与劫云颜色，#RRGGBB
+  //   rainbow             是否彩虹渐变
+  "grades": {
+    // 凡劫：累计 < 100，白色，无任何附加效果
+    "fan": {
+      "min_sedimentation": 0,
+      "multiplier": 1.0,
+      "health_cap_percent": 0.0,
+      "qi_cap_percent": 0.0,
+      "freeze": false,
+      "block_pills": false,
+      "block_equipment": false,
+      "color": "#FFFFFF",
+      "rainbow": false
+    },
+    // 沧澜雷劫：100 ~ 499，蓝，冰冻
+    "cang_lan": {
+      "min_sedimentation": 100,
+      "multiplier": 1.2,
+      "health_cap_percent": 0.0,
+      "qi_cap_percent": 0.0,
+      "freeze": true,
+      "block_pills": false,
+      "block_equipment": false,
+      "color": "#4FA8FF",
+      "rainbow": false
+    },
+    // 紫宸雷劫：500 ~ 999，紫，压 20% 上限
+    "zi_chen": {
+      "min_sedimentation": 500,
+      "multiplier": 1.5,
+      "health_cap_percent": 0.2,
+      "qi_cap_percent": 0.2,
+      "freeze": false,
+      "block_pills": false,
+      "block_equipment": false,
+      "color": "#A855F7",
+      "rainbow": false
+    },
+    // 九霄雷劫：1000 ~ 4999，金，压 30% 上限 + 禁丹
+    "jiu_xiao": {
+      "min_sedimentation": 1000,
+      "multiplier": 1.7,
+      "health_cap_percent": 0.3,
+      "qi_cap_percent": 0.3,
+      "freeze": false,
+      "block_pills": true,
+      "block_equipment": false,
+      "color": "#FFD24A",
+      "rainbow": false
+    },
+    // 绝灭雷劫：5000 ~ 9999，红，压 40% 上限 + 禁丹 + 扒装备
+    "jue_mie": {
+      "min_sedimentation": 5000,
+      "multiplier": 2.0,
+      "health_cap_percent": 0.4,
+      "qi_cap_percent": 0.4,
+      "freeze": false,
+      "block_pills": true,
+      "block_equipment": true,
+      "color": "#FF3B30",
+      "rainbow": false
+    },
+    // 混沌雷劫：10000 以上，彩虹，压 50% 上限 + 禁丹 + 扒装备 + 冰冻
+    "hun_dun": {
+      "min_sedimentation": 10000,
+      "multiplier": 3.0,
+      "health_cap_percent": 0.5,
+      "qi_cap_percent": 0.5,
+      "freeze": true,
+      "block_pills": true,
+      "block_equipment": true,
+      "color": "#FF6AD5",
+      "rainbow": true
+    }
+  }
+}

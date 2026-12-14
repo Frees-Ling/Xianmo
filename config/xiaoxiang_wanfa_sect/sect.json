@@ -1,0 +1,11 @@
+{
+  "npcPromotionNeedsApproval": true,
+  "autoRecallEnabled": true,
+  "autoRecallHorizontal": 96,
+  "autoRecallVertical": 24,
+  "autoRecallSeconds": 45,
+  "autoRecallIntervalSeconds": 2,
+  "debugTimings": false,
+  "recallMaterializeUnloaded": false,
+  "reviveEnabled": true
+}

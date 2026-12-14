@@ -1,0 +1,149 @@
+
+#白的修仙拓展：撼天之魂。配置位于 config/baidexiuxiantuozhan 目录；联机以服务器为准，修改后重启世界或服务器。
+[hantianSoul]
+	#是否自动习得并锁定撼天武典于主修栏。关闭会撤销体质赠予。
+	grantCanon = true
+	#愚昧：是否禁止学习和施放撼天武典以外的伤害法术。
+	ignorance = true
+	#淬体法术减伤上限比例，0.30 = 30%。
+	#Range: 0.0 ~ 1.0
+	bodyTemperingCap = 0.3
+	#保留此标记以免下次启动重复迁移沉稳与金身的旧默认值。
+	rebalancedDestinyAndGoldenBodyDefaults = true
+
+	#体质加成比例，0.10 = 10%。
+	[hantianSoul.constitution]
+		enabled = true
+		#Range: 0.0 ~ 100.0
+		amount = 0.1
+
+	#筋骨加成比例，0.10 = 10%。
+	[hantianSoul.physique]
+		enabled = true
+		#Range: 0.0 ~ 100.0
+		amount = 0.1
+
+	#身法加成比例，0.10 = 10%。
+	[hantianSoul.agility]
+		enabled = true
+		#Range: 0.0 ~ 100.0
+		amount = 0.1
+
+	#气海扣减比例，0.50 = 扣减 50%。
+	[hantianSoul.qiSeaReduction]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		amount = 0.5
+
+	#撼天武典招式伤害加成比例，0.35 = 35%。
+	[hantianSoul.bodyArtDamage]
+		enabled = true
+		#Range: 0.0 ~ 100.0
+		amount = 0.35
+
+	#碎灵：穿透个人灵盾的伤害比例，0.25 = 25%；启用时不被灵盾击退。
+	[hantianSoul.spiritBreak]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		amount = 0.25
+
+	#震魂：额外真实伤害比例，0.03 = 3%。
+	[hantianSoul.soulShock]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		amount = 0.03
+
+	#淬体：每点体质提供的法术减伤比例，0.0001 = 0.01%。
+	[hantianSoul.bodyTempering]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		amount = 1.0E-4
+
+	#拳风：撼天武典招式攻击距离，单位为格。
+	[hantianSoul.fistWind]
+		enabled = true
+		#Range: 0.0 ~ 64.0
+		amount = 15.0
+
+	#魂意：开启撼天战式期间每秒获得的熟练度，取整数。
+	[hantianSoul.stanceMastery]
+		enabled = true
+		#Range: 0.0 ~ 100000.0
+		amount = 1.0
+
+	#主修栏的撼天武典可触发沉稳本命。
+	[hantianSoul.destiny]
+		#启用沉稳本命。
+		enabled = true
+		#沉稳本命是否免疫击退。
+		knockbackImmunity = true
+		#最大生命值乘算加成，0.05 = 5%。
+		#Range: 0.0 ~ 100.0
+		maxHealthBonus = 0.05
+		#额外肉体防御点数。
+		#Range: 0 ~ 1000000
+		bodyDefense = 3
+
+	#特性7：金身。雷劫使用单独的减伤比例。所有伤害都可触发免疫。
+	[hantianSoul.goldenBody]
+		enabled = true
+		#Range: 0.0 ~ 1.0
+		damageReduction = 0.1
+		#Range: 0.0 ~ 1.0
+		tribulationReduction = 0.3
+		#Range: 0.0 ~ 1.0
+		immunityChance = 0.2
+
+#撼天武典与擒拿。联机时由服务器同步这些值。
+[hantianTechnique]
+	#下品基础加成 6%，每升一阶再增加此比例。默认 0.015 = 1.5 个百分点。
+	#Range: 0.0 ~ 100.0
+	attributePerRank = 0.015
+	#疾影探手转入擒拿状态后的持续刻数，20 刻 = 1 秒。
+	#Range: 1 ~ 72000
+	grabHoldTicks = 300
+	#首次施放定向猛击后锁定的持续刻数，20 刻 = 1 秒。
+	#Range: 1 ~ 72000
+	slamHoldTicks = 100
+	#启用定向猛击。
+	slamEnabled = true
+	#定向猛击成功撞击时播放震屏。
+	slamImpactShake = true
+	#在擒拿招式表显示定向猛击按键。
+	slamHint = true
+	#擒拿相关招式绕过本体的身法、散仙、猫妖、装备套装和僵尸闪避。
+	gripUndodgeable = true
+	#定向猛击每段冲刺的距离，单位为格。
+	#Range: 0.0 ~ 128.0
+	slamDistance = 30.0
+	#定向猛击普通冲刺速度，单位为格每刻。
+	#Range: 0.1 ~ 8.0
+	slamSpeed = 1.5
+	#定向猛击的基础伤害。
+	#Range: 0.0 ~ 1000000.0
+	slamBaseDamage = 25.0
+	#Range: 0.0 ~ 1000.0
+	slamConstitutionDamage = 0.1
+	#Range: 0.0 ~ 1000.0
+	slamPhysiqueDamage = 0.1
+	#Range: 0.0 ~ 1000.0
+	slamMeleeDamage = 0.1
+	#保留此标记以免下次启动重复迁移武典属性成长。
+	rebalancedAttributeDefault = true
+	#保留此标记，避免反复迁移定向猛击的旧默认倍率。
+	rebalancedSlamDamageDefaults = true
+	#允许玩家使用擒拿·疾影连式。玩家仍可用被动开关单独关闭。
+	carryDashEnabled = true
+	#允许玩家使用擒拿·回身投掷。玩家仍可用被动开关单独关闭。
+	throwEnabled = true
+	#允许玩家使用擒拿·冲天而起。宇宙上投是独立招式。
+	skyEnabled = true
+	#宇宙上投每累计实际抬升这么多格，落地伤害提高 50%。
+	#Range: > 1
+	cosmicLiftInterval = 120
+	#宇宙上投抬升增伤上限，百分比。300 = 增伤 300%，0 = 不加成。
+	#Range: 0 ~ 10000
+	cosmicLiftMaxBonusPercent = 300
+	#宇宙上投启用时，在撼天招式提醒栏显示其按键。
+	cosmicSuplexHint = true
+

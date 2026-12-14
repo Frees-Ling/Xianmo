@@ -1,0 +1,1154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E3A0000000000002"
+	group: "74A58FAAC775F6D0"
+	icon: "doupo:di_fire"
+	id: "4E0000000000005F"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E00000000000007"]
+			description: [
+				"【章节】异火榜：22 种异火各自独立成关，任意顺序收集；下方另有「焚塔寻踪」「异火录」「火之进阶」三条支线，各自独立排序。本章共 29 关。"
+				"【衔接】完成本关后回「焚诀本源」炼化玄黄炎，做出第一次炼化与晋升；之后再回来继续 22 种收集。"
+				"【顺序】所有异火关都先持有、后炼化：炼化会消耗异火，提前炼化会让收集关无法用物品判定。"
+				"【定位】异火榜第23位 · 低阶"
+				"【目标】获得「玄黄炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「玄黄炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.023%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 23%；失败即死（免死可挡）。"
+				"【效果】金属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【交易】游方修士的交易界面带「异火录」页签，可直接对照榜位与已炼化状态再决定换哪一枚。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:xuanhuang_fire"
+			id: "4E00000000000014"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000016"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "1A170D231F4A403D"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第23 · 本章入口"
+			tasks: [{
+				id: "4E00000000000015"
+				item: "doupo:xuanhuang_fire"
+				type: "item"
+			}]
+			title: "玄黄炎"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第22位 · 低阶"
+				"【目标】获得「万兽灵火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「万兽灵火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.022%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 22%；失败即死（免死可挡）。"
+				"【效果】抗性提升 I（永久）。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:wanshou_fire"
+			id: "4E00000000000017"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000019"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16941AB3AA331948"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第22 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000018"
+				item: "doupo:wanshou_fire"
+				type: "item"
+			}]
+			title: "万兽灵火"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第21位 · 低阶"
+				"【目标】获得「阴阳双炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「阴阳双炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.021%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 21%；失败即死（免死可挡）。"
+				"【效果】死亡不会损失修为。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:yinyang_fire"
+			id: "4E0000000000001A"
+			rewards: [
+				{
+					count: 16
+					id: "4E0000000000001C"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4F367106EEECE5C4"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第21 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000001B"
+				item: "doupo:yinyang_fire"
+				type: "item"
+			}]
+			title: "阴阳双炎"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第20位 · 低阶"
+				"【目标】获得「幽冥毒火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「幽冥毒火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.02%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 20%；失败即死（免死可挡）。"
+				"【效果】免疫中毒和凋零效果。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:youming_fire"
+			id: "4E0000000000001D"
+			rewards: [
+				{
+					count: 16
+					id: "4E0000000000001F"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D7A8431A19782E4"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第20 · 免疫毒凋零"
+			tasks: [{
+				id: "4E0000000000001E"
+				item: "doupo:youming_fire"
+				type: "item"
+			}]
+			title: "幽冥毒火"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第19位 · 低阶"
+				"【目标】获得「青莲地心火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「青莲地心火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.019%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 19%；失败即死（免死可挡）。"
+				"【效果】木属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:qinglian_fire"
+			id: "4E00000000000020"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000022"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5135B40309D51A32"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第19 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000021"
+				item: "doupo:qinglian_fire"
+				type: "item"
+			}]
+			title: "青莲地心火"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第18位 · 低阶"
+				"【目标】获得「风怒龙炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「风怒龙炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.018%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 18%；失败即死（免死可挡）。"
+				"【效果】风属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:fengnu_fire"
+			id: "4E00000000000023"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000025"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A005"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第18 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000024"
+				item: "doupo:fengnu_fire"
+				type: "item"
+			}]
+			title: "风怒龙炎"
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第17位 · 中阶"
+				"【目标】获得「火山石炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「火山石炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.017%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 17%；失败即死（免死可挡）。"
+				"【效果】火属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:huoshan_fire"
+			id: "4E00000000000026"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000028"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A006"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第17 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000027"
+				item: "doupo:huoshan_fire"
+				type: "item"
+			}]
+			title: "火山石炎"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第16位 · 中阶"
+				"【目标】获得「火云水炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「火云水炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.016%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 16%；失败即死（免死可挡）。"
+				"【效果】水属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:huoyun_fire"
+			id: "4E00000000000029"
+			rewards: [
+				{
+					count: 16
+					id: "4E0000000000002B"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A007"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第16 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000002A"
+				item: "doupo:huoyun_fire"
+				type: "item"
+			}]
+			title: "火云水炎"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第15位 · 中阶"
+				"【目标】获得「海心焰」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「海心焰」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.015%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 15%；失败即死（免死可挡）。"
+				"【效果】水下呼吸（永久）。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:haixin_fire"
+			id: "4E0000000000002C"
+			rewards: [
+				{
+					count: 16
+					id: "4E0000000000002E"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A008"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第15 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000002D"
+				item: "doupo:haixin_fire"
+				type: "item"
+			}]
+			title: "海心焰"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第14位 · 中阶"
+				"【目标】获得「陨落心炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「陨落心炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.014%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 14%；失败即死（免死可挡）。"
+				"【效果】无属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:yunluo_fire"
+			id: "4E0000000000002F"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000031"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A009"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第14 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000030"
+				item: "doupo:yunluo_fire"
+				type: "item"
+			}]
+			title: "陨落心炎"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第13位 · 中阶"
+				"【目标】获得「龟灵地火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「龟灵地火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.013%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 13%；失败即死（免死可挡）。"
+				"【效果】土属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、异火精粹。"
+			]
+			icon: "doupo:guiling_fire"
+			id: "4E00000000000032"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000034"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A00A"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第13 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000033"
+				item: "doupo:guiling_fire"
+				type: "item"
+			}]
+			title: "龟灵地火"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第12位 · 中阶"
+				"【目标】获得「九龙雷罡火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「九龙雷罡火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.012%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 12%；失败即死（免死可挡）。"
+				"【效果】雷属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】中品灵石×16、朱砂×4。"
+			]
+			icon: "doupo:jiulong_fire"
+			id: "4E00000000000035"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000037"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A00B"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第12 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000036"
+				item: "doupo:jiulong_fire"
+				type: "item"
+			}]
+			title: "九龙雷罡火"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第11位 · 中阶"
+				"【目标】获得「骨灵冷火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「骨灵冷火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.011%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 11%；失败即死（免死可挡）。"
+				"【效果】冰属性法术伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、异火精粹。"
+			]
+			icon: "doupo:guling_fire"
+			id: "4E00000000000038"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000003A"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A00C"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第11 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000039"
+				item: "doupo:guling_fire"
+				type: "item"
+			}]
+			title: "骨灵冷火"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第10位 · 高阶"
+				"【目标】获得「九幽凤炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「九幽凤炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.01%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 10%；失败即死（免死可挡）。"
+				"【效果】免死一次（冷却 300 秒）。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、朱砂×4。"
+			]
+			icon: "doupo:jiuyou_fire"
+			id: "4E0000000000003B"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000003D"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A00D"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第10 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000003C"
+				item: "doupo:jiuyou_fire"
+				type: "item"
+			}]
+			title: "九幽凤炎"
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第9位 · 高阶"
+				"【目标】获得「三千焱炎火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「三千焱炎火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.009%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 9%；失败即死（免死可挡）。"
+				"【效果】造成伤害时恢复自身等量生命值。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、异火精粹。"
+			]
+			icon: "doupo:sanqian_fire"
+			id: "4E0000000000003E"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000040"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A00E"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第9 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000003F"
+				item: "doupo:sanqian_fire"
+				type: "item"
+			}]
+			title: "三千焱炎火"
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第8位 · 高阶"
+				"【目标】获得「红莲业火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「红莲业火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.008%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 8%；失败即死（免死可挡）。"
+				"【效果】按自身正邪值：邪修造成伤害 +50%，正道受到伤害 -50%，中立无效。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、朱砂×4。"
+			]
+			icon: "doupo:honglian_fire"
+			id: "4E00000000000041"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000043"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A00F"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第8 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000042"
+				item: "doupo:honglian_fire"
+				type: "item"
+			}]
+			title: "红莲业火"
+			x: 16.0d
+			y: -9.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第7位 · 高阶"
+				"【目标】获得「九幽金祖火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「九幽金祖火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.007%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 7%；失败即死（免死可挡）。"
+				"【效果】命中目标使其无法恢复灵力/仙力。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、异火精粹。"
+			]
+			icon: "doupo:jinzu_fire"
+			id: "4E00000000000044"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000046"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A010"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第7 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000045"
+				item: "doupo:jinzu_fire"
+				type: "item"
+			}]
+			title: "九幽金祖火"
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第6位 · 高阶"
+				"【目标】获得「八荒破灭炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「八荒破灭炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.006%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 6%；失败即死（免死可挡）。"
+				"【效果】命中目标使其流失 5% 最大生命值。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、朱砂×4。"
+			]
+			icon: "doupo:bahuang_fire"
+			id: "4E00000000000047"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000049"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A011"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第6 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000048"
+				item: "doupo:bahuang_fire"
+				type: "item"
+			}]
+			title: "八荒破灭炎"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第5位 · 高阶"
+				"【目标】获得「生灵之焱」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「生灵之焱」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.005%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 5%；失败即死（免死可挡）。"
+				"【效果】每秒恢复 5% 最大生命值。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、异火精粹。"
+			]
+			icon: "doupo:shengling_fire"
+			id: "4E0000000000004A"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000004C"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A012"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第5 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000004B"
+				item: "doupo:shengling_fire"
+				type: "item"
+			}]
+			title: "生灵之焱"
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第4位 · 绝顶"
+				"【目标】获得「金帝焚天炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「金帝焚天炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.004%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 4%；失败即死（免死可挡）。"
+				"【效果】对人族造成的伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、朱砂×4。"
+			]
+			icon: "doupo:jindi_fire"
+			id: "4E0000000000004D"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000004F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A013"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第4 · 先收后炼"
+			tasks: [{
+				id: "4E0000000000004E"
+				item: "doupo:jindi_fire"
+				type: "item"
+			}]
+			title: "金帝焚天炎"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第3位 · 绝顶"
+				"【目标】获得「净莲妖火」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「净莲妖火」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.003%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 3%；失败即死（免死可挡）。"
+				"【效果】对妖兽和半妖血脉造成的伤害 +50%。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【奖励】上品灵石×8、异火精粹。"
+			]
+			icon: "doupo:jinglian_fire"
+			id: "4E00000000000050"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000052"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A014"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第3 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000051"
+				item: "doupo:jinglian_fire"
+				type: "item"
+			}]
+			title: "净莲妖火"
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			description: [
+				"【定位】异火榜第2位 · 绝顶"
+				"【目标】获得「虚无吞炎」并留在背包中，先完成本收集关。"
+				"【判定】持有 1 个「虚无吞炎」；不要提前炼化。"
+				"【来源】焚塔等战利品箱、修士交易，约 0.002%；任意档箱子都可能开出。"
+				"【炼化】蒲团打坐引导 10 秒，成功率 2%；失败即死（免死可挡）。"
+				"【效果】命中使其无法使用法术。"
+				"【提示】完成本关后再炼化，才会计入焚诀吞噬数与后续阶段；重复炼化不会增加种类。"
+				"【人形】虚无吞炎另有人形 Boss 形态「虚无吞炎（人形）」（doupo:xuwu_boss），可用刷怪蛋召唤或在其据点遭遇。"
+				"【奖励】上品灵石×8、朱砂×4。"
+			]
+			icon: "doupo:xuwu_fire"
+			id: "4E00000000000053"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000055"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A015"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第2 · 先收后炼"
+			tasks: [{
+				id: "4E00000000000054"
+				item: "doupo:xuwu_fire"
+				type: "item"
+			}]
+			title: "虚无吞炎"
+			x: 4.0d
+			y: -12.0d
+		}
+		{
+			description: [
+				"【定位】焚诀品阶终点，不是一种异火。"
+				"【目标】把焚诀推到「混沌大道级」。"
+				"【判定】完成阶段「fenjue_flamecount_21」：累计炼化 21 种异火；不需要当前背包留着 21 种。"
+				"【阶梯】中品(1)→上品(3)→绝品(6)→仙品(10)→天道级(15)→混沌大道级(21)；到顶后不再升阶，多余异火只转战力。"
+				"【提示】先把对应异火的收集关做完再炼化，避免卡收集；21 种达成后继续冲「二十二火归一」。"
+				"【奖励】极品灵石×16、朱砂×4、灵草×3。"
+			]
+			icon: "minecraft:nether_star"
+			id: "4E00000000000010"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000012"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A004"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4F3D2CCC3F9D358D"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "焚诀最高品阶"
+			tasks: [{
+				id: "1FC3810EFCAD9C66"
+				stage: "fenjue_flamecount_21"
+				type: "gamestage"
+			}]
+			title: "混沌大道"
+			x: 0.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["4E00000000000010"]
+			description: [
+				"【定位】帝炎前置。"
+				"【目标】累计炼化 22 种异火（除帝炎外全部）。"
+				"【判定】完成阶段「yihuo_flamecount_22」；按种类累计，不要求背包同时持有 22 个异火。"
+				"【要点】只能靠实际炼化累计；重复炼化同一种不增加种类数。"
+				"【提示】确认 22 种都已入体，再去查看帝炎；若未触发，先检查焚诀是否主修。"
+				"【奖励】极品灵石×8、异火精粹、灵草×3。"
+			]
+			icon: "doupo:di_fire"
+			id: "4E00000000000056"
+			rewards: [
+				{
+					count: 8
+					id: "4E00000000000058"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "4E0000000000A016"
+					item: "doupo:flame_essence"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5244B208D893C161"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "累计22种"
+			tasks: [{
+				id: "142643ECA753BDCD"
+				stage: "yihuo_flamecount_22"
+				type: "gamestage"
+			}]
+			title: "二十二火归一"
+			x: 4.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["4E00000000000056"]
+			description: [
+				"【定位】异火榜第 1 位 · 帝炎。"
+				"【目标】弄清帝炎的获取条件。"
+				"【判定】完成阶段「yihuo_flamecount_23」。"
+				"【要点】帝炎不能直接炼化：集齐其余 22 种异火并主修焚诀后自动获得，没有宝箱/交易来源。"
+				"【提示】获取时会有系统提示；若未触发，检查焚诀主修状态与 22 种异火是否全部炼化。"
+				"【奖励】极品灵石×8、朱砂×4、灵草×3。"
+			]
+			icon: "doupo:di_fire"
+			id: "4E00000000000059"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000005B"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4E0000000000A017"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4B2A265B02AA3DF7"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "榜第1 · 帝炎"
+			tasks: [{
+				id: "4766CEC4A8758C15"
+				stage: "yihuo_flamecount_23"
+				type: "gamestage"
+			}]
+			title: "帝炎之秘"
+			x: 8.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["4E00000000000059"]
+			description: [
+				"【定位】异火线终点。"
+				"【目标】把帝炎拿到手。"
+				"【判定】持有 1 个「帝炎」。"
+				"【要点】集齐其余 22 种异火并主修焚诀后自动给予；无法直接炼化，也没有宝箱/交易来源。"
+				"【效果】攻击造成真实伤害：无视护甲、灵力减伤、抗性与灵盾。"
+				"【提示】帝炎到手后，异火线完成；斗破篇最后在「毒体斗技·万火长明」收官。"
+				"【奖励】极品灵石×32、虚空晶×8、天品灵石×2。"
+			]
+			icon: "doupo:di_fire"
+			id: "4E0000000000005C"
+			rewards: [
+				{
+					count: 32
+					id: "6637349FD75EF4F8"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "25C847C75760C5CA"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A658F6738576471"
+					item: "primordial_xiaoxiang_bridge:celestial_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "异火线终点"
+			tasks: [{
+				id: "4E0000000000005D"
+				item: "doupo:di_fire"
+				type: "item"
+			}]
+			title: "万火归一"
+			x: 12.0d
+			y: -18.0d
+		}
+		{
+			description: [
+				"【定位】异火主要产地。"
+				"【目标】找到并进入「焚塔」（结构 doupo:fen_tower），打开任意一档宝箱。"
+				"【生成】平原、向日葵平原、沙漠与恶地类群系，从地表起建，是一座多层高塔。"
+				"【宝箱】底层 bottom、低层 low、中层 mid、高层 high、顶层 top；档位越高越出斗技书、功法书、法宝与丹药，顶层可出《功法书：焚诀》《法术书：天地为炉》《法术书：风之极·陨杀》，高层／顶层还能开出《法术书：佛怒火莲》。"
+				"【异火】按榜位概率随机出现在任意宝箱，每箱约 0.002%~0.023%；焚塔是刷异火的主要来源之一。"
+				"【判定】自证关：到过焚塔并打开任意一档宝箱后，点击完成。"
+				"【魂殿】野外另有「魂殿分殿」（结构 doupo:hundian_branch），由魂殿修士把守，是异火与丹药之外的又一处斗破战场。"
+				"【奖励】中品灵石×16、朱砂×3。"
+			]
+			icon: "minecraft:chiseled_stone_bricks"
+			id: "4E00000000000200"
+			rewards: [
+				{
+					count: 16
+					id: "4E00000000000202"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4E00000000000203"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "异火主产地"
+			tasks: [{
+				id: "4E00000000000201"
+				type: "checkmark"
+			}]
+			title: "焚塔寻踪"
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			description: [
+				"【定位】异火管理入口。"
+				"【目标】在修仙菜单（G）打开「异火录」。"
+				"【判定】打开界面后手动点击完成。"
+				"【要点】可查看已炼化异火、榜位与开关状态；未炼化的异火不显示为已收集。"
+				"【提示】先炼化至少一种异火再来看，异火录才有内容；收集关只看背包持有，两者不要混淆。"
+				"【界面】「异火录」页签同时挂在修仙菜单与游方修士交易界面：前者查收集、后者边交易边看榜位。"
+				"【开关】页签内每种已炼化异火都有独立开关（已启用／已禁用），与下一关「异火·开关」联动。"
+				"【奖励】中品灵石×16。"
+			]
+			icon: "doupo:flame_essence"
+			id: "4E00000000000119"
+			rewards: [{
+				count: 16
+				id: "4DBF45882E4813B3"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "异火录"
+			tasks: [{
+				id: "4E0000000000011A"
+				type: "checkmark"
+			}]
+			title: "异火录"
+			x: 4.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4E00000000000119"]
+			description: [
+				"【定位】异火被动管理。"
+				"【目标】在异火录中关闭再开启任意一种已炼化异火。"
+				"【判定】完成一次开关（阶段「fenjue_switch_flip」）。"
+				"【要点】禁用后对应被动与战斗效果失效，但焚诀吞噬记录保留；可随时切回。"
+				"【提示】打特定 Boss 前可关掉会误伤/覆盖的异火；不要用开关代替炼化。"
+				"【入口】开关就在「异火录」页签内，每行一种异火，显示「已启用／已禁用」。"
+				"【奖励】上品灵石×8、朱砂×3、灵草×3。"
+			]
+			icon: "doupo:di_fire"
+			id: "4E0000000000011C"
+			rewards: [
+				{
+					count: 8
+					id: "4E0000000000011E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "11A9D76D6B80DF02"
+					item: "xiaoxiang_cultivation:cinnabar"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3EF95EED077963A5"
+					item: "xiaoxiang_cultivation:herb"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "被动开关"
+			tasks: [{
+				id: "1E5F9B5518666C91"
+				stage: "fenjue_switch_flip"
+				type: "gamestage"
+			}]
+			title: "异火·开关"
+			x: 8.0d
+			y: -15.0d
+		}
+	]
+	title: "§c异火榜"
+}

@@ -1,0 +1,193 @@
+{
+  "tiandao_bounty": [
+    {
+      "item": "xiaoxiang_cultivation:xuan_iron_sword_immortal",
+      "count": 1,
+      "price": 220
+    },
+    {
+      "item": "xiaoxiang_cultivation:cangming_robe_immortal",
+      "count": 1,
+      "price": 260
+    },
+    {
+      "item": "xiaoxiang_cultivation:spirit_gathering_ring_supreme",
+      "count": 1,
+      "price": 300
+    },
+    {
+      "item": "xiaoxiang_cultivation:supreme_spirit_stone",
+      "count": 8,
+      "price": 120
+    },
+    {
+      "item": "xiaoxiang_cultivation:realm_token_golden_core",
+      "count": 1,
+      "price": 180
+    },
+    {
+      "item": "xiaoxiang_cultivation:pill_qi_spring_immortal",
+      "count": 2,
+      "price": 150
+    }
+  ],
+  "tiandao_rebirth": [
+    {
+      "item": "xiaoxiang_cultivation:rebirth_bone_pill",
+      "count": 1,
+      "price": 120
+    },
+    {
+      "item": "xiaoxiang_cultivation:heaven_mending_pill",
+      "count": 1,
+      "price": 260
+    },
+    {
+      "item": "xiaoxiang_cultivation:black_tortoise_heart_mirror_immortal",
+      "count": 1,
+      "price": 280
+    },
+    {
+      "item": "xiaoxiang_cultivation:fire_cleansing_charm_immortal",
+      "count": 1,
+      "price": 160
+    },
+    {
+      "item": "xiaoxiang_cultivation:supreme_spirit_stone",
+      "count": 4,
+      "price": 80
+    }
+  ],
+  "tiandao_herb": [
+    {
+      "item": "xiaoxiang_cultivation:lihuo_robe_immortal",
+      "count": 1,
+      "price": 240
+    },
+    {
+      "item": "xiaoxiang_cultivation:pill_qi_spring_immortal",
+      "count": 2,
+      "price": 140
+    },
+    {
+      "item": "xiaoxiang_cultivation:spirit_nurturing_gourd_supreme",
+      "count": 1,
+      "price": 200
+    },
+    {
+      "item": "xiaoxiang_cultivation:high_spirit_stone",
+      "count": 8,
+      "price": 90
+    }
+  ],
+  "tiandao_luck": [
+    {
+      "item": "xiaoxiang_cultivation:origin_ascension_pill",
+      "count": 1,
+      "price": 320
+    },
+    {
+      "item": "xiaoxiang_cultivation:spirit_root_cleansing_pill",
+      "count": 1,
+      "price": 260
+    },
+    {
+      "item": "xiaoxiang_cultivation:twin_jade_supreme",
+      "count": 1,
+      "price": 180
+    },
+    {
+      "item": "xiaoxiang_cultivation:eternal_qi_gathering_pill",
+      "count": 2,
+      "price": 120
+    }
+  ],
+  "tiandao_beast": [
+    {
+      "item": "xiaoxiang_cultivation:beast_blood_essence_immortal",
+      "count": 2,
+      "price": 160
+    },
+    {
+      "item": "xiaoxiang_cultivation:beast_manual_heaven_seal",
+      "count": 1,
+      "price": 300
+    },
+    {
+      "item": "xiaoxiang_cultivation:beast_talisman",
+      "count": 4,
+      "price": 60
+    },
+    {
+      "item": "xiaoxiang_cultivation:beast_recovery_pill",
+      "count": 3,
+      "price": 80
+    }
+  ],
+  "tiandao_alchemy": [
+    {
+      "item": "xiaoxiang_cultivation:jiedan_pill",
+      "count": 2,
+      "price": 90
+    },
+    {
+      "item": "xiaoxiang_cultivation:soul_transformation_pill",
+      "count": 1,
+      "price": 200
+    },
+    {
+      "item": "xiaoxiang_cultivation:marrow_cleansing_pill",
+      "count": 2,
+      "price": 110
+    },
+    {
+      "item": "xiaoxiang_cultivation:supreme_spirit_stone",
+      "count": 4,
+      "price": 80
+    }
+  ],
+  "tiandao_forge": [
+    {
+      "item": "xiaoxiang_cultivation:xuan_iron_sword_supreme",
+      "count": 1,
+      "price": 240
+    },
+    {
+      "item": "xiaoxiang_cultivation:mountain_suppressing_seal_immortal",
+      "count": 1,
+      "price": 280
+    },
+    {
+      "item": "xiaoxiang_cultivation:cangming_robe_supreme",
+      "count": 1,
+      "price": 300
+    },
+    {
+      "item": "xiaoxiang_cultivation:high_spirit_stone",
+      "count": 8,
+      "price": 90
+    }
+  ],
+  "tiandao_bone": [
+    {
+      "item": "xiaoxiang_cultivation:mahayana_pill",
+      "count": 1,
+      "price": 260
+    },
+    {
+      "item": "xiaoxiang_cultivation:realm_token_body_integration",
+      "count": 1,
+      "price": 220
+    },
+    {
+      "item": "xiaoxiang_cultivation:black_tortoise_armor_immortal",
+      "count": 1,
+      "price": 300
+    },
+    {
+      "item": "xiaoxiang_cultivation:ascension_pill",
+      "count": 1,
+      "price": 500
+    }
+  ]
+}

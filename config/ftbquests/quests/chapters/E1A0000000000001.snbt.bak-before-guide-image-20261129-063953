@@ -1,0 +1,1407 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E1A0000000000001"
+	group: "7F3A21C9D4E50816"
+	icon: "minecraft:book"
+	id: "5B545A2404F9CFF1"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】无"
+				"【推荐】开局"
+				"【产出】命盘、面板、地府 / 灵界入口"
+				"【提示】本章共 34 关，入口关「轮回命盘」；分支与收集关可后补，不阻断下一章。"
+				"【界面】按任务书键打开任务书（键位在「选项 → 控制」搜 FTB Quests）：右键领取奖励，左侧切换章节，按住 Shift 点击可分享给队友。"
+				"【界面】常用工具：JEI 查配方（R 配方 / U 用途）、Jade 看方块与实体信息、小地图与世界地图标记地点、鼠标拖拽整理背包、苹果皮显示饱食度；键位都可在控制里改。"
+				"【界面】主页面物品栏 HUD（Inventory HUD+）挡住视线时，按 I 关闭/恢复显示。"
+				"【目标】右键使用「轮回命盘」，随机出你的种族、灵根、体质、跟脚、血脉与身份。"
+				"【要点】进入世界后会自动获得一个轮回命盘。按 &eG&r 打开角色面板可查看全部词条。"
+				"　　　　难度也可以调整；后期可以到地府找孟婆购买新的轮回命盘重开。"
+				"【奖励】下品灵石 ×8，作为开局启动资金。"
+			]
+			icon: "xiaoxiang_cultivation:reincarnation_fate_plate"
+			id: "5B545A2400000001"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A240000B001"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A2400009001"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "先定下你的命格"
+			tasks: [{
+				id: "5B545A2400000003"
+				item: "xiaoxiang_cultivation:reincarnation_fate_plate"
+				type: "item"
+			}]
+			title: "轮回命盘"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B545A2400000001"]
+			description: [
+				"【目标】拿到「维度网络发生器」并学会打开它的界面。"
+				"【用法】① 把「维度网络发生器」放在背包里（不需放置到地上）。"
+				"　　　　② 按快捷键 &eO&r（可在按键设置里改）打开「维度网络」界面。"
+				"　　　　③ 界面就是一个超大共享仓库：站主世界往里放，去灵界也能直接取。"
+				"　　　　④ 点「网络接口」可把箱子、熔炉等接入网络，实现自动存取。"
+				"【要点】它解决的是「跨维度搬东西」这个痛点——不用再背着一堆材料跑传送门。"
+				"　　　　开局拿到即可，真正的自动化要等学会纳虚存储和聚灵阵柱之后。"
+				"【奖励】维度网络发生器 ×1。"
+				"【判定】手动确认：拿到「维度网络发生器」后，点任务界面的「勾选标记」按钮。"
+			]
+			icon: "minecraft:ender_eye"
+			id: "5B545A2400000004"
+			rewards: [
+				{
+					id: "5B545A2400000005"
+					item: "beyonddimensions:net_creater"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "49E8D994C0CD73F9"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "一个背包，所有维度通用"
+			tasks: [{
+				id: "4917579D6E095F5B"
+				type: "checkmark"
+			}]
+			title: "维度网络"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5B545A2400000001"]
+			description: [
+				"【目标】拿到「自然罗盘」与「探险家罗盘」，并学会各自用法。"
+				"【自然罗盘·找群系】右键打开界面 → 左侧「选择生物群系」挑选目标 → 点「开始搜索」。"
+				"　　　　搜索结果会显示坐标、距离、方位；点「搜索下一个」可找更近的同类群系。"
+				"　　　　界面上还能看到气候、温度、降水等情报，方便判断该带什么装备。"
+				"【探险家罗盘·找结构】右键打开界面 → 左侧「选择结构」→ 点「开始搜索」。"
+				"　　　　可按分类筛选：地表结构、地下结构、要塞、矿脉、植被等。"
+				"　　　　找野生跨界门遗址、宗门遗迹、引劫石就用它。"
+				"【要点】两把罗盘都不消耗耐久，可以反复搜。前期找灵石矿与遗迹能省大量时间。"
+				"【奖励】自然罗盘 ×1 + 探险家罗盘 ×1。"
+				"【判定】手动确认：拿到两把罗盘后，点任务界面的「勾选标记」按钮。"
+			]
+			icon: "minecraft:compass"
+			id: "5B545A2400000007"
+			rewards: [
+				{
+					id: "5B545A2400000008"
+					item: "naturescompass:naturescompass"
+					type: "item"
+				}
+				{
+					id: "5B545A2400000009"
+					item: "explorerscompass:explorerscompass"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55C0BFC3FACFBC22"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "两把罗盘，找群系与找结构"
+			tasks: [{
+				id: "47239094CE945C24"
+				type: "checkmark"
+			}]
+			title: "探险家"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5B545A2400000001"]
+			description: [
+				"【目标】查看并理解自己的灵根与体质。"
+				"【要点】灵根分为多灵根、双灵根、天灵根（单灵根），灵根越少越好。"
+				"　　　　冰灵根、雷灵根是变异灵根，不会与其他灵根共存。"
+				"　　　　隐灵根相当于无灵根，但拥有天灵根资质，专门增幅无属性法术；后期可用补天丹转为天灵根。"
+				"　　　　身份只影响开局物资；体质决定适合的流派。灵根和体质都会影响突破概率与所需修为。"
+				"【蒙尘】死亡会让灵根龟裂蒙尘：每次死亡受损 +10%，最多 99%。"
+				"　　　　受损越高，五维真元属性的实际生效比例越低；受损超过 70% 时，无法冲击大境界。"
+				"　　　　养灵丹每颗降低 10% 受损（炼丹炉炼制）；不嗑丹也能自然恢复，连续 7 个游戏日不死恢复 10%，期间再死会重置计时并继续加重。"
+				"【奖励】修仙通玄录 ×1（卡住时随时查阅）。"
+			]
+			icon: "minecraft:amethyst_shard"
+			id: "5B545A240000000B"
+			rewards: [
+				{
+					id: "5B545A2400000000"
+					item: "xiaoxiang_cultivation:cultivation_compendium"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D166568B82DE62D"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "决定突破的难易"
+			tasks: [{
+				id: "00399BC2DCB039BE"
+				type: "checkmark"
+			}]
+			title: "灵根与体质"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B545A240000000B"]
+			description: [
+				"【目标】做出「修仙通玄录」（需要帕秋莉手册）。"
+				"【要点】通玄录里记载了大量修仙知识，卡住时可以随时查阅。"
+				"　　　　灵石来源：挖地下灵石矿（时运附魔有效）、与修士 NPC 用绿宝石兑换、搜野外战利品箱。"
+				"　　　　宗门和隐居小屋里的箱子、木桶属于旁边修士；拿取会扣好感度，扣太多会被攻击。"
+				"【奖励】功法书：凡心静气诀 ×1（拿在手里右键学习）。"
+				"【判定】手动确认：阅读修仙通玄录并拿到灵石后，点任务界面的「勾选标记」按钮。"
+			]
+			icon: "xiaoxiang_cultivation:cultivation_compendium"
+			id: "5B545A240000000E"
+			rewards: [{
+				id: "5B545A240000A001"
+				item: "xiaoxiang_cultivation:technique_book_basic_mind"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "修仙第一本书"
+			tasks: [{
+				id: "5B545A2400000010"
+				type: "checkmark"
+			}]
+			title: "通玄录与灵石"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B545A240000000E"]
+			description: [
+				"【目标】做出一个蒲团，并学会一本功法。"
+				"【要点】蒲团右键可以坐上去打坐。没有功法时打坐不会增加修为。"
+				"　　　　功法可以从战利品箱、修士遗体、妖兽遗体里搜寻；实在找不到可以做一本基础功法（妖族只能靠搜寻）。"
+				"　　　　把功法拿在手里右键学习，再按 &eG&r 打开角色界面，把主功法放进最大的框里。"
+				"【奖励】下品灵石 ×6。"
+			]
+			icon: "xiaoxiang_cultivation:cushion"
+			id: "5B545A2400000011"
+			rewards: [
+				{
+					count: 3
+					id: "5B545A2400000012"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A002"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "先有功法才能修炼"
+			tasks: [{
+				id: "5B545A2400000013"
+				item: "xiaoxiang_cultivation:cushion"
+				type: "item"
+			}]
+			title: "蒲团与功法"
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B545A2400000011"]
+			description: [
+				"【目标】通过打坐积累修为。"
+				"【要点】左上角 HUD 会显示境界、修为和灵气。右键蒲团打坐就会开始增加修为。"
+				"　　　　野外找到修为果，右键摘下；多少年份就代表增加多少修为点。"
+				"　　　　箱子和修士遗体里也可能找到修为丹。修为满了按 &eK&r 突破。"
+				"【奖励】下品灵石 ×8 + 下品修为丹 ×2 + 聚气丹 ×2。"
+			]
+			icon: "xiaoxiang_cultivation:cultivation_fruit"
+			id: "5B545A2400000014"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A240000A003"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000B002"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000B003"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			subtitle: "把修为一点点攒起来"
+			tasks: [{
+				id: "5B545A2400000017"
+				item: "xiaoxiang_cultivation:cultivation_fruit"
+				type: "item"
+			}]
+			title: "打坐与修为"
+			x: 15.524999999999999d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B545A2400000014"]
+			description: [
+				"【目标】采集 3 枚修为果。"
+				"【要点】修为果按年份增加修为点，年份越高越好。见到就摘，不用省。"
+				"【奖励】下品灵石 ×4 + 下品修为丹 ×1。"
+			]
+			icon: "minecraft:sweet_berries"
+			id: "5B545A2400000018"
+			rewards: [
+				{
+					count: 2
+					id: "5B545A240000A004"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5B545A240000A005"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "野外补给"
+			tasks: [{
+				count: 3L
+				id: "5B545A240000001A"
+				item: "xiaoxiang_cultivation:cultivation_fruit"
+				type: "item"
+			}]
+			title: "修为果采集"
+			x: 18.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5B545A2400000014"]
+			description: [
+				"【目标】理解并查看自己的突破概率。"
+				"【要点】多灵根会让突破概率变得很低，甚至出现负数。"
+				"　　　　人族可以吃妖族精血提升概率；精血通过击杀妖兽获得。"
+				"　　　　突破前先按 &eG&r 确认概率，不要连续硬冲。"
+				"　　　　想提高概率可以后期学炼丹做突破丹，也可以吃妖族精血。"
+				"【奖励】下品灵石 ×4。"
+				"【面板】按 G 打开修仙面板：左侧为境界与修为，右侧可看突破概率与属性。"
+				"【页签】功法、法术、天命各有独立入口；天命在化神后解锁。"
+				"【突破】在面板里确认概率后点突破；概率受灵根、体质、丹药与精血影响。"
+				"【提示】G / K 是默认键位，可在「选项 → 控制」里改。"
+			]
+			icon: "xiaoxiang_cultivation:qi_gathering_pill"
+			id: "5B545A240000001B"
+			rewards: [
+				{
+					count: 2
+					id: "5B545A240000001C"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A006"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "不要硬冲"
+			tasks: [{
+				id: "5B545A240000001D"
+				type: "checkmark"
+			}]
+			title: "突破概率"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5B545A2400000018"
+				"5B545A240000001B"
+			]
+			description: [
+				"【目标】把修为攒满并突破到炼气期。"
+				"【要点】修为满了按 &eK&r 突破；如果一直失败，按 &eG&r 查看突破概率。"
+				"　　　　突破失败不扣修为，但概率低时不要硬冲。"
+				"【奖励】下品灵石 ×8 + 下品修为丹 ×2 + 聚气丹 ×2 + 筑基丹 ×1（留作筑基）。"
+			]
+			icon: "minecraft:experience_bottle"
+			id: "5B545A240000001E"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A240000A007"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A008"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A009"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					id: "5B545A240000B004"
+					item: "xiaoxiang_cultivation:zhuji_dan"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "正式踏入炼气期"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/qi_refining"
+				criterion: ""
+				id: "5B545A2400000021"
+				type: "advancement"
+			}]
+			title: "突破练气"
+			x: 21.0d
+			y: 0.30000000000000027d
+		}
+		{
+			dependencies: ["5B545A240000001E"]
+			description: [
+				"【目标】搭出一套完整的纳虚存储。"
+				"【要点】基础结构：藏物玉碟 + 纳虚阵柜 + 蕴灵蓄能盒 + 纳虚天工镜。"
+				"　　　　把藏物玉碟放进纳虚阵柜，必须有一个蕴灵蓄能盒与这些方块放在一起（位置随意）才能激活整套存储。"
+				"　　　　右键纳虚天工镜打开储物空间；储物袋右键可以直接把物品放进网络。"
+				"　　　　这套存储支持自动输入输出，是后续自动炼丹、自动炼器的前置。"
+				"【奖励】下品灵石 ×8。"
+			]
+			icon: "xiaoxiang_cultivation:cangwu_jade_low"
+			id: "5B545A2400000022"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A2400000023"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00A"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "自动化最重要的前置"
+			tasks: [{
+				id: "5B545A2400000024"
+				item: "xiaoxiang_cultivation:cangwu_jade_low"
+				type: "item"
+			}]
+			title: "纳虚存储"
+			x: 24.6d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5B545A240000002B"]
+			description: [
+				"【目标】搭出丹炉结构。"
+				"【要点】野外会遇到野生丹炉（属于其他修士），也可以在家里做丹炉核心，右键后按提示搭建。"
+				"　　　　丹炉需要灵气才能启动：可以用蕴灵蓄能匣，或学习灵气传输。"
+				"　　　　把材料放进丹炉后点击炼制，等待炼制时间。"
+				"　　　　炼丹等级低时成功率很低，但每次炼丹都会累计经验，等级越高成功率和高品阶概率越高。"
+				"　　　　草药可以野外采集，也可以分解成种子种在灵田里。"
+				"【单块丹炉】用炼丹核心可以在工作台直接合成「下品大型丹炉」，不用搭多方块结构。"
+				"　　　　配方：铜块×5 + 炼丹核心×1 + 铁锭×2 + 熔炉×1（3×3 工作台）。"
+				"　　　　它是单方块，放下即用、可随时挖起带走，适合外出或临时营地炼丹。"
+				"　　　　下品大型丹炉还可在炼器炉中按 中品 → 上品 → 极品 → 仙品 逐级升级，炉火与产能更好。"
+				"【奖励】下品灵石 ×8。"
+			]
+			icon: "xiaoxiang_cultivation:alchemy_core"
+			id: "5B545A2400000025"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A2400000026"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00B"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "从第一颗丹药开始"
+			tasks: [{
+				id: "5B545A2400000027"
+				item: "xiaoxiang_cultivation:alchemy_core"
+				type: "item"
+			}]
+			title: "炼丹炉"
+			x: 27.0d
+			y: 0.30000000000000027d
+		}
+		{
+			dependencies: ["5B545A240000002B"]
+			description: [
+				"【目标】做出炼器核心并搭出炼器炉结构。"
+				"【要点】用铜锭和下品灵石合成炼器核心，右键放下后按提示搭出炼器炉结构。"
+				"　　　　一阶炼器师可以用铁、灵石、聚灵花等精炼材料反复精炼装备，慢慢积累炼器经验。"
+				"　　　　炼器等级越高，能炼制的装备越多，成功率和品阶也越好。"
+				"　　　　炼器炉还能炼制洞虚灵鉴，是开启小世界的关键。"
+				"【单块炼器台】用炼器核心可以在工作台直接合成「下品炼器台」，不用搭多方块结构。"
+				"　　　　配方：铁锭×4 + 铜块×4 + 高炉×2 + 炼器核心×1（3×3 工作台）。"
+				"　　　　它是单方块，放下即用、可随时挖起带走，适合外出或临时营地炼器。"
+				"　　　　下品炼器台同样可在炼器炉中按 中品 → 上品 → 极品 → 仙品 逐级升级。"
+				"【奖励】下品灵石 ×8。"
+			]
+			icon: "xiaoxiang_cultivation:refining_core"
+			id: "5B545A2400000028"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A2400000029"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00C"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.1d
+			subtitle: "百艺之始"
+			tasks: [{
+				id: "5B545A240000002A"
+				item: "xiaoxiang_cultivation:refining_core"
+				type: "item"
+			}]
+			title: "炼器核心"
+			x: 26.55d
+			y: 4.95d
+		}
+		{
+			dependencies: ["5B545A240000001E"]
+			description: [
+				"【目标】学会并使用灵气传输法术。"
+				"【要点】学习灵水传输后，按 &eG&r 打开角色面板，点击法术。"
+				"　　　　把灵气传输拖到法术轮盘里，退出界面后长按 &eV&r 打开轮盘，选择灵气传输。"
+				"　　　　对着炼丹核心或炼器核心按 &eR&r，就可以为其补充灵气。"
+				"　　　　灵气不足时先打坐或吃修为果，不要把灵气一次耗空。"
+				"【奖励】下品灵石 ×6。"
+			]
+			icon: "minecraft:ender_pearl"
+			id: "5B545A240000002B"
+			rewards: [
+				{
+					count: 3
+					id: "5B545A240000002C"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00D"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5B545A2400000035"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00F"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5B545A2400000038"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A010"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5B545A2400000045"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A013"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "给丹炉和炼器炉供能"
+			tasks: [{
+				id: "45707DD7CC3678C2"
+				stage: "xmq_spell_qi_transfer"
+				type: "gamestage"
+			}]
+			title: "灵气传输"
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B545A2400000028"]
+			description: [
+				"【目标】做出洞虚灵鉴并开启小世界。"
+				"【要点】用炼器炉做出洞虚灵鉴，消耗灵力绑定，再开启小世界。"
+				"　　　　灵力不足时先吃修为果，把气海点高。"
+				"　　　　进入小世界后可以安心建造基地、存放物资，不用担心被妖兽或邪修拆家。"
+				"　　　　小世界也是后期洞府、灵田和自动化设备的载体。"
+				"【阵心用法】奖励的「护山大阵·阵心」是洞天品阶系统的核心方块。"
+				"　　　　① 在自己洞天内把阵心放下；在洞天外右键只会提示「此处非你的洞天」。"
+				"　　　　② 右键阵心 = 升级品阶（+1，最高 9 品）。"
+				"　　　　　　条件：洞天灵气 ≥70%，消耗 上品灵石×品阶×8、精金×品阶×2、法相骨×品阶。"
+				"　　　　③ 手持灵石右键阵心 = 灌注灵气：下品+50、中品+200、上品+800，每次消耗 1 个。"
+				"　　　　④ 潜行右键阵心 = 开/关护山大阵。"
+				"【奖励】护山大阵·阵心 ×1。"
+				"【注意】此阵心是「仙魔·洞天」专用，与「洪荒支线」的四阶护山阵心不是同一物品，互不替代。"
+			]
+			icon: "xiaoxiang_cultivation:dong_xu_ling_jian"
+			id: "5B545A240000002E"
+			rewards: [{
+				id: "5B545A240000002F"
+				item: "xianmo_dongtian:ward_core"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "属于自己的安全区"
+			tasks: [{
+				id: "5B545A2400000030"
+				item: "xiaoxiang_cultivation:dong_xu_ling_jian"
+				type: "item"
+			}]
+			title: "洞府小世界"
+			x: 29.7d
+			y: 4.8d
+		}
+		{
+			dependencies: ["5B545A2400000022"]
+			description: [
+				"【目标】搭出自动炼丹流水线。"
+				"【要点】制作「聚灵阵柱」，用它连接纳虚天工镜和炼丹核心。"
+				"　　　　把材料筛选放在最左边，设置需要自动炼制的材料。"
+				"　　　　丹炉会从纳虚天工镜里自动提取材料，炼好的丹药也会自动送回存储网络。"
+				"　　　　自动化前先保证存储网络有足够空间，并准备好稳定的灵气来源。"
+				"【奖励】下品灵石 ×8。"
+			]
+			icon: "xiaoxiang_cultivation:juling_array_column_1"
+			id: "5B545A2400000031"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A2400000032"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A00E"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "让丹炉自己工作"
+			tasks: [{
+				id: "5B545A2400000033"
+				item: "xiaoxiang_cultivation:juling_array_column_1"
+				type: "item"
+			}]
+			title: "自动化"
+			x: 28.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5CE2FBC300000023"
+				"5B545A240000F001"
+			]
+			description: [
+				"【目标】使用法术台制作一个自定义法术。"
+				"【要点】金丹后可以使用法术台制作自定义法术。"
+				"　　　　主动法术：起式（法引）→ 显化（法术）→ 三个演化（词条）。"
+				"　　　　被动法术：起式（法引）→ 显化（法术）→ 引信（触发方式）→ 两个演化（词条）。"
+				"　　　　把书和上品灵石放到最上面的槽位，选择主动/被动，再放入显化、引信和演化。"
+				"　　　　点击两次凝成法书，右键学习后就会出现在角色界面的法术里。被动法术也需要装备到法术轮盘才会触发。"
+				"【奖励】中品灵石 ×6。"
+			]
+			icon: "xiaoxiang_cultivation:spell_table"
+			id: "5B545A240000003A"
+			rewards: [
+				{
+					count: 3
+					id: "5B545A240000003B"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A011"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "自定义法术"
+			tasks: [{
+				id: "5B545A240000003C"
+				item: "xiaoxiang_cultivation:spell_table"
+				type: "item"
+			}]
+			title: "法术台"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B545A2400000040"]
+			description: [
+				"【目标】完成第一次渡劫，选择筑基路线。"
+				"【要点】练气十三层后不要急着突破，这是第一次渡劫节点。"
+				"　　　　按 &eG&r 打开角色面板，点击突破界面，可以选择人道、血道、地道、天道筑基。"
+				"　　　　血道增加血道流派伤害，但大多数情况下仍推荐天道筑基，数值更全面。"
+				"　　　　天道筑基材料都可以搜寻，筑基丹可以炼制；还需要骨龄达到 21。"
+				"　　　　渡劫前注意正邪值：邪修会受到更高雷劫伤害；可以通过击杀怪物和邪修提升正邪值。"
+				"【奖励】中品灵石 ×10。"
+			]
+			icon: "xiaoxiang_cultivation:zhuji_dan"
+			id: "5B545A240000003D"
+			rewards: [
+				{
+					count: 5
+					id: "5B545A240000003E"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A012"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "练气十三层"
+			tasks: [{
+				advancement: "xiaoxiang_cultivation:realms/foundation_building"
+				criterion: ""
+				id: "5B545A240000003F"
+				type: "advancement"
+			}]
+			title: "第一次渡劫"
+			x: 29.099999999999998d
+			y: 2.4000000000000004d
+		}
+		{
+			dependencies: ["5B545A240000002B"]
+			description: [
+				"【目标】准备好渡劫减伤手段。"
+				"【要点】第一次雷劫通常劈不死人，但后面会越来越危险。"
+				"　　　　生生造化丹：炼制回春丹时的最高品质，可以替死并回满血；削弱后五分钟内最多抵消五次死亡。"
+				"　　　　不坏盾：仙阶不坏盾可以生成六面盾，抵挡雷劫，有冷却。"
+				"　　　　回春丹：上品/极品回春丹配合狼吞虎咽可以快速回血，但会一次吃多颗，记得多备。"
+				"　　　　雷劫减伤饰品、雷灵根、鸿蒙剑体、太玄寂灭仙体都能减伤；宗门大阵也能分担一部分。"
+				"【奖励】中品灵石 ×8 + 下品回春丹 ×2。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5B545A2400000040"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A2400000041"
+					item: "xiaoxiang_cultivation:mid_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A2400000042"
+					item: "xiaoxiang_cultivation:pill_rejuvenation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "别裸接雷"
+			tasks: [{
+				id: "5B545A2400000043"
+				item: "xiaoxiang_cultivation:pill_rejuvenation_low"
+				type: "item"
+			}]
+			title: "渡劫准备"
+			x: 27.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"【目标】了解死亡与轮回机制。"
+				"【要点】学习功法后死亡会进入地府；没有功法则是普通死亡。"
+				"　　　　按 &eG&r 打开面板可以前往地府投胎；在地府点击无损复活即可回来。"
+				"　　　　喝下孟婆汤后再次右键孟婆，在最下方选择六道轮回。人道重生为人族，畜生道为妖族。"
+				"　　　　不建议攒轮回点数去选天道。找不到孟婆时，可以请高阶玩家开启幽冥裂隙。"
+				"【奖励】下品灵石 ×8。"
+				"【提醒】化神期及以上在主世界施法会减寿，建议进入地府、灵界再施法。"
+			]
+			icon: "minecraft:soul_lantern"
+			id: "5B545A240000004A"
+			rewards: [
+				{
+					count: 4
+					id: "5B545A240000004B"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A015"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A2400000048"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A014"
+					item: "xiaoxiang_cultivation:pill_cultivation_low"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "死亡不是终点"
+			tasks: [{
+				dimension: "xiaoxiang_cultivation:difu"
+				id: "5043D4FBB90DB9AE"
+				type: "dimension"
+			}]
+			title: "地府与复活"
+			x: 10.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5B545A240000004A"]
+			description: [
+				"【目标】了解灵界与魔界的进入方式与注意事项。本任务只需自行确认，不要求持有任何物品。"
+				"【要点】先找到或做出跨界门核心和青玉界门石。把跨界门核心放地上右键可查看搭建示意图。"
+				"　　　　开启传送门需要对应世界的世界本源。灵界本源需要灵界材料，形成循环，前期主要靠寻找野生传送门遗址。"
+				"　　　　传送门遗址的跨界核心里有概率自带世界本源，拿到后就能开启传送门。"
+				"　　　　化神境在灵界不会掉寿元；灵界地下有极品灵石矿和独有灵植。"
+				"　　　　魔界门会侵蚀周围草方块并引来魔物；魔界有残破宗门和箱子。"
+				"【奖励】上品灵石 ×4。"
+				"【提醒】化神期及以上在主世界施法会减寿，建议进入地府、灵界再施法。"
+			]
+			icon: "xiaoxiang_cultivation:realm_gate_core"
+			id: "5B545A240000004D"
+			rewards: [
+				{
+					count: 2
+					id: "5B545A240000004E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A016"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1953EF52CAFF3AB5"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "跨界门（了解即可）"
+			tasks: [{
+				dimension: "xiaoxiang_cultivation:lingjie"
+				id: "4B280C2861FABACF"
+				type: "dimension"
+			}]
+			title: "灵界与魔界"
+			x: 10.5d
+			y: -4.5d
+		}
+		{
+			description: [
+				"【目标】了解「天诅之戒」。本任务只需自行确认，不要求装备。"
+				"【要点】一旦佩戴，它便成为你的一部分，死亡亦不可摆脱祂的注视；需要天道（创造模式）之力才能取下。"
+				"【三要素】"
+				"　　① 五重诅咒：受到任何来源伤害翻倍；正邪值锁定为 0，所有妖兽、修士和中立生物会主动攻击你（孟婆除外）；"
+				"　　　　灵力恢复效率降低 50%；你对生物的所有伤害降低 50%；雷劫伤害翻倍。"
+				"　　② 五重祝福：+3 时运等级；+5 抢夺等级；+500% 掉落经验；炼丹及炼器不会失败；学习功法和法术不受血脉和境界限制。"
+				"　　③ 不可逆性：戴上后无法取下，只能靠创造模式移除。请确认你接受这套取舍后再使用。"
+				"【奖励】天诅之戒 ×1（警告：戴上无法取下，需创造模式移除）。"
+				"{@pagebreak}"
+				"反转：使受到的任何来源的伤害翻倍"
+				"（玩家承受一次伤害为999的伤害不死反转）"
+				"（反转效果：常驻百分之二十免伤）"
+				""
+				"正邪值锁定为0，所有妖兽、修士和中立生物会主动攻击你(孟婆除外)"
+				"（玩家境界达到元婴反转）"
+				"（反转效果：解锁玩家正邪值，中立生物妖兽修士不会主动攻击玩家）"
+				""
+				"灵力恢复效率降低50%;"
+				"（玩家学会十五本功法反转）"
+				"（反转效果：灵力恢复效率增加百分之三十）"
+				""
+				"你对生物的所有伤害降低50%;"
+				"（玩家击杀一名绝世天骄npc反转）"
+				"（反转效果：玩家伤害提高百分之二十）"
+				""
+				"雷劫伤害翻倍;"
+				"（玩家承受81次雷劫的雷）"
+				"（反转效果：玩家雷劫免伤百分之二十）"
+			]
+			icon: "tianzu:tianzu_jie"
+			id: "5B545A2400000050"
+			rewards: [{
+				id: "5B545A2400000051"
+				item: "tianzu:tianzu_jie"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.1d
+			subtitle: "天诅之戒（高危，慎重）"
+			tasks: [{
+				id: "5B545A2400000052"
+				type: "checkmark"
+			}]
+			title: "§c上天之诅"
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"5B545A240000004A"
+				"5B545A240000004D"
+			]
+			description: [
+				"【目标】通读以下常见坑，有备无患。"
+				"【要点】法术破坏太大：法术界面中间下方可以关闭破坏，但每次登录可能自动开启。"
+				"　　　　太饿、装备耐久低、还不能飞：辟谷法术消耗灵气恢复饱食度；灵息养器修复耐久；元婴自动学会灵气飞行。"
+				"　　　　散仙和地仙：散仙是渡劫失败后兵解，地仙是渡劫成功；地仙后续内容有限，散仙可以继续渡劫提升。"
+				"　　　　引劫石：箱子概率极低；180 格以上的山上也有小概率生成引劫石矿。"
+				"　　　　桃木、雷击木、血桃木：桃木和血桃木的树叶与原木颜色不同；雷击木随机刷在平原树林，只有黑色木头没有树叶。"
+				"　　　　炼丹炼器种菜慢：筑基后可在蒲团打坐，打开角色面板选择入定，加速周围时间，但会快速消耗寿命。"
+				"【奖励】上品灵石 ×4。"
+			]
+			icon: "minecraft:knowledge_book"
+			id: "5B545A2400000053"
+			rewards: [
+				{
+					count: 2
+					id: "5B545A2400000054"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A240000A017"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B545A2400000057"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5B545A2400000058"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B545A2400009002"
+					item: "xiaoxiang_cultivation:qi_gathering_pill"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "新手最容易卡住的地方"
+			tasks: [{
+				id: "5B545A2400000055"
+				type: "checkmark"
+			}]
+			title: "常见问题"
+			x: 16.5d
+			y: -4.5d
+		}
+		{
+			description: [
+				"【目标】认识开局自动送进背包的「天道枷锁」，弄清它的九咒与祝福。"
+				"【要点】它只认凡人境界；戴上后会锁在专属饰品位，再取不下来。"
+				"　　　　九咒齐发：生命上限、攻击与法术伤害、灵力上限、突破几率、受到伤害、"
+				"　　　　　　　　法术灵气消耗、按道途被敌对修士追杀、炼器与炼丹成功率，全部被削。"
+				"　　　　第九咒：所有攻击有 15% 几率丢失；逆转过则改为攻击与法术附带 5% 真实伤害。"
+				"　　　　祝福：时运 +1、抢夺 +1；永久夜视；护甲 +5、盔甲韧性 +3；原版经验 +400%。"
+				"　　　　灵力化为仙力时，天道枷锁自动蜕变为仙品「天道认可」，九咒尽解。"
+				"　　　　它占一个专属饰品位；装不进去时，先确认自己还是凡人境界。"
+				"【奖励】天道枷锁戒指 ×1。"
+				"【判定】手动确认：了解九咒与祝福后，点任务界面的「勾选标记」按钮。"
+			]
+			icon: "bazhou:lin_curse_ring"
+			id: "5B545A240000005A"
+			rewards: [{
+				id: "5B545A240000D001"
+				item: "bazhou:lin_curse_ring"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "九咒加身，逆则成道"
+			tasks: [{
+				id: "5B545A240000005C"
+				type: "checkmark"
+			}]
+			title: "神咒"
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			description: [
+				"【目标】用「伙伴召唤符」召出你的第一个修仙伙伴，并让他在身边站住。"
+				"【要点】手持召唤符右键 → 打开「伙伴菜单」；潜行右键 = 收回伙伴。"
+				"　　　　同时只能有一个伙伴；伙伴陨落后要等 5 分钟才能再召唤。"
+				"　　　　伙伴是「伙伴·散修」，给他功法书后会自己修炼、自己突破渡劫。"
+				"　　　　菜单里可开：跟随/驻守、采集、拾取、自动装备、自动吃药、自主修炼；"
+				"　　　　还能让他自己炼丹、炼器，或一键「攻击最近敌人」。"
+				"　　　　「伙伴命格玉简」可以改他的名字、种族、血脉、体质与灵根。"
+				"　　　　召唤符配方：符纸 ×2 + 下品灵石 ×2（无序）；上品灵石摆满 3×3 也能做 1 个。"
+				"【奖励】伙伴召唤符 ×1。"
+				"【判定】手动确认：召出伙伴后，点任务界面的「勾选标记」按钮。"
+			]
+			icon: "xiuxian_companion_plus:clone_token"
+			id: "5B545A240000005D"
+			rewards: [{
+				id: "5B545A240000005E"
+				item: "xiuxian_companion_plus:clone_token"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "一个能自己修炼的散修"
+			tasks: [{
+				id: "5B545A240000005F"
+				type: "checkmark"
+			}]
+			title: "修仙伙伴"
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5B545A2400000001"]
+			description: [
+				"【目标】翻开任务书。"
+				"【要点】打开方式、领取奖励、章节切换、分享给队友。"
+				"【手册】送你「修仙通玄录」——本包手册（帕秋莉书），右键随时查阅；丢失可用书＋1 下品灵石重做。"
+				"【提示】打开后先做主线，这些只是可选关。"
+			]
+			icon: "ftbquests:book"
+			id: "5B545A240000F001"
+			rewards: [
+				{
+					count: 3
+					id: "5B545A240000F201"
+					item: "xiaoxiang_cultivation:low_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5B545A240000F202"
+					item: "xiaoxiang_cultivation:cultivation_compendium"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F101"
+				type: "checkmark"
+			}]
+			title: "翻开任务书"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】JEI：查配方。"
+				"【要点】搜索、查看用途、查看来源；炼器 / 炼丹前先查。"
+				"【提示】做装备、炼丹前先查配方，省材料。"
+			]
+			icon: "minecraft:crafting_table"
+			id: "5B545A240000F002"
+			rewards: [{
+				count: 2
+				id: "5B545A240000F203"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F102"
+				type: "checkmark"
+			}]
+			title: "JEI：查配方"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】Jade（玉）与方块信息。"
+				"【要点】准星对准方块 / 实体查看信息，认识灵脉与机器。"
+				"【提示】对准灵脉、机器、法术台都能看到细节。"
+			]
+			icon: "minecraft:spyglass"
+			id: "5B545A240000F003"
+			rewards: [{
+				count: 2
+				id: "5B545A240000F204"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F103"
+				type: "checkmark"
+			}]
+			title: "Jade（玉）与方块信息"
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】小地图与世界地图。"
+				"【要点】标记家、传送点、死亡点；世界地图找群系 / 结构。"
+				"【提示】先把自己的家在地图上标出来。"
+			]
+			icon: "minecraft:filled_map"
+			id: "5B545A240000F004"
+			rewards: [{
+				count: 2
+				id: "5B545A240000F205"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F104"
+				type: "checkmark"
+			}]
+			title: "小地图与世界地图"
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5B545A240000F004"]
+			description: [
+				"【目标】传送石碑怎么用。"
+				"【要点】激活、命名、共享、跨维度限制。"
+				"【提示】详细步骤见「洞天与探索」章的同名关。"
+			]
+			icon: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5B545A240000F005"
+			rewards: [{
+				id: "5B545A240000F206"
+				item: "xiaoxiang_cultivation:mid_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F105"
+				type: "checkmark"
+			}]
+			title: "传送石碑怎么用"
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】连锁挖矿与背包整理。"
+				"【要点】FTB Ultimine：按住连锁~键再挖，一次挖掉相连的同类方块。"
+				"【要点】背包界面一键整理（InventoryProfiles）与装备 HUD 显示（HUD+）。"
+				"【界面】主页面上的物品栏 HUD（Inventory HUD+）会列出背包物品、盔甲耐久和药水效果。"
+				"　　　　按 I 关闭/恢复物品栏显示；位置、透明度、迷你模式可在 Inventory HUD+ 的配置里调整。"
+				"【提示】连锁前先确认目标方块是同类。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5B545A240000F006"
+			rewards: [{
+				count: 2
+				id: "5B545A240000F207"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F106"
+				type: "checkmark"
+			}]
+			title: "连锁挖矿与背包整理"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】组队与区块认领。"
+				"【要点】FTB Teams 组队、Chunks 认领；单人可跳过。"
+				"【提示】单人玩家可以跳过这一关。"
+			]
+			icon: "minecraft:name_tag"
+			id: "5B545A240000F007"
+			rewards: [{
+				count: 4
+				id: "5B545A240000F208"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F107"
+				type: "checkmark"
+			}]
+			title: "组队与区块认领"
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】潜行、右键与常用操作。"
+				"【要点】潜行右键、工具轮、隐藏任务、交互优先级。"
+				"【提示】这些操作顺手后，探索会轻松很多。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5B545A240000F008"
+			rewards: [{
+				count: 2
+				id: "5B545A240000F209"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "可选 · 工具引导"
+			tasks: [{
+				id: "5B545A240000F108"
+				type: "checkmark"
+			}]
+			title: "潜行、右键与常用操作"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5B545A240000F001"]
+			description: [
+				"【目标】认识「词条抽取系统」，学会按 &eC&r 键抽取属于自己的词条。"
+				"【用法】① 在世界上按 &eC&r 打开抽取界面（键位可在「选项 → 控制」里搜「词条」修改）。"
+				"　　　　② 界面中间的抽取按钮条件满足时会亮起，点一次抽出一条词条。"
+				"　　　　③ 抽取次数与「骨龄」挂钩：骨龄不够时会提示暂时抽不了，先修炼或渡劫涨年龄。"
+				"　　　　④ 界面里能查看已收集数量、剩余抽取次数与下一次可抽的骨龄要求。"
+				"【要点】词条分品质（白 / 绿 / 蓝 / 紫 / 金 / 红），品质越高加成越强，同名词条不会重复抽出。"
+				"　　　　加成涵盖生命、攻击、防御、减伤、法术伤害、寿命等，属于纯增益，越早抽越划算。"
+				"【提示】全部抽完界面会显示「全部词条已收集」；抽到的词条永久生效，不用装备。"
+				"【判定】手动确认：按 C 打开界面并成功抽出至少一条词条后，点「勾选标记」。"
+				"【奖励】下品灵石 ×4。"
+			]
+			icon: "minecraft:enchanted_book"
+			id: "5B545A240000F009"
+			rewards: [{
+				count: 4
+				id: "5B545A240000F20A"
+				item: "xiaoxiang_cultivation:low_spirit_stone"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "按 C 键抽取词条"
+			tasks: [{
+				id: "5B545A240000F109"
+				type: "checkmark"
+			}]
+			title: "词条抽取系统"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"坐末地传送门会&4重建&r玩家属性，有些附属会受到此重建影响而&4重置&r，请保护好自己的成果"
+				"首次传送其他维度加载&5缓慢&r，&5不要&r乱动乱操作，避免卡死"
+			]
+			id: "0B08C76970D4B99A"
+			rewards: [
+				{
+					id: "3BFFF66A1255D9D0"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:xuanrong_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "08DCB2FBAFEDDCCC"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:xuanrong_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B9F07FCBD428D9F"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:xuanrong_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "469FEF7D0EAC5098"
+					item: {
+						Count: 1
+						id: "xiaoxiang_cultivation:xuanrong_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "36CD1447EF7A934C"
+				type: "checkmark"
+			}]
+			title: "温情提示"
+			x: -6.0d
+			y: 0.0d
+		}
+	]
+	title: "§6仙途引路"
+}

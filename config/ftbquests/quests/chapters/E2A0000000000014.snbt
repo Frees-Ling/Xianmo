@@ -1,0 +1,1618 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "E2A0000000000014"
+	group: "4AEE09ADE17DA4C7"
+	icon: {
+		Count: 1
+		id: "primordial_xiaoxiang_bridge:black_lotus_heaven"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "31F454F2AD132225"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"【前置】开天凶兵"
+				"【推荐】炼虚—合体"
+				"【产出】混沌珠、时间轮、黑莲"
+				"【提示】本章共 30 关，入口关「下品·混沌珠」；分支与收集关可后补，不阻断下一章。"
+				"在原生炼器炉初铸混沌珠。要求炼器三阶，消耗灵气3000。"
+				"材料：void_crystal×16、mid_spirit_stone×64、high_spirit_stone×16。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+				"法宝需置于主手、本命或法宝栏才可施放对应神通。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "655284B831BAC084"
+			rewards: [
+				{
+					count: 6
+					id: "6975A92865027A8F"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "393C1CE73DFB0571"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "76D723A6EDA3B0D0"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "6AB05E698BBA9C5E"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 1/10"
+			tasks: [{
+				id: "7DC41F3DF6D1BDFC"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品·混沌珠"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将下品混沌珠升阶为中品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3C8A7E22321B6AFE"
+			rewards: [
+				{
+					count: 8
+					id: "3B4310B3BDA66DF4"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "54A210529A9D7ADD"
+					item: "xiaoxiang_cultivation:void_return_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "59123CB2E5300DC5"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "01A23FDF72230F03"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 2/10"
+			tasks: [{
+				id: "7C773E92C2D8E8F1"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·混沌珠"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将中品混沌珠升阶为上品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "52F6DCD31F0C1040"
+			rewards: [
+				{
+					count: 12
+					id: "6723993B89521642"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "774143C69B7587D4"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3DD9E8D915FFD7C1"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "4C056731BB937F70"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 3/10"
+			tasks: [{
+				id: "3CB9BCF1B3A2704D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品·混沌珠"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"将上品混沌珠升阶为极品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B7964E5FFA57195"
+			rewards: [
+				{
+					count: 4
+					id: "6EE3292E9BEF78A3"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "49B46C1264ADE2E2"
+					item: "xiaoxiang_cultivation:mahayana_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F5807AB4F0F1757"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "194051F23C240BA4"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 4/10"
+			tasks: [{
+				id: "42AA3252F6C02375"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·混沌珠"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"将极品混沌珠升阶为仙品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "04BDAE6D9175B1A0"
+			rewards: [
+				{
+					count: 6
+					id: "1B1CC831944373B1"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "006DC2C243478F1B"
+					item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+					type: "item"
+				}
+				{
+					id: "2C295A04ECC29396"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 5/10"
+			tasks: [{
+				id: "4CC3F24D8C088495"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品·混沌珠"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"将仙品混沌珠升阶为神品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "005077DDDE9A550D"
+			rewards: [
+				{
+					count: 8
+					id: "6ECFEB39E19FB53D"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7A3A576DAAF6D16C"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "2E11C4D256D1A801"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 6/10"
+			tasks: [{
+				id: "0A089652888010A7"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_divine"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "神品·混沌珠"
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"将神品混沌珠升阶为先天。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "59D42B6663FF89D3"
+			rewards: [
+				{
+					count: 10
+					id: "46D930DBBAC313DB"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "307BA7CEFF2E1BA9"
+					item: "xiaoxiang_cultivation:origin_renewal_pill"
+					type: "item"
+				}
+				{
+					id: "494998CA6C2C2E52"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 7/10"
+			tasks: [{
+				id: "575D2735DCE4483D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_innate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "先天·混沌珠"
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"将先天混沌珠升阶为混沌。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4161B1B4D940A52A"
+			rewards: [
+				{
+					count: 12
+					id: "49A707B0C5662C68"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "095BCF27ABDEC4C7"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "5CA50628C1F7F8B9"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 8/10"
+			tasks: [{
+				id: "3B8B94AB1E3F433B"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·混沌珠"
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			description: [
+				"将混沌混沌珠升阶为鸿蒙。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_hongmeng"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "17AE2D75D9783B08"
+			rewards: [
+				{
+					count: 12
+					id: "6C24645AE1D73DAA"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "39322AFA0B5456A2"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "653665F094F85384"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 9/10"
+			tasks: [{
+				id: "0A7408A06942B4F8"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_hongmeng"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "鸿蒙·混沌珠"
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			description: [
+				"将鸿蒙混沌珠升阶为大道。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"混元聚爆：混沌珠神通按品阶提升核心伤害；仙品起命中追加短暂虚弱，每个目标有独立冷却。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:chaos_pearl_heaven"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0938F7D22825483A"
+			rewards: [
+				{
+					count: 12
+					id: "4CC03DCA7D039644"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "485949E64DA447F8"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "07471F0607854430"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "混沌珠 · 10/10"
+			tasks: [{
+				id: "5E297F9E209595DB"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:chaos_pearl_heaven"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "大道·混沌珠"
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			description: [
+				"在原生炼器炉初铸时间轮盘。要求炼器三阶，消耗灵气3000。"
+				"材料：dao_trace×16、mid_spirit_stone×64、high_spirit_stone×16。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+				"法宝需置于主手、本命或法宝栏才可施放对应神通。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "56A58BFD872E0094"
+			rewards: [
+				{
+					count: 6
+					id: "45D22423B10ED658"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6BC47ED3BD2E5290"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4C699A16D09505CB"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "1A6C714031A005A8"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 1/10"
+			tasks: [{
+				id: "619F83F1C8ED3E53"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品·时间轮盘"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将下品时间轮盘升阶为中品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "28E56C6C7E22A0AB"
+			rewards: [
+				{
+					count: 8
+					id: "05454AD3B0DDBB8E"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "37A2FA60F4CC8868"
+					item: "xiaoxiang_cultivation:void_return_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "698F126FBE458711"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "36DA1BD21A1F367D"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 2/10"
+			tasks: [{
+				id: "68727E8CE213C9A9"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·时间轮盘"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将中品时间轮盘升阶为上品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0FC4557FD7DAD9A2"
+			rewards: [
+				{
+					count: 12
+					id: "5705A0DCD346151A"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7B0C70DD0C5EA571"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5643601E8497F19B"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "000936EA9A5C72CD"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 3/10"
+			tasks: [{
+				id: "419B615B2956EF74"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品·时间轮盘"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"将上品时间轮盘升阶为极品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0C0DDD311D8F183A"
+			rewards: [
+				{
+					count: 4
+					id: "7E01EFB0CF0C1310"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3229C9259DD39AC8"
+					item: "xiaoxiang_cultivation:mahayana_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1AF869E5C3127980"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "3A7A2CF5463FC882"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 4/10"
+			tasks: [{
+				id: "3E62CA5C0E385203"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·时间轮盘"
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"将极品时间轮盘升阶为仙品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7D72E69BAB030BEA"
+			rewards: [
+				{
+					count: 6
+					id: "2C2893AF5E5D283A"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "121BA13CDB5C2E16"
+					item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+					type: "item"
+				}
+				{
+					id: "02CCF37A3944F381"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 5/10"
+			tasks: [{
+				id: "5F9E630098BED2D9"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品·时间轮盘"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"将仙品时间轮盘升阶为神品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "18E5E95B5796249F"
+			rewards: [
+				{
+					count: 8
+					id: "47293FDD80BFF47A"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "17FE5BE8221810E1"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "0A8454D71C803237"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 6/10"
+			tasks: [{
+				id: "413F039F6332D8E4"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_divine"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "神品·时间轮盘"
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"将神品时间轮盘升阶为先天。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1560B84066333CCA"
+			rewards: [
+				{
+					count: 10
+					id: "19FC0B3723301522"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "241B23002419CD38"
+					item: "xiaoxiang_cultivation:origin_renewal_pill"
+					type: "item"
+				}
+				{
+					id: "1AAD8D7E6FF689CD"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 7/10"
+			tasks: [{
+				id: "6C0E5220B456FB90"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_innate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "先天·时间轮盘"
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"将先天时间轮盘升阶为混沌。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "29861E28E0E54B2E"
+			rewards: [
+				{
+					count: 12
+					id: "47B9E86682A04178"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "202C544B85CC30B1"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "5DC45296C5CB14C1"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 8/10"
+			tasks: [{
+				id: "7A8E9DDD3CFC4FA1"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·时间轮盘"
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			description: [
+				"将混沌时间轮盘升阶为鸿蒙。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_hongmeng"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4BA9D2DABA26ED4B"
+			rewards: [
+				{
+					count: 16
+					id: "1982A19505ED288C"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "57BDCFB2DA37903B"
+					item: "xiaoxiang_cultivation:heaven_mending_pill"
+					type: "item"
+				}
+				{
+					id: "6DA8686581B4DE36"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "7B8B7AE1B38BEF94"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 9/10"
+			tasks: [{
+				id: "41D50E04710AD269"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_hongmeng"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "鸿蒙·时间轮盘"
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			description: [
+				"将鸿蒙时间轮盘升阶为大道。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"时痕回响：三次有效命中追加延迟回响；每秒最多刻印一次，强度随品阶提高。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:time_wheel_heaven"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6F715A0246D67B5E"
+			rewards: [
+				{
+					count: 20
+					id: "19DF9D04EF456EA5"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "160FFA42F75D679A"
+					item: "xiaoxiang_cultivation:origin_ascension_pill"
+					type: "item"
+				}
+				{
+					id: "508E36DAB4BC1D79"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "5312F33CCA20A730"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "时间轮盘 · 10/10"
+			tasks: [{
+				id: "50DABE39A53446BD"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:time_wheel_heaven"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "大道·时间轮盘"
+			x: 12.0d
+			y: 27.0d
+		}
+		{
+			description: [
+				"在原生炼器炉初铸灭世黑莲。要求炼器三阶，消耗灵气3000。"
+				"材料：tribulation_stone×16、mid_spirit_stone×64、high_spirit_stone×16。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+				"法宝需置于主手、本命或法宝栏才可施放对应神通。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_low"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "74375BAAEE2E3E2C"
+			rewards: [
+				{
+					count: 6
+					id: "52417C0BAFDE2641"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "0F2CDB9B0C9D6487"
+					item: "xiaoxiang_cultivation:question_heart_pill"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FCDD2F7D908EAD7"
+					item: "xiaoxiang_cultivation:refined_gold"
+					type: "item"
+				}
+				{
+					id: "678ADEA2FA9720EF"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 1/10"
+			tasks: [{
+				id: "15B37175D7027EBF"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_low"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "下品·灭世黑莲"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"将下品灭世黑莲升阶为中品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_mid"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0F85DCB866B22818"
+			rewards: [
+				{
+					count: 8
+					id: "111919DB3ADA20A0"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "712DCC373ADF2F6D"
+					item: "xiaoxiang_cultivation:void_return_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58FA81ADA497806E"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "3C95F4721C4022E5"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 2/10"
+			tasks: [{
+				id: "72E2F092655A363F"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_mid"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "中品·灭世黑莲"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"将中品灭世黑莲升阶为上品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_high"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2DFF521A1DC0CDD7"
+			rewards: [
+				{
+					count: 12
+					id: "3F1C6C21D83B3297"
+					item: "xiaoxiang_cultivation:high_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "6174DF5491B53714"
+					item: "xiaoxiang_cultivation:body_integration_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3F271A7DDF143604"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "3A3E9EB639E529C4"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 3/10"
+			tasks: [{
+				id: "60F865F7FECBE89C"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_high"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "上品·灭世黑莲"
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			description: [
+				"将上品灭世黑莲升阶为极品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_supreme"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7FDFAAC7DECD84C5"
+			rewards: [
+				{
+					count: 4
+					id: "0037BB0D2C0FC7BB"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "2360FDA42D85DAE0"
+					item: "xiaoxiang_cultivation:mahayana_pill"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "088BB0371F560DEC"
+					item: "xiaoxiang_cultivation:void_crystal"
+					type: "item"
+				}
+				{
+					id: "3EF01346A4840E65"
+					item: "xiaoxiang_cultivation:cultivation_fruit"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 4/10"
+			tasks: [{
+				id: "72D187187A89869C"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_supreme"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "极品·灭世黑莲"
+			x: 24.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"将极品灭世黑莲升阶为仙品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_immortal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "67551D88C80411DE"
+			rewards: [
+				{
+					count: 6
+					id: "18DEC6BBA6987C45"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "664FA133DBDCC4D3"
+					item: "xiaoxiang_cultivation:tribulation_guiding_pill"
+					type: "item"
+				}
+				{
+					id: "1B373AF1C3F16662"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 5/10"
+			tasks: [{
+				id: "3959D7CE8190DB2B"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_immortal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "仙品·灭世黑莲"
+			x: 24.0d
+			y: 12.0d
+		}
+		{
+			description: [
+				"将仙品灭世黑莲升阶为神品。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_divine"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "624487E42D417B62"
+			rewards: [
+				{
+					count: 8
+					id: "035DAE2C557742F7"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "45F365D97D10B029"
+					item: "xiaoxiang_cultivation:ascension_pill"
+					type: "item"
+				}
+				{
+					id: "11ACEA2E0DD2DF0A"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 6/10"
+			tasks: [{
+				id: "7E71A1D80853AD40"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_divine"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "神品·灭世黑莲"
+			x: 24.0d
+			y: 15.0d
+		}
+		{
+			description: [
+				"将神品灭世黑莲升阶为先天。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_innate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B7E976FA402E106"
+			rewards: [
+				{
+					count: 10
+					id: "71D0C3EC31082EA6"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "7C0B711009BEF752"
+					item: "xiaoxiang_cultivation:origin_renewal_pill"
+					type: "item"
+				}
+				{
+					id: "2449BB75D62D455D"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 7/10"
+			tasks: [{
+				id: "19BF40DDA4F50877"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_innate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "先天·灭世黑莲"
+			x: 24.0d
+			y: 18.0d
+		}
+		{
+			description: [
+				"将先天灭世黑莲升阶为混沌。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_chaos"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "40F90F4698F2042B"
+			rewards: [
+				{
+					count: 12
+					id: "2D7E85530550D839"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "3BD51B5018CB6139"
+					item: "xiaoxiang_cultivation:hongmeng_purple_qi"
+					type: "item"
+				}
+				{
+					id: "0E141C274BCDEABA"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 8/10"
+			tasks: [{
+				id: "63D13B7386FAD67D"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_chaos"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "混沌·灭世黑莲"
+			x: 24.0d
+			y: 21.0d
+		}
+		{
+			description: [
+				"将混沌灭世黑莲升阶为鸿蒙。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_hongmeng"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1EA89D6B7C6BAB50"
+			rewards: [
+				{
+					count: 16
+					id: "25511DD9941577A7"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "5F941891BDCA0071"
+					item: "xiaoxiang_cultivation:heaven_mending_pill"
+					type: "item"
+				}
+				{
+					id: "78DC3E4F27228590"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "6ED2CC05ADEAF186"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 9/10"
+			tasks: [{
+				id: "4D770D0D7DE378A5"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_hongmeng"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "鸿蒙·灭世黑莲"
+			x: 24.0d
+			y: 24.0d
+		}
+		{
+			description: [
+				"将鸿蒙灭世黑莲升阶为大道。每次只能升阶一件，并满足对应体质、境界与炼器等级。"
+				"高阶升阶需要虚空晶石、渡劫石、道痕，混沌起还需要鸿蒙紫气。"
+				"劫火莲印：毁灭系攻击积累最多三层莲印，黑莲神通引爆；品阶提高持续时间及爆发。"
+			]
+			icon: {
+				Count: 1
+				id: "primordial_xiaoxiang_bridge:black_lotus_heaven"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5A0A1A24533247A0"
+			rewards: [
+				{
+					count: 20
+					id: "4EF200E969C84B7E"
+					item: "xiaoxiang_cultivation:supreme_spirit_stone"
+					type: "item"
+				}
+				{
+					id: "091D0332503AD32C"
+					item: "xiaoxiang_cultivation:origin_ascension_pill"
+					type: "item"
+				}
+				{
+					id: "256C03DC1B3D0974"
+					item: "xiaoxiang_cultivation:tribulation_stone"
+					type: "item"
+				}
+				{
+					id: "39C780478BA7D949"
+					item: "primordial_xiaoxiang_bridge:hongmeng_qi_fragment"
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "灭世黑莲 · 10/10"
+			tasks: [{
+				id: "0D9F7C8F2612673A"
+				item: {
+					Count: 1
+					id: "primordial_xiaoxiang_bridge:black_lotus_heaven"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "大道·灭世黑莲"
+			x: 24.0d
+			y: 27.0d
+		}
+	]
+	title: "§b星穹三宝"
+}

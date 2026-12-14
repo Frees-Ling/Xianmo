@@ -1,0 +1,7 @@
+{
+  "import_archive": "modpack.mrpack",
+  "archive_sha256": "0cfd144d2e5cfb1f6e9bfd76026941d6d57fe68585fcc5244c9b12ecb314a3f1",
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "note": "原始 mrpack 保留本地，不重复存入 Git；展开后的模组、配置和资源纳入 Git。"
+}
