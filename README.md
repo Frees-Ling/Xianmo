@@ -2,7 +2,7 @@
 
 当前修复：0.3.2。夜视三类诊断聊天提示静默，夜视效果保持；主机必须一起更新。增量包：[夜视静默修复](dist/仙魔-夜视静默修复-0.3.2.zip)。
 
-完整 PCL 整合包请下载 [v0.3.1 Release](https://github.com/Frees-Ling/Xianmo/releases/tag/v0.3.1) 的 `Xianmo-0.3.1.mrpack`，无需先安装历史版本。打包命令：`python3 tools/export_mrpack.py`。
+完整 PCL 整合包请下载 [v0.3.2 Release](https://github.com/Frees-Ling/Xianmo/releases/tag/v0.3.2) 的 `Xianmo-0.3.2.mrpack`，无需先安装历史版本。打包命令：`python3 tools/export_mrpack.py`。
 
 当前活动配置：**0.3.2 · 夜视静默与重复日志修复**。保留 FTB 任务书、连锁及其必需库；FTB Chunks、Voxy、无背包本体的 Sophisticated Core 已移除。旧版 dist 更新包是历史文件，不再用于当前版本。
 
