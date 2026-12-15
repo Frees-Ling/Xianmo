@@ -1,9 +1,9 @@
 {
   "game": "minecraft",
   "formatVersion": 1,
-  "versionId": "0.3.2",
+  "versionId": "0.3.3",
   "name": "仙魔",
-  "summary": "Xaero 地图；保留 FTB 任务书与连锁；独立试炼及内存配置",
+  "summary": "历史丹药 JEI 索引恢复；联机实例一致性核对；继承 0.3.2",
   "files": [
     {
       "path": "mods/balm-forge-1.20.1-7.3.44.jar",

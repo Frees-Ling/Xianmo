@@ -1,10 +1,8 @@
 # 仙魔
 
-当前修复：0.3.2。夜视三类诊断聊天提示静默，夜视效果保持；主机必须一起更新。增量包：[夜视静默修复](dist/仙魔-夜视静默修复-0.3.2.zip)。
+本地候选：**0.3.3 · 历史丹药 JEI 索引恢复**。[丹药证据、四人联机核验与回退](代码审查/0.3.3历史丹药与联机核验.md)。
 
-完整 PCL 整合包请下载 [v0.3.2 Release](https://github.com/Frees-Ling/Xianmo/releases/tag/v0.3.2) 的 `Xianmo-0.3.2.mrpack`，无需先安装历史版本。打包命令：`python3 tools/export_mrpack.py`。
-
-当前活动配置：**0.3.2 · 夜视静默与重复日志修复**。保留 FTB 任务书、连锁及其必需库；FTB Chunks、Voxy、无背包本体的 Sophisticated Core 已移除。旧版 dist 更新包是历史文件，不再用于当前版本。
+已有 GitHub 发布仍为 [v0.3.2](https://github.com/Frees-Ling/Xianmo/releases/tag/v0.3.2)。0.3.3 本机完整包由 `python3 tools/export_mrpack.py` 写到 `.release/Xianmo-0.3.3.mrpack`；不覆盖旧发布，保留 0.3.2 的夜视修正。
 
 地图与内存基础包：[0.3.0 地图与内存更新](dist/仙魔-地图与内存更新-0.3.0.zip)，含自动备份与移除清单。
 

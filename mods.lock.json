@@ -1,7 +1,7 @@
 {
   "minecraft": "1.20.1",
   "forge": "47.4.28",
-  "profile": "0.3.2-silent-nightvision",
+  "profile": "0.3.3-historical-pills",
   "mods": [
     {
       "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
@@ -2644,5 +2644,49 @@
         }
       ]
     }
-  ]
+  ],
+  "parity_by_side": {
+    "client": {
+      "config/jei/blacklist.cfg": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "config/jei/blacklist.json": "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621",
+      "config/jei/client/default/jei-client.ini": "c1db3c167759c743d1ac6579aaf2fcd1fb76a7ce97addb1c9f5ac07fda3cc8e6",
+      "config/jei/client/jei-client.ini": "c1db3c167759c743d1ac6579aaf2fcd1fb76a7ce97addb1c9f5ac07fda3cc8e6",
+      "config/jei/jei-client.ini": "c1db3c167759c743d1ac6579aaf2fcd1fb76a7ce97addb1c9f5ac07fda3cc8e6",
+      "config/xianxiu_addon-common.toml": "1f5f979c0a951a9e8b26e6eb665a3a04a8bae69efbda0a45cca04f2caaa83896",
+      "config/xiaoxiang_cultivation-common.toml": "3124b46e48cd3f167a5b4b1bc8f5a00854f2aacf47c470a8b2d29b308bdd12e3",
+      "config/xiaoxiang_wanfa/alchemy.json": "b178e50f901549324fbde2392a98d885b2dfc2d7bced6c34023ebbb7e905197f",
+      "config/xiaoxiang_wanfa_alchemy-common.toml": "d03bfafef1097eb5acd6598f81dbe7422bee8c41c58f4fcbb38b60b3d2cee6e3",
+      "kubejs/client_scripts/xianmo_historical_pills.js": "826255fc6e5c8877c79fcb6eae62231709b14787a70c14241c0152b50aa266f0",
+      "kubejs/data/kxtest/loot_tables/chests/lair_basic.json": "8cdde4edbb8ca3dcef43fafee77cbb83ef39d44bbe951aedf7929132f5a052d9",
+      "kubejs/data/xianmo/dimension/trials.json": "4b3bc9abda05bf26ae21d8e8707635c0a2de980430b0306042dbcfd65422bdcc",
+      "kubejs/server_scripts/00_xianmo_logging.js": "697240dec358a35a22f4cd1ebb48eb3a7d6e182772d199b006ed61ccd945d71a",
+      "kubejs/server_scripts/kx_lair.js": "a96379b458800318b27df6647506b9a2047ba51701ecfeaac4b5b8e8419faa8a",
+      "kubejs/server_scripts/kx_lair_leash.js": "616deb921e62b82dc220c73a9ed18f2f26e9654f92861860f9b915f3d3341f85",
+      "kubejs/server_scripts/kx_trial_probe.js": "1ad6b99771de1c2ab8e383ce624135a410bd42328f409ad9ba4b536c321b4946",
+      "kubejs/server_scripts/kx_trial_tokens.js": "d10bae3d09d938e0e9fd05b444213a888555daf5b223c4db9cc1d9d26e45c367",
+      "kubejs/server_scripts/xianmo_tag_core.js": "5af9cddfa6f6b014871d7cd84619f2427da4945ae10a5c932b190f46e73a610c",
+      "kubejs/server_scripts/xianmo_tiandao_dice.js": "aad8ae0d88edccde7de7a08a2e6af39ab1f069ecff29324d5db348c248252bfc",
+      "kubejs/server_scripts/xianmo_xiaoyan_once.js": "d66f477eab8e85cc0d549a6acc0931adbe8294517de9c604921eda2d6fd95b87",
+      "kubejs/startup_scripts/kx_lair_items.js": "cf34831bb379a8a7eeaa2dfdedb58ad4ecd385569d08ca4252a06dd10f0d83dd",
+      "kubejs/startup_scripts/kx_trial_items.js": "f70f5018cff184a02fb35306da2956c8222bce2ff76ec11e09f6bf8a4235da70"
+    },
+    "server": {
+      "config/xianxiu_addon-common.toml": "1f5f979c0a951a9e8b26e6eb665a3a04a8bae69efbda0a45cca04f2caaa83896",
+      "config/xiaoxiang_cultivation-common.toml": "3124b46e48cd3f167a5b4b1bc8f5a00854f2aacf47c470a8b2d29b308bdd12e3",
+      "config/xiaoxiang_wanfa/alchemy.json": "b178e50f901549324fbde2392a98d885b2dfc2d7bced6c34023ebbb7e905197f",
+      "config/xiaoxiang_wanfa_alchemy-common.toml": "d03bfafef1097eb5acd6598f81dbe7422bee8c41c58f4fcbb38b60b3d2cee6e3",
+      "kubejs/data/kxtest/loot_tables/chests/lair_basic.json": "8cdde4edbb8ca3dcef43fafee77cbb83ef39d44bbe951aedf7929132f5a052d9",
+      "kubejs/data/xianmo/dimension/trials.json": "4b3bc9abda05bf26ae21d8e8707635c0a2de980430b0306042dbcfd65422bdcc",
+      "kubejs/server_scripts/00_xianmo_logging.js": "697240dec358a35a22f4cd1ebb48eb3a7d6e182772d199b006ed61ccd945d71a",
+      "kubejs/server_scripts/kx_lair.js": "a96379b458800318b27df6647506b9a2047ba51701ecfeaac4b5b8e8419faa8a",
+      "kubejs/server_scripts/kx_lair_leash.js": "616deb921e62b82dc220c73a9ed18f2f26e9654f92861860f9b915f3d3341f85",
+      "kubejs/server_scripts/kx_trial_probe.js": "1ad6b99771de1c2ab8e383ce624135a410bd42328f409ad9ba4b536c321b4946",
+      "kubejs/server_scripts/kx_trial_tokens.js": "d10bae3d09d938e0e9fd05b444213a888555daf5b223c4db9cc1d9d26e45c367",
+      "kubejs/server_scripts/xianmo_tag_core.js": "5af9cddfa6f6b014871d7cd84619f2427da4945ae10a5c932b190f46e73a610c",
+      "kubejs/server_scripts/xianmo_tiandao_dice.js": "aad8ae0d88edccde7de7a08a2e6af39ab1f069ecff29324d5db348c248252bfc",
+      "kubejs/server_scripts/xianmo_xiaoyan_once.js": "d66f477eab8e85cc0d549a6acc0931adbe8294517de9c604921eda2d6fd95b87",
+      "kubejs/startup_scripts/kx_lair_items.js": "cf34831bb379a8a7eeaa2dfdedb58ad4ecd385569d08ca4252a06dd10f0d83dd",
+      "kubejs/startup_scripts/kx_trial_items.js": "f70f5018cff184a02fb35306da2956c8222bce2ff76ec11e09f6bf8a4235da70"
+    }
+  }
 }
