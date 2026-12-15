@@ -12,7 +12,7 @@ import zipfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-VERSION = "0.2.10"
+VERSION = "0.2.11"
 BASE_NAME = "kxtest-0.2.7.jar"
 BASE_SHA256 = "667ffc0d6f4fefef066e6078e4b8f66200ad847d82a2fce0925c771a568ab5e6"
 MIXIN_SHA256 = "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d"

@@ -1,9 +1,9 @@
 {
   "game": "minecraft",
   "formatVersion": 1,
-  "versionId": "0.3.3",
+  "versionId": "0.3.4",
   "name": "仙魔",
-  "summary": "历史丹药 JEI 索引恢复；联机实例一致性核对；继承 0.3.2",
+  "summary": "历史丹药 JEI 恢复、动态法术书兜底、增量更新",
   "files": [
     {
       "path": "mods/balm-forge-1.20.1-7.3.44.jar",

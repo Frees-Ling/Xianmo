@@ -1,7 +1,7 @@
 {
   "minecraft": "1.20.1",
   "forge": "47.4.28",
-  "profile": "0.3.3-historical-pills",
+  "profile": "0.3.4-registry-guard-delta",
   "mods": [
     {
       "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
@@ -1941,13 +1941,13 @@
       ]
     },
     {
-      "file": "kxtest-0.2.10.jar",
-      "size": 18858,
-      "sha256": "9c583a65f2851fa975a691ace41daac742f0474a38b617d639c14289ac73c2e9",
+      "file": "kxtest-0.2.11.jar",
+      "size": 19467,
+      "sha256": "74e1d3fb1eb783a8f71d12b2e76352bf19eee4df6f0346e9eeb48652847a460b",
       "mod_ids": [
         {
           "id": "kxtest",
-          "version": "0.2.10"
+          "version": "0.2.11"
         }
       ]
     },
