@@ -65,6 +65,13 @@ def main():
                 if path.is_symlink(): raise SystemExit("Refusing linked file: "+name)
                 include[safe_member(name)]=path
     include["options.txt"]=ROOT/"options.txt"
+    for name, source in {
+        "Xianmo-Updater/xianmo_updater.py": "tools/xianmo_updater.py",
+        "Xianmo-Updater/Update-Xianmo.cmd": "tools/updater-launchers/Update-Xianmo.cmd",
+        "Xianmo-Updater/Update-Xianmo.command": "tools/updater-launchers/Update-Xianmo.command",
+    }.items():
+        if not (ROOT/source).is_file(): raise SystemExit("更新器文件缺失："+source)
+        include[name]=ROOT/source
     required={"kubejs/data/xianmo/dimension/trials.json",PILLS,"options.txt"}
     if not required<=include.keys():
         raise SystemExit("缺少必要的整合包文件："+", ".join(sorted(required-include.keys())))
@@ -77,6 +84,7 @@ def main():
         with zipfile.ZipFile(temporary,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
             z.writestr("modrinth.index.json",json.dumps(index,ensure_ascii=False,indent=2))
             z.writestr("overrides/PCL/Setup.ini", "VersionRamType:1\nVersionRamCustom:25\nVersionAdvanceJvm:-Xms1G -XX:-AlwaysPreTouch\nVersionArgumentIndieV2:True\n")
+            z.writestr("overrides/.xianmo-update/version", version+"\n")
             for name,path in sorted(include.items()):
                 z.write(path,"overrides/"+name)
         with zipfile.ZipFile(temporary) as z:
@@ -93,7 +101,7 @@ def main():
     checksum=digest(a)
     a.with_suffix(".mrpack.sha256").write_text(checksum+"  "+a.name+"\n",encoding="utf-8")
     report={"version":version,"active_mods":len(expected),"indexed_files":len(remote),
-            "embedded_files":len(include)+1,"size":a.stat().st_size,"sha256":checksum,
+            "embedded_files":len(include)+2,"size":a.stat().st_size,"sha256":checksum,
             "validation":"indexed hashes; active lock; ZIP CRC; exact mod coverage; trial dimension; pill JEI script; no PCL or in-game run"}
     a.with_suffix(".validation.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2),flush=True)

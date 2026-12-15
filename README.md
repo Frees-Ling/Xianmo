@@ -1,8 +1,8 @@
 # 仙魔
 
-本地候选：**0.3.3 · 历史丹药 JEI 索引恢复**。[丹药证据、四人联机核验与回退](代码审查/0.3.3历史丹药与联机核验.md)。
+本地候选：**0.3.4**。含历史丹药 JEI 恢复、动态法术书崩溃保护，以及[增量更新器](代码审查/增量更新使用与发布.md)。[联机核验](代码审查/0.3.3历史丹药与联机核验.md) · [新错误报告结论](代码审查/0.3.4崩溃核验.md)。
 
-已有 GitHub 发布仍为 [v0.3.2](https://github.com/Frees-Ling/Xianmo/releases/tag/v0.3.2)。0.3.3 本机完整包由 `python3 tools/export_mrpack.py` 写到 `.release/Xianmo-0.3.3.mrpack`；不覆盖旧发布，保留 0.3.2 的夜视修正。
+现有已发布版本：以 [GitHub Releases](https://github.com/Frees-Ling/Xianmo/releases) 为准。本机完整包可通过 `python3 tools/export_mrpack.py` 生成到 `.release/`。新玩家导入整包；旧玩家通过更新器只取差量。
 
 地图与内存基础包：[0.3.0 地图与内存更新](dist/仙魔-地图与内存更新-0.3.0.zip)，含自动备份与移除清单。
 
