@@ -1095,7 +1095,7 @@ function sectSave(player) {
 		if (!server) return null
 		return cls.get(server)
 	} catch (e) {
-		console.warn('[仙魔宗门] 读取宗门存档失败：' + e)
+		global.xmLimitedLog('warn', 'core:sect-data', '[仙魔宗门] 读取宗门存档失败：' + e)
 		return null
 	}
 }
@@ -1223,7 +1223,7 @@ ServerEvents.tick(function (event) {
 			xmSyncAll(ctx, false)
 		}
 	} catch (e) {
-		console.warn('[xianmo-core] tick scan failed: ' + e)
+		global.xmLimitedLog('warn', 'core:tick', '[xianmo-core] tick scan failed: ' + e)
 	}
 })
 

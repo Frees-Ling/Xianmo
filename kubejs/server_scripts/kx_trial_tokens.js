@@ -43,7 +43,7 @@ function kxPeakOk(server, player, tierId) {
     try {
         return player.getTags().contains('realm_' + req[0] + '_peak')
     } catch (err) {
-        console.error('[KXTRIAL] peak check: ' + err)
+        global.xmLimitedLog('error', 'kx_trial_tokens.js:46', '[KXTRIAL] peak check: ' + err)
         return false
     }
 }
@@ -75,7 +75,7 @@ function kxSummonBoss(player, tierId) {
         player.tell('试炼开始：修士已降临')
         return true
     } catch (err) {
-        console.error('[KXTRIAL] summon failed: ' + err)
+        global.xmLimitedLog('error', 'kx_trial_tokens.js:78', '[KXTRIAL] summon failed: ' + err)
         player.tell('\u00a7c\u53ec\u5524\u5931\u8d25')
     }
 }

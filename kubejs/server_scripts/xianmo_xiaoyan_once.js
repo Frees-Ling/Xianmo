@@ -32,7 +32,7 @@ function xyInitClasses() {
 		XY_CC = Java.loadClass('com.xiaoxiang.cultivation.cultivation.CultivationCapability')
 	} catch (e) {
 		XY_CC = null
-		console.warn('[萧炎] 境界类加载失败：' + e)
+		global.xmLimitedLog('warn', 'xianmo_xiaoyan_once.js:35', '[萧炎] 境界类加载失败：' + e)
 	}
 	try {
 		XY_FR = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
@@ -204,7 +204,7 @@ function xySpawn(server, player) {
 		var cmd = 'execute at ' + player.username + ' run summon ' + XY_ENTITY + ' ' + x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + z.toFixed(2)
 		return server.runCommandSilent(cmd) === 1
 	} catch (e) {
-		console.warn('[萧炎] 刷出指令失败：' + e)
+		global.xmLimitedLog('warn', 'xianmo_xiaoyan_once.js:207', '[萧炎] 刷出指令失败：' + e)
 		return false
 	}
 }
@@ -258,7 +258,7 @@ ServerEvents.tick(function (event) {
 		if (ord < 0) {
 			if (!XY_WARNED) {
 				XY_WARNED = true
-				console.warn('[萧炎] 读取境界失败，暂不刷出（等待定期重试）')
+				global.xmLimitedLog('warn', 'xianmo_xiaoyan_once.js:261', '[萧炎] 读取境界失败，暂不刷出（等待定期重试）')
 			}
 			continue
 		}

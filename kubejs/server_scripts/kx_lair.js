@@ -86,7 +86,7 @@ function kxHasPeak(srv, player, tier) {
     try {
         return player.getTags().contains(tag)
     } catch (err) {
-        console.error('[KXLAIR] peak check ' + err)
+        global.xmLimitedLog('error', 'kx_lair.js:89', '[KXLAIR] peak check ' + err)
         return false
     }
 }
@@ -97,7 +97,7 @@ function kxc(srv, cmd) {
     try {
         return srv.runCommandSilent(cmd)
     } catch (err) {
-        console.error('[KXLAIR] ' + err)
+        global.xmLimitedLog('error', 'kx_lair.js:100', '[KXLAIR] ' + err)
         return 0
     }
 }
@@ -234,7 +234,7 @@ function kxBuildLair(player, tier) {
     player.tell('\u00a7d' + (LAIR_NAMES[tier] || tier) + '\u5df2\u5f00\u542f\uff1aBoss \u5df2\u964d\u4e34')
     player.tell('\u00a7b\u79bb\u5f00\u8bf7\u7ad9\u4e0a\u5c71\u95e8\u5185\u4fa7\u7684\u9ed1\u77f3\u5f52\u4f4d\u53f0')
     } catch (err) {
-        console.error('[KXLAIR] build failed: ' + err)
+        global.xmLimitedLog('error', 'kx_lair.js:237', '[KXLAIR] build failed: ' + err)
         kxGoBack(player, '建造异常')
         return false
     }
@@ -326,7 +326,7 @@ ServerEvents.tick(function (ev) {
         try {
             kxCheckPlayer(pl)
         } catch (err) {
-            console.error('[KXLAIR] tick ' + err)
+            global.xmLimitedLog('error', 'kx_lair.js:329', '[KXLAIR] tick ' + err)
         }
     })
 })

@@ -1,7 +1,7 @@
 {
   "game": "minecraft",
   "formatVersion": 1,
-  "versionId": "0.3.1",
+  "versionId": "0.3.2",
   "name": "仙魔",
   "summary": "Xaero 地图；保留 FTB 任务书与连锁；独立试炼及内存配置",
   "files": [

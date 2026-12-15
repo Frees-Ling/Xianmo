@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_17",
   "mixins": [
     "ModItemsLinggenMixin",
-    "XiaoYanSpawnerMixin"
+    "XiaoYanSpawnerMixin",
+    "NightVisionMessagesMixin"
   ],
   "injectors": {
     "defaultRequire": 1

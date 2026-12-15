@@ -17,7 +17,7 @@ function kxLeashOne(player) {
     try {
         lsrv.runCommandSilent('execute in xianmo:trials run ' + cmd)
     } catch (err) {
-        console.error('[KXLEASH] tp ' + err)
+        global.xmLimitedLog('error', 'kx_lair_leash.js:20', '[KXLEASH] tp ' + err)
     }
 
     const cmd2 = 'effect give @e[tag=' + instanceTag + ',distance=0..12,x=' + cx + ',y=' + lby + ',z=' + cz +
@@ -25,7 +25,7 @@ function kxLeashOne(player) {
     try {
         lsrv.runCommandSilent('execute in xianmo:trials run ' + cmd2)
     } catch (err) {
-        console.error('[KXLEASH] effect ' + err)
+        global.xmLimitedLog('error', 'kx_lair_leash.js:28', '[KXLEASH] effect ' + err)
     }
 }
 
@@ -40,7 +40,7 @@ ServerEvents.tick(function (ev) {
         try {
             kxLeashOne(pl2)
         } catch (err) {
-            console.error('[KXLEASH] tick ' + err)
+            global.xmLimitedLog('error', 'kx_lair_leash.js:43', '[KXLEASH] tick ' + err)
         }
     })
 })

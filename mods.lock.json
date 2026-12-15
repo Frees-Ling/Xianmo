@@ -1,7 +1,7 @@
 {
   "minecraft": "1.20.1",
   "forge": "47.4.28",
-  "profile": "0.3.1-keybindings",
+  "profile": "0.3.2-silent-nightvision",
   "mods": [
     {
       "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
@@ -1941,13 +1941,13 @@
       ]
     },
     {
-      "file": "kxtest-0.2.9.jar",
-      "size": 18092,
-      "sha256": "e84b5395f19426218ed990fed6e0e29abc00e59261c12a09bbf09310474b9c22",
+      "file": "kxtest-0.2.10.jar",
+      "size": 18858,
+      "sha256": "9c583a65f2851fa975a691ace41daac742f0474a38b617d639c14289ac73c2e9",
       "mod_ids": [
         {
           "id": "kxtest",
-          "version": "0.2.9"
+          "version": "0.2.10"
         }
       ]
     },

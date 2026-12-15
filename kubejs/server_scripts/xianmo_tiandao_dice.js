@@ -44,7 +44,7 @@ ItemEvents.rightClicked(DICE_ID, event => {
             }
         }
     } catch (e) {
-        console.warn('[仙魔·气运骰] 处理异常：' + e)
+        global.xmLimitedLog('warn', 'xianmo_tiandao_dice.js:47', '[仙魔·气运骰] 处理异常：' + e)
         onCooldown = true
     }
 
